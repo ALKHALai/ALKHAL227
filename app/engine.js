@@ -112,8 +112,8 @@ function summarizePredictions(records) {
   })).sort((a, b) => b.accuracy - a.accuracy);
 
   const confusionMatrix = {
-    predictedBullish_actualBullish: 0, predictedBullish_actualBearish: 0,
-    predictedBearish_actualBullish: 0, predictedBearish_actualBearish: 0,
+    predictedBullish_actualBullish: 0, predictedBullish_actualBearish: 0, predictedBullish_actualNeutral: 0,
+    predictedBearish_actualBullish: 0, predictedBearish_actualBearish: 0, predictedBearish_actualNeutral: 0,
     predictedNeutral_actualBullish: 0, predictedNeutral_actualBearish: 0, predictedNeutral_actualNeutral: 0,
   };
   resolved.forEach(r => {
