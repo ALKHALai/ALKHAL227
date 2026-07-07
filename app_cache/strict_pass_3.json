@@ -1,0 +1,226 @@
+{
+ "5": {
+  "name": "PDH break-and-hold",
+  "base25": {
+   "n": 711,
+   "tN": 214,
+   "tW": 54.673,
+   "tR": 0.129,
+   "trR": 0.027,
+   "bR": 0.11,
+   "mae": 0.607,
+   "wf": [
+    0.006,
+    0.047,
+    0.119
+   ],
+   "wfPos": 3,
+   "verdict": "PASS"
+  },
+  "strict40": {
+   "n": 711,
+   "tN": 214,
+   "tW": 54.673,
+   "tR": 0.129,
+   "trR": 0.027,
+   "bR": 0.11,
+   "mae": 0.607,
+   "wf": [
+    0.006,
+    0.047,
+    0.119
+   ],
+   "wfPos": 3,
+   "verdict": "PASS"
+  },
+  "tick": {
+   "nSpot": 29,
+   "match": 29,
+   "diverge": 0,
+   "winFlip": 0,
+   "meanApprox": 0.122,
+   "meanTrue": 0.122,
+   "divs": []
+  }
+ },
+ "23": {
+  "name": "PWH break-and-hold",
+  "base25": {
+   "n": 652,
+   "tN": 196,
+   "tW": 55.612,
+   "tR": 0.097,
+   "trR": 0.04,
+   "bR": 0.085,
+   "mae": 0.528,
+   "wf": [
+    0.082,
+    -0.03,
+    0.119
+   ],
+   "wfPos": 2,
+   "verdict": "PASS"
+  },
+  "strict40": {
+   "n": 652,
+   "tN": 196,
+   "tW": 55.612,
+   "tR": 0.097,
+   "trR": 0.04,
+   "bR": 0.085,
+   "mae": 0.528,
+   "wf": [
+    0.082,
+    -0.03,
+    0.119
+   ],
+   "wfPos": 2,
+   "verdict": "PASS"
+  },
+  "tick": {
+   "nSpot": 23,
+   "match": 23,
+   "diverge": 0,
+   "winFlip": 0,
+   "meanApprox": 0.197,
+   "meanTrue": 0.197,
+   "divs": []
+  }
+ },
+ "69": {
+  "name": "London-High failed break",
+  "base25": {
+   "n": 77,
+   "tN": 24,
+   "tW": 70.833,
+   "tR": 0.162,
+   "trR": 0.058,
+   "bR": -0.54,
+   "mae": 0.917,
+   "wf": [
+    -0.295,
+    0.443,
+    0.12
+   ],
+   "wfPos": 2,
+   "verdict": "PASS"
+  },
+  "strict40": {
+   "n": 77,
+   "tN": 24,
+   "tW": 70.833,
+   "tR": 0.075,
+   "trR": -0.053,
+   "bR": -0.54,
+   "mae": 0.808,
+   "wf": [
+    -0.327,
+    0.242,
+    0.043
+   ],
+   "wfPos": 2,
+   "verdict": "FAIL"
+  },
+  "tick": {
+   "nSpot": 76,
+   "match": 76,
+   "diverge": 0,
+   "winFlip": 0,
+   "meanApprox": 0.084,
+   "meanTrue": 0.084,
+   "divs": []
+  }
+ },
+ "174": {
+  "name": "Tuesday sweep of Monday High",
+  "base25": {
+   "n": 133,
+   "tN": 40,
+   "tW": 67.5,
+   "tR": 0.067,
+   "trR": 0.029,
+   "bR": 0.06,
+   "mae": 0.912,
+   "wf": [
+    0.067,
+    0.05,
+    0.006
+   ],
+   "wfPos": 3,
+   "verdict": "PASS"
+  },
+  "strict40": {
+   "n": 133,
+   "tN": 40,
+   "tW": 67.5,
+   "tR": 0.052,
+   "trR": 0.014,
+   "bR": 0.046,
+   "mae": 0.815,
+   "wf": [
+    0.053,
+    0.032,
+    -0.007
+   ],
+   "wfPos": 2,
+   "verdict": "PASS"
+  },
+  "tick": {
+   "nSpot": 8,
+   "match": 8,
+   "diverge": 0,
+   "winFlip": 0,
+   "meanApprox": 0.043,
+   "meanTrue": 0.043,
+   "divs": []
+  }
+ },
+ "210": {
+  "name": "Daily up-trend + H1 pullback",
+  "base25": {
+   "n": 563,
+   "tN": 169,
+   "tW": 49.704,
+   "tR": 0.083,
+   "trR": 0.015,
+   "bR": 0.01,
+   "mae": 0.854,
+   "wf": [
+    0.033,
+    0.017,
+    0.055
+   ],
+   "wfPos": 3,
+   "verdict": "PASS"
+  },
+  "strict40": {
+   "n": 563,
+   "tN": 169,
+   "tW": 49.704,
+   "tR": 0.053,
+   "trR": -0.02,
+   "bR": 0.01,
+   "mae": 0.794,
+   "wf": [
+    0.012,
+    -0.036,
+    0.029
+   ],
+   "wfPos": 2,
+   "verdict": "FAIL"
+  },
+  "tick": {
+   "nSpot": 20,
+   "match": 20,
+   "diverge": 0,
+   "winFlip": 0,
+   "meanApprox": 0.14,
+   "meanTrue": 0.14,
+   "divs": []
+  }
+ },
+ "_69overlap": {
+  "total": 77,
+  "inWindow": 76
+ }
+}

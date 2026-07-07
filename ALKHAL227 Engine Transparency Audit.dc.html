@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#23272F; --head:#0F1320; --muted:#6A7080;
+    --bg:#FFFFFF; --panel:#F6F5F1; --panel2:#FBFAF7; --line:#E4E2DC; --line2:#EEECE6;
+    --cyan:#0C7393; --blue:#0A5FCC; --gold:#A9761A; --green:#0E7E54; --red:#C5403F; --purple:#6A33C9;
+    --sans:'IBM Plex Sans',system-ui,sans-serif; --grot:'Space Grotesk',sans-serif; --mono:'JetBrains Mono',monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.62;-webkit-font-smoothing:antialiased;}
+  .doc{box-sizing:border-box;max-width:8.5in;margin:0 auto;background:inherit;padding:54px clamp(22px,5vw,0.8in) 96px;}
+  .doc-frame{width:100%;border-collapse:collapse;}
+  .doc-frame td{padding:0;}
+  .hdr-space,.ftr-space{display:none;}
+
+  h1,h2,h3,h4{font-family:var(--grot);color:var(--head);text-wrap:balance;line-height:1.18;}
+  h1{font-size:31px;font-weight:700;letter-spacing:-0.5px;}
+  h2{font-size:20px;font-weight:700;letter-spacing:-0.2px;}
+  h3{font-size:15.5px;font-weight:600;}
+  h4{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:1.2px;color:var(--cyan);font-family:var(--mono);}
+  p,li{text-wrap:pretty;}
+  p{margin:9px 0;}
+  ul,ol{margin:8px 0 8px 20px;}
+  li{margin:5px 0;}
+  strong{font-weight:600;color:var(--head);}
+  em{color:var(--cyan);font-style:normal;font-weight:600;}
+  code,.m{font-family:var(--mono);font-size:0.88em;}
+  a{color:var(--blue);}
+
+  .sec{margin-top:40px;}
+  .sec-hd{display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--head);padding-bottom:8px;margin-bottom:14px;}
+  .sec-no{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--cyan);flex-shrink:0;}
+  .lead{color:var(--muted);font-size:14px;}
+
+  .tbl{width:100%;border-collapse:collapse;margin:14px 0;font-size:12.8px;}
+  .tbl th{background:var(--panel);text-align:left;font-family:var(--mono);font-size:10.5px;letter-spacing:0.6px;text-transform:uppercase;color:#454A57;font-weight:600;padding:8px 10px;border:1px solid var(--line);vertical-align:bottom;}
+  .tbl td{padding:8px 10px;border:1px solid var(--line);vertical-align:top;line-height:1.5;}
+  .tbl tr:nth-child(even) td{background:var(--panel2);}
+  .tbl .m{font-size:11.6px;color:var(--head);}
+  .nowrap{white-space:nowrap;}
+
+  .chip{display:inline-flex;align-items:center;gap:5px;font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:0.4px;padding:2px 7px;border-radius:4px;line-height:1.5;white-space:nowrap;}
+  .c-live{background:rgba(14,126,84,0.12);color:var(--green);border:1px solid rgba(14,126,84,0.32);}
+  .c-proxy{background:rgba(169,118,26,0.12);color:var(--gold);border:1px solid rgba(169,118,26,0.34);}
+  .c-ph{background:rgba(197,64,63,0.10);color:var(--red);border:1px solid rgba(197,64,63,0.32);}
+  .c-mock{background:rgba(106,112,128,0.12);color:var(--muted);border:1px solid rgba(106,112,128,0.3);}
+  .dot{width:7px;height:7px;border-radius:50%;display:inline-block;}
+
+  .callout{border:1px solid var(--line);border-left-width:4px;border-radius:8px;padding:12px 15px;margin:14px 0;background:var(--panel2);font-size:13.5px;}
+  .callout h4{margin-bottom:5px;}
+  .ca-gold{border-left-color:var(--gold);}
+  .ca-cyan{border-left-color:var(--cyan);}
+  .ca-red{border-left-color:var(--red);}
+  .ca-green{border-left-color:var(--green);}
+
+  .formula{font-family:var(--mono);font-size:12.5px;line-height:1.7;background:#0F1320;color:#E8EAF0;border-radius:8px;padding:13px 16px;margin:12px 0;overflow-x:auto;white-space:pre-wrap;word-break:break-word;}
+  .formula .k{color:#7FD1E8;}
+  .formula .v{color:#E7B86B;}
+  .formula .c{color:#7E879B;}
+
+  .pill{font-family:var(--mono);font-size:11px;font-weight:600;padding:1px 6px;border-radius:4px;background:var(--panel);border:1px solid var(--line);color:var(--head);white-space:nowrap;}
+  .kpi-row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;}
+  .kpi{flex:1 1 130px;border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:var(--panel2);}
+  .kpi .v{font-family:var(--mono);font-weight:700;font-size:18px;color:var(--head);}
+  .kpi .l{font-size:11px;color:var(--muted);margin-top:2px;}
+
+  .meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin:14px 0 6px;font-size:12.5px;font-family:var(--mono);color:var(--muted);}
+  .meta b{color:var(--head);font-weight:600;}
+  .legend{display:flex;flex-direction:column;gap:7px;margin:10px 0;}
+  .legend .row{display:flex;gap:11px;align-items:flex-start;font-size:13px;}
+  .toc{columns:2;column-gap:34px;font-size:13px;font-family:var(--mono);}
+  .toc a{display:block;color:var(--ink);text-decoration:none;padding:3px 0;border-bottom:1px dotted var(--line);}
+  .toc .n{color:var(--cyan);}
+  hr.soft{border:none;border-top:1px solid var(--line2);margin:18px 0;}
+  .tag-row{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 0;}
+  .src{font-family:var(--mono);font-size:11px;color:var(--muted);}
+
+  @page{size:letter;margin:0;}
+  @media print{
+    html{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    html,body{margin:0;padding:0;}
+    .doc{max-width:none !important;margin:0 !important;padding:0 0.75in !important;box-shadow:none !important;}
+    .hdr-space,.ftr-space{display:table-cell;height:0.7in;}
+    h1,h2,h3,h4{break-after:avoid;}
+    .tbl,.callout,.formula,figure,pre,tr,.kpi{break-inside:avoid;}
+    .sec{break-inside:auto;}
+    p,li{orphans:3;widows:3;}
+    .screen-only{display:none !important;}
+  }
+</style>
+</helmet>
+
+<main class="doc">
+<table class="doc-frame" role="presentation">
+<thead><tr><td class="hdr-space"></td></tr></thead>
+<tbody><tr><td>
+
+<p class="src" style="color:var(--cyan);font-weight:600;letter-spacing:1.5px;text-transform:uppercase;">Engine Transparency Audit</p>
+<h1>What is actually computing your Overview, Forecast &amp; Chart numbers</h1>
+<p class="lead" style="margin-top:8px;">A rule-by-rule specification of every label and metric the ALKHAL227 UI currently shows &mdash; the exact inputs, formulas, thresholds and states behind each one &mdash; with an honest flag on which logic is general-purpose and which is a generic placeholder awaiting your ALKHAL1x integration.</p>
+
+<div class="meta">
+  <span>Build&nbsp; <b>V2.5.5</b></span>
+  <span>Scope&nbsp; <b>Overview · Forecast · Chart</b></span>
+  <span>Source files&nbsp; <b>analysis.js · forecast.js · scenarios.js · engine.js</b></span>
+  <span>Status&nbsp; <b>As-running, no code changes</b></span>
+</div>
+
+<div class="callout ca-cyan" style="margin-top:18px;">
+  <h4>The single most important honesty note</h4>
+  <p style="margin:4px 0 0;">Almost <strong>nothing in this engine is mocked or hardcoded</strong>. Every probability, bias, confidence and level on screen is genuinely computed from the candles you load. The word <em>placeholder</em> in this report never means &ldquo;fake number&rdquo; &mdash; it means &ldquo;a real calculation that uses a generic, off-the-shelf formula (e.g.&nbsp;average range as &lsquo;ATR&rsquo;) rather than your ALKHAL1x method (<span class="m">MIDPO</span>, <span class="m">RANGE</span>&nbsp;and the fixed <span class="m">UP1&ndash;5 / DO1&ndash;5 / MiDU / MiDD</span> multipliers).&rdquo; Those are the pieces to swap on integration.</p>
+</div>
+
+<h4 style="margin-top:22px;">How each metric is tagged</h4>
+<div class="legend">
+  <div class="row"><span class="chip c-live">● LIVE</span><span>Computed from your dataset with a sound, instrument-agnostic method. Keep as-is.</span></div>
+  <div class="row"><span class="chip c-proxy">◐ PROXY</span><span>Computed from your dataset, but via a simplifying proxy, heuristic, or a presentation-layer transform. Real, but worth tightening.</span></div>
+  <div class="row"><span class="chip c-ph">○ PLACEHOLDER</span><span>Computed from your dataset, but with a generic formula that should be replaced by ALKHAL1x. Not your methodology yet.</span></div>
+  <div class="row"><span class="chip c-mock">✕ MOCK</span><span>Fabricated / hardcoded output not tied to data. <strong>None found in the forecast engine.</strong></span></div>
+</div>
+
+<h4 style="margin-top:22px;">Contents</h4>
+<nav class="toc">
+  <a href="#s0"><span class="n">0</span> &nbsp;Shared data &amp; primitives</a>
+  <a href="#s1"><span class="n">1</span> &nbsp;Bull / Bear / Neutral probability</a>
+  <a href="#s2"><span class="n">2</span> &nbsp;Market Bias</a>
+  <a href="#s3"><span class="n">3</span> &nbsp;Confidence (Low/Med/High)</a>
+  <a href="#s4"><span class="n">4</span> &nbsp;Active Scenario classification</a>
+  <a href="#s5"><span class="n">5</span> &nbsp;Data Quality / Signal Strength</a>
+  <a href="#s6"><span class="n">6</span> &nbsp;ATR bands (+1 / &minus;1 ATR)</a>
+  <a href="#s7"><span class="n">7</span> &nbsp;Swing High / Low &amp; structure</a>
+  <a href="#s8"><span class="n">8</span> &nbsp;Forecast divider &amp; pending logic</a>
+  <a href="#s9"><span class="n">9</span> &nbsp;Data-source matrix</a>
+  <a href="#s10"><span class="n">10</span> Gaps vs ALKHAL1x</a>
+  <a href="#s11"><span class="n">11</span> Prioritised improvements</a>
+</nav>
+
+<!-- ───────────── SECTION 0 ───────────── -->
+<section class="sec" id="s0">
+  <div class="sec-hd"><span class="sec-no">00</span><h2>Shared data &amp; primitives</h2></div>
+  <p>Every downstream rule is built from a tiny set of definitions. Getting these straight first prevents misreading everything after.</p>
+
+  <h3 style="margin-top:14px;">Candle direction is open&ndash;close, not close&ndash;close</h3>
+  <p>A candle is &ldquo;positive&rdquo; when <span class="m">close &gt; open</span> and &ldquo;negative&rdquo; when <span class="m">close &lt; open</span> &mdash; measured <strong>inside the same candle</strong>, not versus the prior close. This is the atom under almost every probability. (One exception: the <em>micro-trend</em> in §7 compares close-to-close.)</p>
+
+  <table class="tbl">
+    <thead><tr><th style="width:24%;">Primitive</th><th style="width:34%;">Definition</th><th>Used by</th></tr></thead>
+    <tbody>
+      <tr><td class="m">range</td><td class="m">high &minus; low</td><td>ATR proxy, body ratio, large-range, gaps, classification &ldquo;narrow&rdquo;</td></tr>
+      <tr><td class="m">body</td><td class="m">|close &minus; open|</td><td>body-ratio signal, Thursday-special buckets</td></tr>
+      <tr><td class="m">bodyRatio</td><td class="m">body / range</td><td>Signal&nbsp;7 (&gt;0.6 = strong body)</td></tr>
+      <tr><td class="m">closePos</td><td class="m">(close &minus; low) / range</td><td>Signal&nbsp;8 (&gt;0.5 = closed upper half)</td></tr>
+      <tr><td class="m">midpoint</td><td class="m">(high + low) / 2</td><td>PDMid level, entry zones</td></tr>
+      <tr><td class="m">avgRange</td><td class="m">mean(high &minus; low) over <strong>all</strong> candles</td><td>Labelled &ldquo;ATR&rdquo; everywhere &mdash; see §6</td></tr>
+      <tr><td class="m">outcome()</td><td class="m">NEUTRAL if |close&minus;open|/range &lt; 0.0005, else BULL/BEAR</td><td>Forecast resolution &amp; backtests (§8)</td></tr>
+    </tbody>
+  </table>
+
+  <h3 style="margin-top:14px;">Lookback windows actually used</h3>
+  <table class="tbl">
+    <thead><tr><th>Where</th><th>Window</th><th>Note</th></tr></thead>
+    <tbody>
+      <tr><td>Daily forecast signals</td><td class="m nowrap">ALL training candles</td><td>Base rates use the whole dataset (no recency weighting)</td></tr>
+      <tr><td>Chart candle count</td><td class="m nowrap">200 D1 · 260 H1 · 340 other</td><td>Display only; trims the drawn series</td></tr>
+      <tr><td>Swing high/low fractal</td><td class="m nowrap">last 90 candles</td><td>5-bar fractal (§7)</td></tr>
+      <tr><td>Micro-trend</td><td class="m nowrap">last 5&ndash;6 closes</td><td>Close-to-close up/down count (§7)</td></tr>
+      <tr><td>Abnormal-candle baseline</td><td class="m nowrap">rolling 20</td><td>Range &gt; 2&times; trailing avg</td></tr>
+      <tr><td>Walk-forward backtest</td><td class="m nowrap">95% train / 5% test</td><td>Strict no-look-ahead; min 250 train candles</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ───────────── SECTION 1 ───────────── -->
+<section class="sec" id="s1">
+  <div class="sec-hd"><span class="sec-no">01</span><h2>Bull&nbsp;/&nbsp;Bear&nbsp;/&nbsp;Neutral probability</h2><span class="chip c-live" style="margin-left:auto;">● LIVE</span></div>
+  <p>The three percentages are <strong>not</strong> a vote count. They are a reliability-weighted blend of up to ten independent statistical signals, collapsed into a 3-class distribution with an explicit &ldquo;neutral mass&rdquo;, then optionally shrunk by a calibration profile. The whole pipeline is genuinely data-driven.</p>
+
+  <h3>1.1 &nbsp;The ten signals</h3>
+  <p>Each signal is a historical base rate expressed as a <em>probability of a bullish next candle (0&ndash;100)</em>. A signal is <strong>ignored unless it has ≥ 20 samples</strong> (<span class="m">MIN_N</span>, configurable). With no qualifying signals the engine defaults to a balanced 50&nbsp;/&nbsp;50.</p>
+  <table class="tbl">
+    <thead><tr><th style="width:20%;">Signal (source)</th><th style="width:23%;">Fires when</th><th style="width:30%;">Historical input → P(bull)</th><th>Min n</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Day-of-Week Bias</strong> <span class="m">dailyDirection</span></td><td>always</td><td>% of days that closed positive after the same weekday (<span class="m">PC</span>)</td><td class="m">20</td></tr>
+      <tr><td><strong>High-Break Prob.</strong> <span class="m">highBreak</span></td><td>always</td><td>% of days that broke the prior day&rsquo;s high (<span class="m">HB</span>) &mdash; used as a bullish proxy</td><td class="m">20</td></tr>
+      <tr><td><strong>Consecutive Runs</strong> <span class="m">consecutive</span></td><td>≥2 up or ≥2 down closes in a row</td><td>next-day positive % after a run of that length</td><td class="m">20</td></tr>
+      <tr><td><strong>Inside Bar</strong> <span class="m">insideBar</span></td><td>last bar inside prior bar</td><td>next-day positive % after inside bars</td><td class="m">20</td></tr>
+      <tr><td><strong>Outside / Engulfing</strong> <span class="m">engulfing</span></td><td>last bar engulfs prior bar</td><td>% that broke the high next (breakHigh)</td><td class="m">20</td></tr>
+      <tr><td><strong>Lower High</strong> <span class="m">lowerHigh</span></td><td>last high &lt; prior high</td><td>next-day positive % after a lower high</td><td class="m">20</td></tr>
+      <tr><td><strong>High Body Ratio</strong> <span class="m">candleRatio</span></td><td>bodyRatio &gt; 0.6</td><td>next-day positive % after strong-body candles</td><td class="m">20</td></tr>
+      <tr><td><strong>Close vs Midpoint</strong> <span class="m">candleRatio</span></td><td>always (above or below)</td><td>next-day positive % given close in upper / lower half</td><td class="m">20</td></tr>
+      <tr><td><strong>Thu/Fri → Mon</strong> <span class="m">thuFriMon</span></td><td>only on a Friday w/ Thursday prior</td><td>Monday-bullish % for the Thu/Fri sign pattern (A/B/C/D)</td><td class="m">20</td></tr>
+      <tr><td><strong>Situation Studies</strong> <span class="m">situation_studies</span></td><td>when ≥1 of 227 studies triggers</td><td>score&times;&radic;sample-weighted composite of all triggered studies, pooled n capped at 150</td><td class="m">20</td></tr>
+    </tbody>
+  </table>
+  <p class="src">Tag per signal: all <span class="chip c-live">● LIVE</span> except <strong>High-Break</strong> <span class="chip c-proxy">◐ PROXY</span> (break-high % is a directional proxy, not a true up-close rate) and <strong>Situation Studies</strong> <span class="chip c-proxy">◐ PROXY</span> (in-sample edges, pooled &amp; capped).</p>
+
+  <h3 style="margin-top:16px;">1.2 &nbsp;Reliability weight per signal</h3>
+  <p>Each signal&rsquo;s influence is its own reliability, not 1 vote. A weak-edge or small-sample signal barely counts:</p>
+  <div class="formula"><span class="c"># per-signal reliability</span>
+sampleScore = n / (n + 50)            <span class="c">// ≈0.5 at n=50, ≈0.8 at n=200</span>
+edgeScore   = min(1, |P(bull) &minus; 0.5| / 0.15)   <span class="c">// full weight once edge ≥ 15 pts</span>
+weight      = sampleScore &times; edgeScore &times; <span class="v">profileMultiplier</span></div>
+  <p>The <span class="v">profileMultiplier</span> is 1.0 until you run weight-optimisation (§5); after a backtest it can boost (≤1.8), reduce, or disable a signal by source.</p>
+
+  <h3 style="margin-top:16px;">1.3 &nbsp;Aggregation → 3-class distribution</h3>
+  <div class="formula">pBullAgg  = &Sigma;(weight &times; P(bull)) / &Sigma;weight      <span class="c">// directional signals only</span>
+edgeAgg   = |pBullAgg &minus; 0.5|
+agreement = max(bullWeight, bearWeight) / (bullWeight + bearWeight)
+strength  = min(1, &Sigma;weight / 2.5)
+
+<span class="c">// honest neutral mass — grows when edge is small OR evidence is thin</span>
+nm  = clamp( (1 &minus; min(1, edgeAgg/0.12))&times;0.5 + (1 &minus; strength)&times;0.15 , 0 , 0.6 )
+pB  = pBullAgg&times;(1&minus;nm) ;  pBe = (1&minus;pBullAgg)&times;(1&minus;nm) ;  pN = nm
+<span class="c">// then normalised so pB + pBe + pN = 1</span></div>
+
+  <h3 style="margin-top:16px;">1.4 &nbsp;Calibration shrink (optional)</h3>
+  <p>If a calibration profile from past backtests marks the dataset overconfident, each probability is pulled toward 0.5 by a <span class="m">shrinkFactor</span> (0.6&ndash;0.9 by severity) and renormalised. The Chart cards show the <strong>calibrated</strong> figure when calibration is active, otherwise the raw weighted figure.</p>
+
+  <div class="callout ca-gold">
+    <h4>Distinct states this can produce</h4>
+    <ul style="margin:6px 0 0;">
+      <li><strong>Balanced 50/50</strong> &mdash; no signal reached 20 samples (thin data). Looks like a real read but means &ldquo;no evidence&rdquo;.</li>
+      <li><strong>High neutral share</strong> &mdash; signals conflict or edge is tiny (<span class="m">nm</span> up to 60%).</li>
+      <li><strong>Directional tilt</strong> &mdash; weighted edge with a residual neutral slice.</li>
+      <li><strong>Calibrated vs raw</strong> &mdash; same evidence can show two different percentages depending on whether calibration is on.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ───────────── SECTION 2 ───────────── -->
+<section class="sec" id="s2">
+  <div class="sec-hd"><span class="sec-no">02</span><h2>Market Bias &mdash; Bullish / Bearish / Neutral</h2><span class="chip c-live" style="margin-left:auto;">● LIVE</span></div>
+  <p>The single bias label is decided from the aggregate bullish probability and the total accumulated reliability &mdash; <strong>NEUTRAL is a first-class outcome</strong>, not a tie-break.</p>
+  <table class="tbl">
+    <thead><tr><th>Output</th><th>Exact condition (in order)</th></tr></thead>
+    <tbody>
+      <tr><td><span class="chip c-mock" style="color:var(--muted);">NEUTRAL</span></td><td class="m">totalWeight &lt; 0.4  OR  zero directional signals</td></tr>
+      <tr><td><span class="chip c-live">BULLISH</span></td><td class="m">pBullAgg ≥ 0.54</td></tr>
+      <tr><td><span class="chip c-ph" style="color:var(--red);">BEARISH</span></td><td class="m">pBullAgg ≤ 0.46</td></tr>
+      <tr><td><span class="chip c-mock" style="color:var(--muted);">NEUTRAL</span></td><td class="m">0.46 &lt; pBullAgg &lt; 0.54 (the &ldquo;no clear edge&rdquo; band)</td></tr>
+    </tbody>
+  </table>
+  <p class="src">Thresholds <span class="m">bullishThreshold 0.54</span> / <span class="m">bearishThreshold 0.46</span> are configurable per dataset. On the Chart card, NEUTRAL renders as &ldquo;NO CLEAR EDGE&rdquo;.</p>
+</section>
+
+<!-- ───────────── SECTION 3 ───────────── -->
+<section class="sec" id="s3">
+  <div class="sec-hd"><span class="sec-no">03</span><h2>Confidence &mdash; Low / Medium / High</h2><span class="chip c-live" style="margin-left:auto;">● LIVE</span></div>
+  <p>Confidence is a function of three things at once: how much the signals <em>agree</em>, how big the <em>edge</em> is, and how much total <em>reliability</em> backs it. All three gates must clear for a tier.</p>
+  <table class="tbl">
+    <thead><tr><th>Tier</th><th>All conditions required</th></tr></thead>
+    <tbody>
+      <tr><td><strong style="color:var(--muted);">NEUTRAL</strong></td><td class="m">bias is NEUTRAL (confidence not applicable)</td></tr>
+      <tr><td><strong style="color:var(--green);">HIGH</strong></td><td class="m">agreement ≥ 0.70  AND  edgeAgg ≥ 0.08  AND  totalWeight ≥ 1.2</td></tr>
+      <tr><td><strong style="color:var(--gold);">MEDIUM</strong></td><td class="m">agreement ≥ 0.58  AND  totalWeight ≥ 0.6  (and not HIGH)</td></tr>
+      <tr><td><strong style="color:var(--red);">LOW</strong></td><td class="m">everything else</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout ca-gold">
+    <h4>Where the Chart tab differs from Overview / Forecast</h4>
+    <p style="margin:4px 0 0;">The Overview and Forecast tabs print this <strong>engine</strong> confidence directly. The redesigned <strong>Chart stat-cards</strong> reuse it for the Bull and Bear cards, but the <strong>Neutral card&rsquo;s</strong> &ldquo;Confidence&rdquo; sub-line is a separate presentation heuristic on the neutral share itself: <span class="m">≥25% → HIGH, ≥12% → MEDIUM, else LOW</span>. <span class="chip c-proxy">◐ PROXY</span> &mdash; it is not the engine confidence and should be relabelled or unified.</p>
+  </div>
+</section>
+
+<!-- ───────────── SECTION 4 ───────────── -->
+<section class="sec" id="s4">
+  <div class="sec-hd"><span class="sec-no">04</span><h2>Active Scenario classification</h2><span class="chip c-live" style="margin-left:auto;">● LIVE</span></div>
+  <p>The trend label (e.g.&nbsp;&ldquo;Trend Up &mdash; Expansion&rdquo;) is derived from the probability edge, the confidence tier, the top scenario&rsquo;s type, and one structural read of the last two candles. Inputs:</p>
+  <div class="formula">edge   = pB% &minus; pBe%            <span class="c">// integer points</span>
+STRONG = (confidence == HIGH) AND |edge| ≥ 14
+MILD   = |edge| ≥ 6
+insideBar / outsideBar / narrow(refRange &lt; 0.7&times;ATR)
+isReversalRead = topScenario.type == REVERSAL
+   <span class="c">// reversal when micro-trend opposes the edge, or CHOCH/BOS disagree</span></div>
+
+  <h3>The full taxonomy &mdash; every label it can emit</h3>
+  <table class="tbl">
+    <thead><tr><th style="width:21%;">Label (code)</th><th style="width:45%;">Exact trigger</th><th>Strength</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Range / Balance</strong> <span class="m">RANGE</span></td><td class="m">bias==NEUTRAL, OR |edge|&lt;6 with no inside/narrow bar</td><td class="m">WEAK</td></tr>
+      <tr><td><strong>Breakout Pending</strong> <span class="m">BREAKOUT_PENDING</span></td><td class="m">(inside bar OR narrow range) AND |edge|&lt;12</td><td class="m">WEAK/MOD</td></tr>
+      <tr><td><strong>Trend Up — Expansion</strong> <span class="m">TREND_UP</span></td><td class="m">edge&gt;0, not reversal, STRONG (HIGH conf &amp; edge≥14)</td><td class="m">STRONG</td></tr>
+      <tr><td><strong>Bullish Continuation</strong> <span class="m">PULLBACK_UP</span></td><td class="m">edge&gt;0, not reversal/strong, |edge|≥6</td><td class="m">MODERATE</td></tr>
+      <tr><td><strong>Lean Bullish</strong> <span class="m">PULLBACK_UP</span></td><td class="m">edge&gt;0, not reversal/strong, |edge|&lt;6</td><td class="m">WEAK</td></tr>
+      <tr><td><strong>Bullish Reversal</strong> <span class="m">REVERSAL_UP</span></td><td class="m">edge&gt;0 AND reversal read (down micro-trend / CHOCH)</td><td class="m">per edge</td></tr>
+      <tr><td><strong>Trend Down — Expansion</strong> <span class="m">TREND_DOWN</span></td><td class="m">edge&lt;0, not reversal, STRONG</td><td class="m">STRONG</td></tr>
+      <tr><td><strong>Bearish Continuation</strong> <span class="m">PULLBACK_DOWN</span></td><td class="m">edge&lt;0, not reversal/strong, |edge|≥6</td><td class="m">MODERATE</td></tr>
+      <tr><td><strong>Lean Bearish</strong> <span class="m">PULLBACK_DOWN</span></td><td class="m">edge&lt;0, not reversal/strong, |edge|&lt;6</td><td class="m">WEAK</td></tr>
+      <tr><td><strong>Bearish Reversal</strong> <span class="m">REVERSAL_DOWN</span></td><td class="m">edge&lt;0 AND reversal read (up micro-trend / BOS)</td><td class="m">per edge</td></tr>
+    </tbody>
+  </table>
+  <p class="src">The <span class="m">strength</span> word (STRONG / MODERATE / WEAK) is exactly what the 5th Chart card prints as &ldquo;Signals: …&rdquo;. &ldquo;Expansion&rdquo; only appears at STRONG, which requires HIGH confidence &mdash; see the flag in §11.</p>
+</section>
+
+<!-- ───────────── SECTION 5 ───────────── -->
+<section class="sec" id="s5">
+  <div class="sec-hd"><span class="sec-no">05</span><h2>Data Quality / Signal Strength (5th card)</h2><span class="chip c-proxy" style="margin-left:auto;">◐ PROXY</span></div>
+  <p>The 5th Chart card title is the §4 scenario label; its sub-line is <span class="m">Quality: X · Signals: Y</span>.</p>
+  <ul>
+    <li><strong>Signals (Y)</strong> = the classification <span class="m">strength</span> word from §4. <span class="chip c-live">● LIVE</span></li>
+    <li><strong>Quality (X)</strong> = the Dataset Readiness <em>status</em>, remapped <span class="m">EXCELLENT/GOOD→HIGH, WARNING→MEDIUM, WEAK/INSUFFICIENT→LOW</span>. If no readiness score exists yet, it falls back to the forecast confidence. <span class="chip c-proxy">◐ PROXY</span></li>
+  </ul>
+  <p>Readiness itself is a real 0&ndash;100 score across seven weighted components:</p>
+  <table class="tbl">
+    <thead><tr><th>Component</th><th>Max</th><th>How it scores</th></tr></thead>
+    <tbody>
+      <tr><td>Data Quality</td><td class="m">20</td><td class="m">candle count tiers (1000/500/200/50) minus data-health penalties</td></tr>
+      <tr><td>Backtest Strength</td><td class="m">20</td><td class="m">walk-forward accuracy tiers (58/55/52/50) +2 if Brier≤0.22</td></tr>
+      <tr><td>Baseline Edge</td><td class="m">15</td><td class="m">beats best naive baseline → 15; ties/loses → 3</td></tr>
+      <tr><td>Calibration</td><td class="m">15</td><td class="m">ECE ≤3/5/8% tiers (needs ≥10 resolved)</td></tr>
+      <tr><td>NO-EDGE usefulness</td><td class="m">10</td><td class="m">does skipping weak days improve accuracy</td></tr>
+      <tr><td>H1/D1 consistency</td><td class="m">10</td><td class="m">aggregated H1 vs daily OHLC agreement</td></tr>
+      <tr><td>H1 / Intraday</td><td class="m">10</td><td class="m">H1 present (+5), live intraday update (+5)</td></tr>
+    </tbody>
+  </table>
+  <p class="src">Status bands: <span class="pill">≥85 EXCELLENT</span> <span class="pill">≥70 GOOD</span> <span class="pill">≥50 WARNING</span> <span class="pill">≥25 WEAK</span> <span class="pill">&lt;25 INSUFFICIENT</span></p>
+  <div class="callout ca-red">
+    <h4>Honest caveat</h4>
+    <p style="margin:4px 0 0;">Two of the seven components (Backtest, Calibration) are 0 until you actually run a backtest. Before that, readiness may be null and Quality silently falls back to <em>forecast confidence</em> &mdash; so the card can read &ldquo;Quality: HIGH&rdquo; on a completely <strong>unvalidated</strong> dataset. See §11&nbsp;P1.</p>
+  </div>
+</section>
+
+<!-- ───────────── SECTION 6 ───────────── -->
+<section class="sec" id="s6">
+  <div class="sec-hd"><span class="sec-no">06</span><h2>ATR bands &mdash; +1 ATR / &minus;1 ATR</h2><span class="chip c-ph" style="margin-left:auto;">○ PLACEHOLDER</span></div>
+  <p>The dashed ATR lines and scenario targets are anchored to a value the code calls <span class="m">atr</span>, defined as:</p>
+  <div class="formula">atr = candleRatios.avgRange = <span class="v">mean(high &minus; low) across the ENTIRE dataset</span>
+projUp1  = prevClose + atr        projDn1  = prevClose &minus; atr
+projUp15 = prevClose + 1.5&times;atr     projDn15 = prevClose &minus; 1.5&times;atr
+projUpHalf = prevClose + 0.5&times;atr   projDnHalf = prevClose &minus; 0.5&times;atr</div>
+  <div class="callout ca-red">
+    <h4>This is not an ATR &mdash; and it is the clearest ALKHAL1x swap point</h4>
+    <p style="margin:4px 0 0;">It is a <strong>whole-history simple average of daily range</strong>: no true-range (no gap inclusion), no Wilder smoothing, and not rolling &mdash; one flat number for the entire dataset. It does not adapt to the current regime, and it is unrelated to your <span class="m">RANGE = High&minus;Low</span> of a reference day &times; fixed <span class="m">UP1&ndash;5 / DO1&ndash;5</span> multipliers. The whole &plusmn;1 / &plusmn;1.5 / &plusmn;0.5 ladder is a placeholder for that system.</p>
+  </div>
+</section>
+
+<!-- ───────────── SECTION 7 ───────────── -->
+<section class="sec" id="s7">
+  <div class="sec-hd"><span class="sec-no">07</span><h2>Swing High / Low &amp; structure</h2><span class="chip c-live" style="margin-left:auto;">● LIVE</span></div>
+  <p>Swings are textbook 5-bar fractals over the last 90 candles; the engine takes the <strong>most recent</strong> qualifying fractal of each kind.</p>
+  <div class="formula"><span class="c">// scanning recent→older, first match wins</span>
+swingHigh : c.high &gt; both 2 left &amp; both 2 right neighbours&rsquo; highs
+swingLow  : c.low  &lt; both 2 left &amp; both 2 right neighbours&rsquo; lows
+BOS   = refClose &gt; swingHigh      <span class="c">// break of structure</span>
+CHOCH = refClose &lt; swingLow       <span class="c">// change of character</span>
+microTrend = (upCloses &minus; downCloses ≥ 2 → UP) / (≤ &minus;2 → DOWN) / else FLAT  (last 6)</div>
+  <p class="src">These are general-purpose structure reads. <span class="chip c-live">● LIVE</span>, though the fixed 90-bar window and &ldquo;first fractal&rdquo; pick are worth tuning (§11&nbsp;P2). The purple &ldquo;Swing High&rdquo; line on the chart is exactly this value.</p>
+</section>
+
+<!-- ───────────── SECTION 8 ───────────── -->
+<section class="sec" id="s8">
+  <div class="sec-hd"><span class="sec-no">08</span><h2>Forecast divider &amp; pending-forecast logic</h2></div>
+
+  <h3>8.1 &nbsp;The projected (dashed) candle <span class="chip c-ph">○ PLACEHOLDER</span></h3>
+  <p>The single forecast candle drawn past the divider is a <strong>cosmetic projection</strong>, not the resolved forecast. Its geometry is fixed fractions of the avg-range:</p>
+  <div class="formula">open = lastClose
+if bullish:  close = open + 0.55&times;avgRange ; high = open + 0.85&times;avgRange ; low = open &minus; 0.20&times;avgRange
+if bearish:  mirror of the above
+date = nextTradingDate(last)        <span class="c">// skips Sat/Sun only — no holidays</span></div>
+  <p>Direction comes from the official bias; the <span class="m">0.55 / 0.85 / 0.20</span> multipliers are arbitrary drawing constants. The divider itself is simply the vertical line between the last real candle and this projected one.</p>
+
+  <h3 style="margin-top:14px;">8.2 &nbsp;Pending → resolved lifecycle <span class="chip c-live">● LIVE</span></h3>
+  <table class="tbl">
+    <thead><tr><th>Stage</th><th>Rule</th></tr></thead>
+    <tbody>
+      <tr><td>Created</td><td class="m">saved as &ldquo;pending&rdquo; for nextTradingDate, dataset-isolated</td></tr>
+      <tr><td>Resolved</td><td class="m">when a real candle for forecastForDate exists in the same dataset</td></tr>
+      <tr><td>Outcome</td><td class="m">NEUTRAL if |close&minus;open|/range &lt; 0.0005, else BULL/BEAR</td></tr>
+      <tr><td>Correct?</td><td class="m">directional only: bias === outcome. NEUTRAL forecasts are tracked, never scored as hit/miss</td></tr>
+      <tr><td>Scored</td><td class="m">3-class Brier score; accuracy strip shows resolved vs pending counts</td></tr>
+    </tbody>
+  </table>
+  <p class="src">The accuracy header (&ldquo;0 resolved · 1 pending&rdquo;) is this lifecycle &mdash; fully real and leakage-checked.</p>
+</section>
+
+<!-- ───────────── SECTION 9 ───────────── -->
+<section class="sec" id="s9">
+  <div class="sec-hd"><span class="sec-no">09</span><h2>Data-source matrix</h2></div>
+  <p class="lead">Every UI element, its honest source tag, and the one-line basis.</p>
+  <table class="tbl">
+    <thead><tr><th style="width:26%;">UI element</th><th style="width:14%;">Source</th><th>Basis</th></tr></thead>
+    <tbody>
+      <tr><td>Bull / Bear / Neutral %</td><td><span class="chip c-live">● LIVE</span></td><td class="m">weighted blend of 10 signals → 3-class + neutral mass</td></tr>
+      <tr><td>Market Bias</td><td><span class="chip c-live">● LIVE</span></td><td class="m">pBullAgg vs 0.54 / 0.46 thresholds + weight gate</td></tr>
+      <tr><td>Confidence (Overview/Forecast)</td><td><span class="chip c-live">● LIVE</span></td><td class="m">agreement + edge + totalWeight gates</td></tr>
+      <tr><td>Confidence (Chart Neutral card)</td><td><span class="chip c-proxy">◐ PROXY</span></td><td class="m">neutral-share buckets, presentation only</td></tr>
+      <tr><td>Active Scenario label</td><td><span class="chip c-live">● LIVE</span></td><td class="m">edge + confidence + structure read</td></tr>
+      <tr><td>Signal Strength word</td><td><span class="chip c-live">● LIVE</span></td><td class="m">STRONG/MOD/WEAK from edge &amp; confidence</td></tr>
+      <tr><td>Data Quality word</td><td><span class="chip c-proxy">◐ PROXY</span></td><td class="m">readiness status remap; falls back to confidence pre-backtest</td></tr>
+      <tr><td>+1 / &minus;1 ATR bands</td><td><span class="chip c-ph">○ PLACEHOLDER</span></td><td class="m">whole-history avg range &times; fixed multiples</td></tr>
+      <tr><td>PDH / PDL / PDMid</td><td><span class="chip c-live">● LIVE</span></td><td class="m">prior-day high / low / midpoint (real)</td></tr>
+      <tr><td>Swing High / Low</td><td><span class="chip c-live">● LIVE</span></td><td class="m">5-bar fractal, last 90 candles</td></tr>
+      <tr><td>Scenario targets / entry zones</td><td><span class="chip c-ph">○ PLACEHOLDER</span></td><td class="m">built from PDH/PDL + the avg-range &ldquo;ATR&rdquo;</td></tr>
+      <tr><td>Forecast (dashed) candle</td><td><span class="chip c-ph">○ PLACEHOLDER</span></td><td class="m">fixed 0.55/0.85/0.20 &times; avg range</td></tr>
+      <tr><td>Forecast divider line</td><td><span class="chip c-live">● LIVE</span></td><td class="m">boundary at the next trading date</td></tr>
+      <tr><td>Resolved / pending accuracy</td><td><span class="chip c-live">● LIVE</span></td><td class="m">real resolution + Brier, no look-ahead</td></tr>
+      <tr><td>Anything fabricated / hardcoded</td><td><span class="chip c-mock">✕ MOCK</span></td><td class="m">none found</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ───────────── SECTION 10 ───────────── -->
+<section class="sec" id="s10">
+  <div class="sec-hd"><span class="sec-no">10</span><h2>Gaps vs your ALKHAL1x methodology</h2></div>
+  <p>ALKHAL1x anchors levels on <span class="m">MIDPO</span> and <span class="m">RANGE = High &minus; Low</span> with fixed multipliers (<span class="m">UP1&ndash;UP5</span>, <span class="m">DO1&ndash;DO5</span>, <span class="m">MiDU</span>, <span class="m">MiDD</span>). None of that ladder is wired in yet. Here is the clean split.</p>
+
+  <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:6px;">
+    <div class="callout ca-green" style="flex:1 1 280px;margin:0;">
+      <h4 style="color:var(--green);">Keep &mdash; general-purpose</h4>
+      <ul style="margin:6px 0 0;">
+        <li>The 10 statistical signals &amp; reliability weighting</li>
+        <li>Walk-forward backtest, Brier, calibration, baselines</li>
+        <li>Signal-weight optimisation &amp; readiness scoring</li>
+        <li>Swing / BOS / CHOCH structure detection</li>
+        <li>Session &amp; hourly formation stats, gap analysis</li>
+        <li>Data-health &amp; H1/D1 consistency checks</li>
+        <li>PDH / PDL / PDMid (already real reference levels)</li>
+      </ul>
+    </div>
+    <div class="callout ca-red" style="flex:1 1 280px;margin:0;">
+      <h4 style="color:var(--red);">Replace with ALKHAL1x</h4>
+      <ul style="margin:6px 0 0;">
+        <li><strong>&ldquo;ATR&rdquo; = avg range</strong> → <span class="m">RANGE</span> of the reference day</li>
+        <li><strong>&plusmn;1 / &plusmn;1.5 / &plusmn;0.5 ATR ladder</strong> → <span class="m">UP1&ndash;5 / DO1&ndash;5</span> fixed multipliers off <span class="m">MIDPO</span></li>
+        <li><strong>PDMid as the mean</strong> → <span class="m">MIDPO</span> + <span class="m">MiDU / MiDD</span></li>
+        <li><strong>Scenario targets / entry zones</strong> → re-derive from the ALKHAL1x grid</li>
+        <li><strong>Projected forecast candle</strong> (0.55/0.85/0.20) → drop or re-anchor</li>
+        <li><strong>Next-close prediction band</strong> → re-anchor to your levels</li>
+      </ul>
+    </div>
+  </div>
+  <p class="src" style="margin-top:10px;">Net: the <em>statistical / validation brain</em> is sound and instrument-agnostic. The <em>price-level skeleton</em> (everything that turns a bias into specific prices) is the generic placeholder layer that ALKHAL1x replaces.</p>
+</section>
+
+<!-- ───────────── SECTION 11 ───────────── -->
+<section class="sec" id="s11">
+  <div class="sec-hd"><span class="sec-no">11</span><h2>Prioritised improvements</h2></div>
+
+  <h4 style="color:var(--red);">P1 &mdash; correctness / can mislead</h4>
+  <table class="tbl">
+    <thead><tr><th style="width:30%;">Issue</th><th>Why it matters / fix</th></tr></thead>
+    <tbody>
+      <tr><td><strong>&ldquo;ATR&rdquo; is a whole-history average</strong></td><td>Labelled ATR but is a flat mean of range with no true-range, smoothing, or rolling window. Bands don&rsquo;t adapt and won&rsquo;t match any platform ATR. Swap for ALKHAL1x <span class="m">RANGE</span>&times;multipliers (and/or a real rolling ATR if a statistical band is still wanted).</td></tr>
+      <tr><td><strong>&ldquo;Data Quality: HIGH&rdquo; on unvalidated data</strong></td><td>Pre-backtest, the 5th card falls back to forecast confidence and can show HIGH with zero validation. Show &ldquo;Unvalidated &mdash; run a backtest&rdquo; until a readiness score exists.</td></tr>
+      <tr><td><strong>50/50 looks like a real read</strong></td><td>When no signal clears 20 samples the engine returns a clean balanced split. Surface an explicit &ldquo;insufficient signals&rdquo; state instead.</td></tr>
+      <tr><td><strong>Neutral-card confidence ≠ engine confidence</strong></td><td>A separate neutral-share heuristic wearing the same label. Unify or rename to avoid implying it&rsquo;s the model&rsquo;s confidence.</td></tr>
+    </tbody>
+  </table>
+
+  <h4 style="color:var(--gold);margin-top:18px;">P2 &mdash; robustness / methodology</h4>
+  <table class="tbl">
+    <thead><tr><th style="width:30%;">Issue</th><th>Why it matters / fix</th></tr></thead>
+    <tbody>
+      <tr><td><strong>No recency / regime weighting</strong></td><td>All base rates use the entire history equally; a structural regime change is diluted. Consider recency decay or a rolling window.</td></tr>
+      <tr><td><strong>High-Break used as P(bull)</strong></td><td>Breaking the prior high is a proxy, not an up-close rate; it can double-count momentum. Validate or down-weight.</td></tr>
+      <tr><td><strong>Situation-Studies edges are in-sample</strong></td><td>Composite is computed on the same data and pooled (cap n=150). Walk-forward those 227 studies before trusting the composite.</td></tr>
+      <tr><td><strong>STRONG needs HIGH confidence</strong></td><td>So &ldquo;Trend &mdash; Expansion&rdquo; almost never shows until a backtest raises confidence; fresh datasets collapse to Range/Lean. Set expectations or relax the gate.</td></tr>
+      <tr><td><strong>Swing pick &amp; fixed 90-bar window</strong></td><td>&ldquo;First recent fractal&rdquo; can surface a stale or far swing. Add age/strength weighting and make the window adaptive.</td></tr>
+      <tr><td><strong>nextTradingDate skips weekends only</strong></td><td>No holiday calendar &mdash; a forecast can target a closed session. Add an exchange calendar.</td></tr>
+    </tbody>
+  </table>
+
+  <h4 style="color:var(--cyan);margin-top:18px;">P3 &mdash; consistency / presentation</h4>
+  <ul>
+    <li><strong>One source of truth.</strong> Several Chart-tab labels (neutral confidence, projected candle) are presentation-layer derivations that diverge from the canonical Overview/Forecast values. Centralise so every tab reads the same object.</li>
+    <li><strong>Calibration shrink is a coarse step function</strong> (0.6/0.7/0.8/0.9). Fine for now; revisit with isotonic/Platt once enough resolved forecasts exist.</li>
+    <li><strong>Label the placeholders in-product.</strong> A small &ldquo;generic&rdquo; tag on ATR/target lines until ALKHAL1x lands would keep the UI honest during the transition.</li>
+  </ul>
+
+  <div class="callout ca-cyan" style="margin-top:18px;">
+    <h4>Suggested integration order</h4>
+    <p style="margin:4px 0 0;">1) Replace the avg-range &ldquo;ATR&rdquo; with ALKHAL1x <span class="m">RANGE</span> + <span class="m">MIDPO</span> and the <span class="m">UP/DO/MiD</span> ladder &rarr; 2) re-anchor scenario targets, entry zones and the next-close band to that grid &rarr; 3) gate the Data-Quality card behind a real backtest &rarr; 4) unify the Chart-tab confidence/labels with the engine outputs &rarr; 5) walk-forward the Situation Studies before they vote.</p>
+  </div>
+</section>
+
+<hr class="soft" style="margin-top:34px;">
+<p class="src" style="text-align:center;color:var(--muted);">ALKHAL227 V2.5.5 &nbsp;·&nbsp; Engine transparency audit &nbsp;·&nbsp; specification only, no logic changed &nbsp;·&nbsp; generated for ALKHAL_YOUSEF_FUAD_KAMEL</p>
+
+</td></tr></tbody>
+<tfoot><tr><td class="ftr-space"></td></tr></tfoot>
+</table>
+</main>
+</x-dc>
+</body>
+</html>

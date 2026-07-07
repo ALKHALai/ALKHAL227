@@ -1,0 +1,222 @@
+{
+ "22": {
+  "name": "Failed sweep of PWL",
+  "base25": {
+   "n": 258,
+   "tN": 78,
+   "tW": 76.923,
+   "tR": 0.096,
+   "trR": 0.064,
+   "bR": -0.142,
+   "mae": 0.743,
+   "wf": [
+    0.041,
+    0.085,
+    0.095
+   ],
+   "wfPos": 3,
+   "verdict": "PASS"
+  },
+  "strict40": {
+   "n": 258,
+   "tN": 78,
+   "tW": 76.923,
+   "tR": 0.086,
+   "trR": 0.055,
+   "bR": -0.142,
+   "mae": 0.697,
+   "wf": [
+    0.027,
+    0.08,
+    0.086
+   ],
+   "wfPos": 3,
+   "verdict": "PASS"
+  },
+  "tick": {
+   "nSpot": 13,
+   "match": 13,
+   "diverge": 0,
+   "winFlip": 0,
+   "meanApprox": 0.037,
+   "meanTrue": 0.037,
+   "divs": []
+  }
+ },
+ "79": {
+  "name": "Bullish BOS after HL",
+  "base25": {
+   "n": 105,
+   "tN": 32,
+   "tW": 56.25,
+   "tR": 0.055,
+   "trR": 0.001,
+   "bR": 0.01,
+   "mae": 0.194,
+   "wf": [
+    0.013,
+    -0.022,
+    0.06
+   ],
+   "wfPos": 2,
+   "verdict": "PASS"
+  },
+  "strict40": {
+   "n": 105,
+   "tN": 32,
+   "tW": 56.25,
+   "tR": 0.055,
+   "trR": 0.001,
+   "bR": 0.01,
+   "mae": 0.194,
+   "wf": [
+    0.013,
+    -0.022,
+    0.06
+   ],
+   "wfPos": 2,
+   "verdict": "PASS"
+  },
+  "tick": {
+   "nSpot": 2,
+   "match": 2,
+   "diverge": 0,
+   "winFlip": 0,
+   "meanApprox": 0.124,
+   "meanTrue": 0.124,
+   "divs": []
+  }
+ },
+ "101": {
+  "name": "Upper wick rejection at PDH",
+  "base25": {
+   "n": 96,
+   "tN": 29,
+   "tW": 89.655,
+   "tR": 0.06,
+   "trR": 0.126,
+   "bR": 0.01,
+   "mae": 1.032,
+   "wf": [
+    0.161,
+    0.075,
+    0.082
+   ],
+   "wfPos": 3,
+   "verdict": "PASS"
+  },
+  "strict40": {
+   "n": 96,
+   "tN": 29,
+   "tW": 89.655,
+   "tR": 0.058,
+   "trR": 0.122,
+   "bR": 0.01,
+   "mae": 1.021,
+   "wf": [
+    0.157,
+    0.072,
+    0.08
+   ],
+   "wfPos": 3,
+   "verdict": "PASS"
+  },
+  "tick": {
+   "nSpot": 2,
+   "match": 2,
+   "diverge": 0,
+   "winFlip": 0,
+   "meanApprox": 0.239,
+   "meanTrue": 0.239,
+   "divs": []
+  }
+ },
+ "102": {
+  "name": "Lower wick rejection at PDL",
+  "base25": {
+   "n": 75,
+   "tN": 23,
+   "tW": 91.304,
+   "tR": 0.066,
+   "trR": 0.17,
+   "bR": 0.01,
+   "mae": 0.85,
+   "wf": [
+    0.156,
+    0.184,
+    0.076
+   ],
+   "wfPos": 3,
+   "verdict": "PASS"
+  },
+  "strict40": {
+   "n": 75,
+   "tN": 23,
+   "tW": 91.304,
+   "tR": 0.063,
+   "trR": 0.17,
+   "bR": 0.01,
+   "mae": 0.842,
+   "wf": [
+    0.156,
+    0.184,
+    0.073
+   ],
+   "wfPos": 3,
+   "verdict": "PASS"
+  },
+  "tick": {
+   "nSpot": 3,
+   "match": 3,
+   "diverge": 0,
+   "winFlip": 0,
+   "meanApprox": 0.067,
+   "meanTrue": 0.067,
+   "divs": []
+  }
+ },
+ "103": {
+  "name": "Strong body with trend",
+  "base25": {
+   "n": 561,
+   "tN": 169,
+   "tW": 52.071,
+   "tR": 0.101,
+   "trR": 0.012,
+   "bR": 0.01,
+   "mae": 0.502,
+   "wf": [
+    -0.051,
+    0.068,
+    0.1
+   ],
+   "wfPos": 2,
+   "verdict": "PASS"
+  },
+  "strict40": {
+   "n": 561,
+   "tN": 169,
+   "tW": 52.071,
+   "tR": 0.099,
+   "trR": 0.011,
+   "bR": 0.01,
+   "mae": 0.496,
+   "wf": [
+    -0.053,
+    0.068,
+    0.098
+   ],
+   "wfPos": 2,
+   "verdict": "PASS"
+  },
+  "tick": {
+   "nSpot": 24,
+   "match": 24,
+   "diverge": 0,
+   "winFlip": 0,
+   "meanApprox": -0.067,
+   "meanTrue": -0.067,
+   "divs": []
+  }
+ }
+}

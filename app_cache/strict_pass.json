@@ -1,0 +1,240 @@
+{
+ "2": {
+  "name": "Failed sweep of PDL",
+  "base25": {
+   "n": 636,
+   "tN": 191,
+   "tW": 82.199,
+   "tR": 0.125,
+   "trR": 0.129,
+   "bR": -0.109,
+   "mae": 0.854,
+   "wf": [
+    0.077,
+    0.163,
+    0.143
+   ],
+   "wfPos": 3,
+   "verdict": "PASS"
+  },
+  "strict40": {
+   "n": 636,
+   "tN": 191,
+   "tW": 82.199,
+   "tR": 0.102,
+   "trR": 0.108,
+   "bR": -0.109,
+   "mae": 0.776,
+   "wf": [
+    0.063,
+    0.139,
+    0.116
+   ],
+   "wfPos": 3,
+   "verdict": "PASS"
+  },
+  "tick": {
+   "nSpot": 22,
+   "match": 21,
+   "diverge": 1,
+   "winFlip": 1,
+   "meanApprox": 0.212,
+   "meanTrue": 0.157,
+   "divs": [
+    {
+     "date": "2026.05.08",
+     "approx": "T/0.206",
+     "tick": "S/-1.006"
+    }
+   ]
+  }
+ },
+ "3": {
+  "name": "Failed touch of PDH (rejection)",
+  "base25": {
+   "n": 136,
+   "tN": 41,
+   "tW": 100,
+   "tR": 0.343,
+   "trR": 0.362,
+   "bR": 0.11,
+   "mae": 0.603,
+   "wf": [
+    0.368,
+    0.368,
+    0.331
+   ],
+   "wfPos": 3,
+   "verdict": "PASS"
+  },
+  "strict40": {
+   "n": 136,
+   "tN": 41,
+   "tW": 100,
+   "tR": 0.343,
+   "trR": 0.362,
+   "bR": 0.11,
+   "mae": 0.603,
+   "wf": [
+    0.369,
+    0.368,
+    0.331
+   ],
+   "wfPos": 3,
+   "verdict": "PASS"
+  },
+  "tick": {
+   "nSpot": 7,
+   "match": 6,
+   "diverge": 1,
+   "winFlip": 1,
+   "meanApprox": 0.18,
+   "meanTrue": 0.036,
+   "divs": [
+    {
+     "date": "2026.02.10",
+     "approx": "T/0.003",
+     "tick": "S/-1.004"
+    }
+   ]
+  }
+ },
+ "4": {
+  "name": "Failed touch of PDL (rejection)",
+  "base25": {
+   "n": 122,
+   "tN": 37,
+   "tW": 100,
+   "tR": 0.347,
+   "trR": 0.362,
+   "bR": -0.109,
+   "mae": 0.507,
+   "wf": [
+    0.371,
+    0.344,
+    0.357
+   ],
+   "wfPos": 3,
+   "verdict": "PASS"
+  },
+  "strict40": {
+   "n": 122,
+   "tN": 37,
+   "tW": 100,
+   "tR": 0.347,
+   "trR": 0.362,
+   "bR": -0.109,
+   "mae": 0.496,
+   "wf": [
+    0.371,
+    0.344,
+    0.357
+   ],
+   "wfPos": 3,
+   "verdict": "PASS"
+  },
+  "tick": {
+   "nSpot": 6,
+   "match": 6,
+   "diverge": 0,
+   "winFlip": 0,
+   "meanApprox": 0.278,
+   "meanTrue": 0.278,
+   "divs": []
+  }
+ },
+ "10": {
+  "name": "Daily-Open reclaim after PDL break",
+  "base25": {
+   "n": 392,
+   "tN": 118,
+   "tW": 88.983,
+   "tR": 0.192,
+   "trR": 0.162,
+   "bR": -0.109,
+   "mae": 0.606,
+   "wf": [
+    0.135,
+    0.192,
+    0.186
+   ],
+   "wfPos": 3,
+   "verdict": "PASS"
+  },
+  "strict40": {
+   "n": 392,
+   "tN": 118,
+   "tW": 88.983,
+   "tR": 0.181,
+   "trR": 0.157,
+   "bR": -0.109,
+   "mae": 0.593,
+   "wf": [
+    0.133,
+    0.184,
+    0.176
+   ],
+   "wfPos": 3,
+   "verdict": "PASS"
+  },
+  "tick": {
+   "nSpot": 12,
+   "match": 11,
+   "diverge": 1,
+   "winFlip": 1,
+   "meanApprox": 0.07,
+   "meanTrue": -0.031,
+   "divs": [
+    {
+     "date": "2026.05.08",
+     "approx": "T/0.206",
+     "tick": "S/-1.006"
+    }
+   ]
+  }
+ },
+ "173": {
+  "name": "Tuesday sweep of Monday Low",
+  "base25": {
+   "n": 122,
+   "tN": 37,
+   "tW": 83.784,
+   "tR": 0.187,
+   "trR": 0.186,
+   "bR": 0.125,
+   "mae": 0.887,
+   "wf": [
+    0.161,
+    0.173,
+    0.224
+   ],
+   "wfPos": 3,
+   "verdict": "PASS"
+  },
+  "strict40": {
+   "n": 122,
+   "tN": 37,
+   "tW": 83.784,
+   "tR": 0.15,
+   "trR": 0.17,
+   "bR": 0.102,
+   "mae": 0.802,
+   "wf": [
+    0.138,
+    0.16,
+    0.192
+   ],
+   "wfPos": 3,
+   "verdict": "PASS"
+  },
+  "tick": {
+   "nSpot": 3,
+   "match": 3,
+   "diverge": 0,
+   "winFlip": 0,
+   "meanApprox": 0.771,
+   "meanTrue": 0.771,
+   "divs": []
+  }
+ }
+}

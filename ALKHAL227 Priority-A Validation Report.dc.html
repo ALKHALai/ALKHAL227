@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="report-data.js"></script>
+<style>
+  :root{
+    --ink:#23272F; --head:#0F1320; --muted:#6A7080;
+    --bg:#FFFFFF; --panel:#F6F5F1; --panel2:#FBFAF7; --line:#E4E2DC; --line2:#EEECE6;
+    --cyan:#0C7393; --blue:#0A5FCC; --gold:#A9761A; --green:#0E7E54; --red:#C5403F; --purple:#6A33C9;
+    --sans:'IBM Plex Sans',system-ui,sans-serif; --grot:'Space Grotesk',sans-serif; --mono:'JetBrains Mono',monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased;}
+  .doc{box-sizing:border-box;max-width:8.5in;margin:0 auto;background:inherit;padding:54px clamp(22px,5vw,0.8in) 96px;}
+  .doc-frame{width:100%;border-collapse:collapse;} .doc-frame td{padding:0;}
+  .hdr-space,.ftr-space{display:none;}
+  h1,h2,h3,h4{font-family:var(--grot);color:var(--head);text-wrap:balance;line-height:1.18;}
+  h1{font-size:30px;font-weight:700;letter-spacing:-0.5px;}
+  h2{font-size:19px;font-weight:700;}
+  h3{font-size:14.5px;font-weight:600;}
+  h4{font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:1.1px;color:var(--cyan);font-family:var(--mono);}
+  p,li{text-wrap:pretty;} p{margin:9px 0;} ul,ol{margin:8px 0 8px 20px;} li{margin:5px 0;}
+  strong{font-weight:600;color:var(--head);} em{color:var(--cyan);font-style:normal;font-weight:600;}
+  code,.m{font-family:var(--mono);font-size:0.88em;}
+  .sec{margin-top:38px;}
+  .sec-hd{display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--head);padding-bottom:8px;margin-bottom:14px;}
+  .sec-no{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--cyan);}
+  .lead{color:var(--muted);font-size:14px;}
+  .tbl{width:100%;border-collapse:collapse;margin:12px 0;font-size:12.4px;}
+  .tbl th{background:var(--panel);text-align:left;font-family:var(--mono);font-size:10px;letter-spacing:0.5px;text-transform:uppercase;color:#454A57;font-weight:600;padding:7px 8px;border:1px solid var(--line);vertical-align:bottom;}
+  .tbl td{padding:7px 8px;border:1px solid var(--line);vertical-align:top;line-height:1.45;}
+  .tbl tr:nth-child(even) td{background:var(--panel2);}
+  .tbl .m{font-size:11.4px;color:var(--head);} .num{font-family:var(--mono);font-size:11.4px;white-space:nowrap;}
+  .rsn{font-size:10.6px;color:var(--muted);margin-top:2px;line-height:1.35;}
+  .grp{display:flex;align-items:baseline;gap:10px;margin:20px 0 2px;}
+  .grp .gn{font-family:var(--mono);color:var(--cyan);font-size:12px;font-weight:700;}
+  .grp .gl{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-left:auto;font-weight:500;letter-spacing:0.3px;}
+  .chip{display:inline-block;font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:0.3px;padding:2px 6px;border-radius:4px;line-height:1.5;white-space:nowrap;}
+  .v-pass{background:rgba(14,126,84,0.14);color:var(--green);border:1px solid rgba(14,126,84,0.4);}
+  .v-passm{background:rgba(169,118,26,0.12);color:var(--gold);border:1px solid rgba(169,118,26,0.38);}
+  .v-fail{background:rgba(197,64,63,0.10);color:var(--red);border:1px solid rgba(197,64,63,0.34);}
+  .v-insuf{background:rgba(106,112,128,0.10);color:var(--muted);border:1px solid rgba(106,112,128,0.3);}
+  .v-na{background:rgba(106,51,201,0.08);color:var(--purple);border:1px solid rgba(106,51,201,0.3);}
+  .callout{border:1px solid var(--line);border-left-width:4px;border-radius:8px;padding:12px 15px;margin:14px 0;background:var(--panel2);font-size:13.4px;}
+  .callout h4{margin-bottom:5px;}
+  .ca-gold{border-left-color:var(--gold);} .ca-cyan{border-left-color:var(--cyan);} .ca-red{border-left-color:var(--red);} .ca-green{border-left-color:var(--green);}
+  .formula{font-family:var(--mono);font-size:12px;line-height:1.7;background:#0F1320;color:#E8EAF0;border-radius:8px;padding:12px 15px;margin:12px 0;white-space:pre-wrap;}
+  .formula .c{color:#7E879B;} .formula .v{color:#E7B86B;}
+  .kpis{display:flex;flex-wrap:wrap;gap:9px;margin:16px 0;}
+  .kpi{flex:1 1 96px;border:1px solid var(--line);border-radius:9px;padding:11px 13px;background:var(--panel2);}
+  .kpi .v{font-family:var(--mono);font-weight:700;font-size:22px;color:var(--head);line-height:1;}
+  .kpi .l{font-size:10.5px;color:var(--muted);margin-top:5px;letter-spacing:0.3px;}
+  .kpi.pass .v{color:var(--green);} .kpi.fail .v{color:var(--red);} .kpi.insuf .v{color:var(--muted);} .kpi.na .v{color:var(--purple);}
+  .meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin:12px 0 4px;font-size:12px;font-family:var(--mono);color:var(--muted);}
+  .meta b{color:var(--head);font-weight:600;}
+  .pcard{border:1px solid var(--line);border-left:4px solid var(--green);border-radius:9px;padding:11px 14px;margin:9px 0;background:var(--panel2);break-inside:avoid;}
+  .pcard.prov{border-left-color:var(--gold);}
+  .pcard .ph{display:flex;align-items:center;gap:9px;flex-wrap:wrap;}
+  .pcard .pn{font-weight:700;color:var(--head);font-size:13.5px;font-family:var(--grot);}
+  .pcard .stat{display:flex;flex-wrap:wrap;gap:5px 16px;margin:7px 0 4px;font-family:var(--mono);font-size:11.2px;color:var(--head);}
+  .pcard .stat span b{color:var(--muted);font-weight:500;}
+  .pcard .cav{font-size:11.6px;color:var(--muted);line-height:1.45;}
+  .pill{font-family:var(--mono);font-size:11px;padding:1px 6px;border-radius:4px;background:var(--panel);border:1px solid var(--line);color:var(--head);}
+  hr.soft{border:none;border-top:1px solid var(--line2);margin:16px 0;}
+  .src{font-family:var(--mono);font-size:11px;color:var(--muted);}
+  .legend-row{display:flex;flex-wrap:wrap;gap:7px 14px;margin:8px 0;font-size:11.5px;color:var(--muted);align-items:center;}
+  @page{size:letter;margin:0;}
+  @media print{
+    html{-webkit-print-color-adjust:exact;print-color-adjust:exact;} html,body{margin:0;padding:0;}
+    .doc{max-width:none !important;margin:0 !important;padding:0 0.7in !important;}
+    .hdr-space,.ftr-space{display:table-cell;height:0.65in;}
+    h1,h2,h3,h4{break-after:avoid;} .tbl tr,.callout,.formula,.kpi,.pcard,.grp{break-inside:avoid;}
+    p,li{orphans:3;widows:3;} .screen-only{display:none !important;}
+  }
+</style>
+</helmet>
+
+<main class="doc">
+<table class="doc-frame" role="presentation">
+<thead><tr><td class="hdr-space"></td></tr></thead>
+<tbody><tr><td>
+
+<p class="src" style="color:var(--cyan);font-weight:600;letter-spacing:1.5px;text-transform:uppercase;">Read-only validation report · Priority A</p>
+<h1>Situation Studies — does each hypothesis actually hold on your data?</h1>
+<p class="lead" style="margin-top:8px;">All 54 Priority-A studies, tested as event studies against your full 2016–2026 XAUUSD history using only OHLC + timestamp, following the spreadsheet's own 10-stage Test_Framework. Every number below is computed — nothing is wired into the live engine, and no study has been activated.</p>
+
+<div class="meta">
+  <span>Instrument&nbsp; <b>{{ meta.instrument }}</b></span>
+  <span>Data&nbsp; <b>{{ meta.tf }}</b></span>
+  <span>Span&nbsp; <b>{{ meta.start }} → {{ meta.end }}</b></span>
+  <span>H1 candles&nbsp; <b>{{ meta.h1 }}</b></span>
+  <span>Days&nbsp; <b>{{ meta.days }}</b> (ATR-usable {{ meta.atrDays }})</span>
+  <span>Cost&nbsp; <b>$0.30 r/t</b></span>
+</div>
+
+<div class="callout ca-red" style="margin-top:16px;">
+  <h4>Read this first — what the full-history run changes</h4>
+  <p style="margin:4px 0 0;">This pass runs on your complete <strong>XAUUSD daily history — {{ meta.days }} sessions, 2016–2026</strong>, so sample size is no longer the constraint: <strong>{{ insufN }} of 54 studies are INSUFFICIENT</strong>. The question is now purely whether each hypothesis shows a <em>positive edge after the $0.30 cost and holds up out-of-sample</em>. On that bar, <strong>{{ failN }} of 54 fail</strong> and only <strong>{{ passN }} clear it</strong>. Triggers and outcomes are measured on daily bars (next-day / 3-day horizons); the 16 <em>session-range</em> studies (Asia / London / NY) intrinsically need intraday data and are run on your H1 slice — {{ meta.h1 }} days, 2026 — so read those as the narrower test.</p>
+</div>
+
+<div class="kpis">
+  <div class="kpi"><div class="v">54</div><div class="l">Priority-A studies</div></div>
+  <div class="kpi pass"><div class="v">{{ passN }}</div><div class="l">PASS (screen)</div></div>
+  <div class="kpi fail"><div class="v">{{ failN }}</div><div class="l">FAIL vs baseline</div></div>
+  <div class="kpi insuf"><div class="v">{{ insufN }}</div><div class="l">Insufficient data</div></div>
+  <div class="kpi na"><div class="v">{{ naN }}</div><div class="l">Not testable (meta)</div></div>
+</div>
+
+<!-- METHOD -->
+<section class="sec">
+  <div class="sec-hd"><span class="sec-no">A</span><h2>How each study was tested</h2></div>
+  <p>Faithful to Test_Framework's ten stages — definition from OHLC+Datetime → derive features → measure at three horizons → compare to the row's own baseline → split out-of-sample → apply the literal accept/reject rules.</p>
+  <table class="tbl">
+    <thead><tr><th style="width:26%;">Element</th><th>What I used</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Inputs only</strong></td><td class="m">OHLC + timestamp &amp; derivatives: PDH/PDL/PDMid, PWH/PWL, Daily/Weekly Open, <strong>ATR20 (real Wilder ATR)</strong>, body/wick/range ratios, sessions, day-of-week, H1 fractal swings. No volume / news / order-flow (per the sheet's excluded list).</td></tr>
+      <tr><td><strong>Sessions</strong> (broker time)</td><td class="m">Asia 01–07, London 07–13, Early-NY 13–16, plus the day's First-H1 — computed from the <strong>H1 intraday slice (Jan–Jun 2026, {{ meta.h1 }} days)</strong>, the only true-hourly data available. These 16 session studies are therefore a 2026-only test; the other 38 use the full daily history.</td></tr>
+      <tr><td><strong>Horizons</strong></td><td class="m">H1 (next ≤3 H1 bars, 2026 slice), next-day and 3-day measured on daily bars. The verdict is taken on <strong>next-day net R</strong>; all three are reported. When a day's range spans both target and stop, order is resolved conservatively by distance from that day's open.</td></tr>
+      <tr><td><strong>Target &amp; stop</strong></td><td class="m">Each study's stated level = target, its stated invalidation = stop; ±1 ATR (0.5–0.6 ATR for intraday) fallback. A <strong>minimum-risk floor of 0.25×ATR</strong> stops a level-on-stop creating microscopic-risk trades. Outcome = hit-target-before-stop; results in <strong>R net of $0.30</strong> round-trip cost.</td></tr>
+      <tr><td><strong>Baseline</strong> (per row)</td><td class="m">Raw level break, no filter (levels/sessions/ranges) · last-candle direction (candles/structure/MTF) · yesterday-close direction (daily-open) · same signal without the day filter (Tuesday studies). A study must beat <em>its own</em> baseline's net R out-of-sample.</td></tr>
+      <tr><td><strong>Split</strong></td><td class="m">70 / 30 time split + 3-fold walk-forward where n ≥ 45.</td></tr>
+    </tbody>
+  </table>
+  <div class="formula"><span class="c">// Accept (Test_Framework row 6) — all required</span>
+sufficient cases  : ≥30 total AND ≥10 out-of-sample
+positive edge     : mean net R(test) &gt; 0  (after $0.30 cost)
+beats baseline    : net R(test) &gt; baseline net R(test)
+OOS stability     : train and test net R share the same positive sign
+tradeable MAE     : average adverse excursion ≤ 2R
+<span class="c">// Reject (row 7): below baseline · too few cases · train/test sign flip · MAE &gt; 2R</span></div>
+  <div class="legend-row">
+    <span><span class="chip v-pass">PASS</span> clears every rule + (where run) positive walk-forward</span>
+    <span><span class="chip v-passm">PASS · prov.</span> clears the rules but thin edge or OOS n≈10</span>
+    <span><span class="chip v-fail">FAIL</span> below baseline / unstable / untradeable</span>
+    <span><span class="chip v-insuf">INSUFF.</span> &lt;30/10 occurrences</span>
+    <span><span class="chip v-na">N/A</span> needs the engine signal</span>
+  </div>
+</section>
+
+<!-- CATEGORY SUMMARY -->
+<section class="sec">
+  <div class="sec-hd"><span class="sec-no">B</span><h2>Which categories work on your data</h2></div>
+  <p class="lead">The grouped scoreboard you asked for. With the full history every category is testable, so the dividing line is now whether the edge survives costs and stays positive out-of-sample. The hypotheses that hold up cluster in <strong>previous-day levels, candle-rejection setups and the day-of-week sweep</strong>; daily-open studies, ATR/compression and most session-range studies do not clear the bar.</p>
+  <table class="tbl">
+    <thead><tr><th style="width:6%;">#</th><th>Sub-category</th><th style="width:11%;">Studies</th><th style="width:11%;">Pass</th><th style="width:11%;">Fail</th><th style="width:13%;">Insuff.</th><th style="width:9%;">N/A</th></tr></thead>
+    <tbody>
+      <sc-for list="{{ catRows }}" as="c" hint-placeholder-count="11">
+        <tr>
+          <td class="num">{{ c.cat }}</td>
+          <td>{{ c.catEn }}</td>
+          <td class="num">{{ c.total }}</td>
+          <td class="num" style="color:var(--green);font-weight:700;">{{ c.pass }}</td>
+          <td class="num" style="color:var(--red);">{{ c.fail }}</td>
+          <td class="num" style="color:var(--muted);">{{ c.insuf }}</td>
+          <td class="num" style="color:var(--purple);">{{ c.na }}</td>
+        </tr>
+      </sc-for>
+    </tbody>
+  </table>
+</section>
+
+<!-- PASS SHORTLIST -->
+<section class="sec">
+  <div class="sec-hd"><span class="sec-no">C</span><h2>The {{ passN }} that passed — with the honest fine print</h2></div>
+  <p class="lead">Each cleared positive net-R after the $0.30 cost, beat its own baseline out-of-sample, and stayed positive in both the train and the test split across the full history. The <strong>next-day (full)</strong> figure is the <em>same number</em> shown for this study in the master table (D); the <strong>out-of-sample</strong> figures are the held-back 30% test split the verdict is judged on. Sample sizes are large (hundreds to thousands of occurrences) — these are the studies worth a closer, stricter look, <strong>not yet rules to trade</strong>.</p>
+  <sc-for list="{{ passList }}" as="p" hint-placeholder-count="11">
+    <div class="pcard">
+      <div class="ph"><span class="pn">#{{ p.id }} · {{ p.name }}</span><span class="{{ p.badgeClass }}">{{ p.badge }}</span></div>
+      <div class="stat">
+        <span><b>n (all)</b> {{ p.nAll }}</span>
+        <span><b>next-day, full</b> {{ p.ndFull }}</span>
+        <span><b>OOS n</b> {{ p.oos }}</span>
+        <span><b>OOS win</b> {{ p.oosWin }}</span>
+        <span><b>OOS net R</b> {{ p.oosR }}</span>
+        <span><b>baseline</b> {{ p.base }}</span>
+        <span><b>train R</b> {{ p.train }}</span>
+        <span><b>walk-fwd</b> {{ p.wf }}</span>
+      </div>
+      <div class="cav">{{ p.caveat }}</div>
+    </div>
+  </sc-for>
+</section>
+
+<!-- FULL TABLE -->
+<section class="sec">
+  <div class="sec-hd"><span class="sec-no">D</span><h2>Every Priority-A study</h2></div>
+  <p class="lead">All 54, grouped by sub-category. <span class="m">n</span> = qualifying occurrences found · <span class="m">OOS</span> = out-of-sample test count · <span class="m">Next-day</span> = full-sample win% · net R · <span class="m">H1 / 3-day</span> = mean net R at those horizons.</p>
+  <sc-for list="{{ grouped }}" as="gp" hint-placeholder-count="11">
+    <div class="grp"><span class="gn">{{ gp.cat }}</span><h3>{{ gp.catEn }}</h3><span class="gl">{{ gp.line }}</span></div>
+    <table class="tbl">
+      <thead><tr><th style="width:6%;">ID</th><th style="width:34%;">Study &amp; verdict reason</th><th style="width:7%;">n</th><th style="width:7%;">OOS</th><th style="width:17%;">Next-day</th><th style="width:9%;">H1</th><th style="width:9%;">3-day</th><th style="width:11%;">Verdict</th></tr></thead>
+      <tbody>
+        <sc-for list="{{ gp.rows }}" as="row" hint-placeholder-count="4">
+          <tr>
+            <td class="num">{{ row.id }}</td>
+            <td><strong>{{ row.name }}</strong><div class="rsn">{{ row.reason }}</div></td>
+            <td class="num">{{ row.n }}</td>
+            <td class="num">{{ row.oos }}</td>
+            <td class="num">{{ row.nd }}</td>
+            <td class="num">{{ row.h1 }}</td>
+            <td class="num">{{ row.d3 }}</td>
+            <td><span class="{{ row.vClass }}">{{ row.vLabel }}</span></td>
+          </tr>
+        </sc-for>
+      </tbody>
+    </table>
+  </sc-for>
+</section>
+
+<!-- CAVEATS -->
+<section class="sec">
+  <div class="sec-hd"><span class="sec-no">E</span><h2>Limitations &amp; what the 10-year run will change</h2></div>
+  <ul>
+    <li><strong>One instrument.</strong> XAUUSD only, 2016–2026. The full decade spans several regimes, which is a strength — but an edge that survives on gold may not transfer to other symbols; multi-instrument confirmation is the next gate.</li>
+    <li><strong>Outcomes are daily-bar, not tick-exact.</strong> Next-day and 3-day results read each day's high/low/close; when a single day touches both target and stop, the order is inferred from the open (conservative), not from the true intraday path. This slightly understates win-rate on wide days. Re-running outcomes on full H1 would tighten the borderline verdicts.</li>
+    <li><strong>Session studies are a 2026-only test.</strong> Asia/London/NY/First-H1 ranges need intraday data; only ~5 months of true H1 was loadable here, so those 16 verdicts rest on a far smaller, single-regime sample than the other 38.</li>
+    <li><strong>Operationalisation choices are documented, not neutral.</strong> Daily-candle proxies for sweeps/wicks/BOS, ATR-fallback target &amp; stop, a 0.25×ATR minimum-risk floor, and the per-row baseline definitions each move n and the PASS/FAIL line. Stricter trigger definitions would cut samples and verdicts both ways.</li>
+    <li><strong>Category 12 (engine-integration) is intentionally untested.</strong> Studies 224–226 score the ALKHAL227 forecast itself as an input — out of scope for a standalone OHLC pass and explicitly not wired in here.</li>
+  </ul>
+  <div class="callout ca-cyan">
+    <h4>Recommended next step</h4>
+    <p style="margin:4px 0 0;">For the {{ passN }} that passed, the next step is a stricter pass: re-run their outcomes on full H1 (tick-order, not daily proxy), extend the session studies beyond the 2026 slice, and add a second instrument. Only studies that survive all three should be considered for wiring — and even then you decide which, and how.</p>
+  </div>
+</section>
+
+<hr class="soft" style="margin-top:30px;">
+<p class="src" style="text-align:center;color:var(--muted);">ALKHAL227 · Priority-A Situation-Studies validation · {{ meta.instrument }} {{ meta.start }}→{{ meta.end }} · read-only, no engine changes · generated for ALKHAL_YOUSEF_FUAD_KAMEL</p>
+
+</td></tr></tbody>
+<tfoot><tr><td class="ftr-space"></td></tr></tfoot>
+</table>
+</main>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount(){ if (typeof window !== 'undefined' && window.ALKHAL_RESULTS && !this._did){ this._did = true; this.forceUpdate(); } }
+  renderVals(){
+    const D = (typeof window !== 'undefined' && window.ALKHAL_RESULTS)
+      ? window.ALKHAL_RESULTS
+      : { rows:[], catSummary:[], totals:{PASS:0,FAIL:0,INSUFFICIENT:0,NOT_TESTABLE:0}, meta:{} };
+    const r2 = v => Math.round(v*100)/100;
+    const fmtR = v => (v==null||isNaN(v)) ? '\u2014' : (v>0?'+':(v<0?'\u2212':'')) + Math.abs(r2(v)).toFixed(2) + 'R';
+    const fmtW = v => v==null ? '\u2014' : v + '%';
+    const vClass = r => r.verdict==='PASS' ? (r.strength==='strong'?'chip v-pass':'chip v-passm')
+      : r.verdict==='FAIL' ? 'chip v-fail' : r.verdict==='INSUFFICIENT' ? 'chip v-insuf' : 'chip v-na';
+    const vLabel = r => r.verdict==='PASS' ? (r.strength==='strong'?'PASS':'PASS \u00b7 prov.')
+      : r.verdict==='INSUFFICIENT' ? 'INSUFF.' : r.verdict==='NOT_TESTABLE' ? 'N/A' : 'FAIL';
+    const rowFmt = r => ({
+      id:r.id, name:r.name, reason:r.reason, n:(r.n!=null?r.n:0), oos:(r.tN!=null?r.tN:'\u2014'),
+      nd:(r.ndW!=null ? fmtW(r.ndW)+' \u00b7 '+fmtR(r.ndR) : '\u2014'),
+      h1:fmtR(r.h1R), d3:fmtR(r.d3R), vClass:vClass(r), vLabel:vLabel(r)
+    });
+    const order = ['1','2','3','4','5','6','7','8','9','11','12'];
+    const grouped = order.map(c => {
+      const cs = (D.catSummary||[]).find(x => x.cat===c) || { catEn:'' };
+      const rr = (D.rows||[]).filter(x => x.cat===c);
+      const line = (cs.PASS||0)+' pass \u00b7 '+(cs.FAIL||0)+' fail \u00b7 '+(cs.INSUFFICIENT||0)+' insuff.'+(cs.NOT_TESTABLE?(' \u00b7 '+cs.NOT_TESTABLE+' n/a'):'');
+      return { cat:c, catEn:cs.catEn, line, rows: rr.map(rowFmt) };
+    }).filter(g => g.rows.length);
+    const passList = (D.rows||[]).filter(r => r.verdict==='PASS')
+      .sort((a,b) => ((a.strength==='strong'?0:1)-(b.strength==='strong'?0:1)) || ((b.tR||0)-(a.tR||0)))
+      .map(r => ({
+        id:r.id, name:r.name,
+        badge: r.strength==='strong'?'PASS':'PASS \u00b7 provisional',
+        badgeClass: r.strength==='strong'?'chip v-pass':'chip v-passm',
+        oos:(r.tN!=null?r.tN:'\u2014'), win:fmtW(r.tW), test:fmtR(r.tR), base:fmtR(r.bR), train:fmtR(r.trR),
+        nAll:(r.n!=null?r.n:0),
+        ndFull:(r.ndW!=null ? fmtW(r.ndW)+' \u00b7 '+fmtR(r.ndR) : '\u2014'),
+        oosWin:fmtW(r.tW), oosR:fmtR(r.tR),
+        wf: r.wf ? r.wf.map(x=>fmtR(x)).join('  /  ') : 'not run (n<45)',
+        caveat: r.strength==='strong'
+          ? 'Meets the edge and sample thresholds and, where computed, positive walk-forward folds \u2014 but OOS n is still '+r.tN+', so promising rather than proven.'
+          : 'Edge is thin or OOS n\u224810 \u2014 a provisional signal only; needs the 10-year set to confirm.'
+      }));
+    const catRows = (D.catSummary||[]).map(c => ({
+      cat:c.cat, catEn:c.catEn, total:c.total, pass:c.PASS, fail:c.FAIL, insuf:c.INSUFFICIENT, na:c.NOT_TESTABLE
+    }));
+    const t = D.totals || {};
+    return {
+      meta: D.meta || {}, grouped, passList, catRows,
+      passN: t.PASS||0, failN: t.FAIL||0, insufN: t.INSUFFICIENT||0, naN: t.NOT_TESTABLE||0
+    };
+  }
+}
+</script>
+</body>
+</html>

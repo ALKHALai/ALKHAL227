@@ -1,0 +1,5387 @@
+[
+ {
+  "id": "1",
+  "category": "1) مستويات اليوم السابق",
+  "name": "Sweep فاشل عند قمة اليوم السابق PDH",
+  "baseline": "كسر المستوى والاحتفاظ به دون فلتر",
+  "nTotal": 23,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=23 total / 7 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 23,
+     "win": 21.7,
+     "avgNetR": 0.082,
+     "mae": 0.3,
+     "mfe": 0.35
+    },
+    "train": {
+     "n": 16,
+     "win": 12.5,
+     "avgNetR": 0.012,
+     "mae": 0.39,
+     "mfe": 0.33
+    },
+    "test": {
+     "n": 7,
+     "win": 42.9,
+     "avgNetR": 0.242,
+     "mae": 0.07,
+     "mfe": 0.41
+    },
+    "baseTest": {
+     "n": 12,
+     "win": 0,
+     "avgNetR": -0.231,
+     "mae": 0.66,
+     "mfe": 0.53
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 23,
+     "win": 69.6,
+     "avgNetR": 0.234,
+     "mae": 0.47,
+     "mfe": 0.81
+    },
+    "train": {
+     "n": 16,
+     "win": 56.3,
+     "avgNetR": 0.102,
+     "mae": 0.64,
+     "mfe": 0.87
+    },
+    "test": {
+     "n": 7,
+     "win": 100,
+     "avgNetR": 0.538,
+     "mae": 0.08,
+     "mfe": 0.67
+    },
+    "baseTest": {
+     "n": 12,
+     "win": 8.3,
+     "avgNetR": -0.593,
+     "mae": 1.29,
+     "mfe": 1
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 22,
+     "win": 68.2,
+     "avgNetR": 0.226,
+     "mae": 0.54,
+     "mfe": 0.84
+    },
+    "train": {
+     "n": 15,
+     "win": 53.3,
+     "avgNetR": 0.036,
+     "mae": 0.75,
+     "mfe": 0.87
+    },
+    "test": {
+     "n": 7,
+     "win": 100,
+     "avgNetR": 0.634,
+     "mae": 0.08,
+     "mfe": 0.78
+    },
+    "baseTest": {
+     "n": 11,
+     "win": 9.1,
+     "avgNetR": -0.555,
+     "mae": 1.19,
+     "mfe": 0.84
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "2",
+  "category": "1) مستويات اليوم السابق",
+  "name": "Sweep فاشل عند قاع اليوم السابق PDL",
+  "baseline": "كسر المستوى والاحتفاظ به دون فلتر",
+  "nTotal": 29,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=29 total / 9 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 29,
+     "win": 37.9,
+     "avgNetR": -0.1,
+     "mae": 0.55,
+     "mfe": 0.41
+    },
+    "train": {
+     "n": 20,
+     "win": 25,
+     "avgNetR": -0.225,
+     "mae": 0.64,
+     "mfe": 0.33
+    },
+    "test": {
+     "n": 9,
+     "win": 66.7,
+     "avgNetR": 0.18,
+     "mae": 0.34,
+     "mfe": 0.57
+    },
+    "baseTest": {
+     "n": 13,
+     "win": 0,
+     "avgNetR": -0.433,
+     "mae": 0.76,
+     "mfe": 0.34
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 29,
+     "win": 58.6,
+     "avgNetR": -0.164,
+     "mae": 0.74,
+     "mfe": 0.49
+    },
+    "train": {
+     "n": 20,
+     "win": 50,
+     "avgNetR": -0.311,
+     "mae": 0.87,
+     "mfe": 0.41
+    },
+    "test": {
+     "n": 9,
+     "win": 77.8,
+     "avgNetR": 0.163,
+     "mae": 0.47,
+     "mfe": 0.65
+    },
+    "baseTest": {
+     "n": 13,
+     "win": 23.1,
+     "avgNetR": 0.227,
+     "mae": 1.03,
+     "mfe": 1.52
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 28,
+     "win": 57.1,
+     "avgNetR": -0.218,
+     "mae": 0.77,
+     "mfe": 0.47
+    },
+    "train": {
+     "n": 19,
+     "win": 52.6,
+     "avgNetR": -0.318,
+     "mae": 0.83,
+     "mfe": 0.43
+    },
+    "test": {
+     "n": 9,
+     "win": 66.7,
+     "avgNetR": -0.005,
+     "mae": 0.65,
+     "mfe": 0.57
+    },
+    "baseTest": {
+     "n": 13,
+     "win": 30.8,
+     "avgNetR": 0.529,
+     "mae": 0.96,
+     "mfe": 1.81
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "3",
+  "category": "1) مستويات اليوم السابق",
+  "name": "فشل لمس PDH دون اختراق",
+  "baseline": "انعكاس الشمعة السابقة أو استمرارها حسب الحالة",
+  "nTotal": 16,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=16 total / 5 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 16,
+     "win": 25,
+     "avgNetR": 0.129,
+     "mae": 0.28,
+     "mfe": 0.48
+    },
+    "train": {
+     "n": 11,
+     "win": 36.4,
+     "avgNetR": 0.094,
+     "mae": 0.28,
+     "mfe": 0.47
+    },
+    "test": {
+     "n": 5,
+     "win": 0,
+     "avgNetR": 0.205,
+     "mae": 0.3,
+     "mfe": 0.49
+    },
+    "baseTest": {
+     "n": 12,
+     "win": 0,
+     "avgNetR": -0.231,
+     "mae": 0.66,
+     "mfe": 0.53
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 16,
+     "win": 50,
+     "avgNetR": -0.134,
+     "mae": 0.74,
+     "mfe": 0.68
+    },
+    "train": {
+     "n": 11,
+     "win": 45.5,
+     "avgNetR": -0.278,
+     "mae": 0.75,
+     "mfe": 0.61
+    },
+    "test": {
+     "n": 5,
+     "win": 60,
+     "avgNetR": 0.183,
+     "mae": 0.73,
+     "mfe": 0.84
+    },
+    "baseTest": {
+     "n": 12,
+     "win": 8.3,
+     "avgNetR": -0.593,
+     "mae": 1.29,
+     "mfe": 1
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 15,
+     "win": 53.3,
+     "avgNetR": -0.118,
+     "mae": 0.71,
+     "mfe": 0.71
+    },
+    "train": {
+     "n": 10,
+     "win": 40,
+     "avgNetR": -0.431,
+     "mae": 0.81,
+     "mfe": 0.61
+    },
+    "test": {
+     "n": 5,
+     "win": 80,
+     "avgNetR": 0.507,
+     "mae": 0.52,
+     "mfe": 0.92
+    },
+    "baseTest": {
+     "n": 11,
+     "win": 9.1,
+     "avgNetR": -0.555,
+     "mae": 1.19,
+     "mfe": 0.84
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "4",
+  "category": "1) مستويات اليوم السابق",
+  "name": "فشل لمس PDL دون اختراق",
+  "baseline": "انعكاس الشمعة السابقة أو استمرارها حسب الحالة",
+  "nTotal": 17,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=16 total / 5 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 17,
+     "win": 23.5,
+     "avgNetR": -0.11,
+     "mae": 0.64,
+     "mfe": 0.41
+    },
+    "train": {
+     "n": 11,
+     "win": 36.4,
+     "avgNetR": -0.008,
+     "mae": 0.62,
+     "mfe": 0.51
+    },
+    "test": {
+     "n": 6,
+     "win": 0,
+     "avgNetR": -0.296,
+     "mae": 0.69,
+     "mfe": 0.22
+    },
+    "baseTest": {
+     "n": 13,
+     "win": 0,
+     "avgNetR": -0.433,
+     "mae": 0.76,
+     "mfe": 0.34
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 16,
+     "win": 50,
+     "avgNetR": -0.019,
+     "mae": 0.95,
+     "mfe": 0.65
+    },
+    "train": {
+     "n": 11,
+     "win": 63.6,
+     "avgNetR": 0.172,
+     "mae": 0.75,
+     "mfe": 0.77
+    },
+    "test": {
+     "n": 5,
+     "win": 20,
+     "avgNetR": -0.441,
+     "mae": 1.39,
+     "mfe": 0.38
+    },
+    "baseTest": {
+     "n": 13,
+     "win": 23.1,
+     "avgNetR": 0.227,
+     "mae": 1.03,
+     "mfe": 1.52
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 16,
+     "win": 50,
+     "avgNetR": 0.007,
+     "mae": 0.95,
+     "mfe": 0.66
+    },
+    "train": {
+     "n": 11,
+     "win": 63.6,
+     "avgNetR": 0.172,
+     "mae": 0.75,
+     "mfe": 0.77
+    },
+    "test": {
+     "n": 5,
+     "win": 20,
+     "avgNetR": -0.357,
+     "mae": 1.39,
+     "mfe": 0.4
+    },
+    "baseTest": {
+     "n": 13,
+     "win": 30.8,
+     "avgNetR": 0.529,
+     "mae": 0.96,
+     "mfe": 1.81
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "5",
+  "category": "1) مستويات اليوم السابق",
+  "name": "اختراق PDH مع ثبات",
+  "baseline": "انعكاس الشمعة السابقة أو استمرارها حسب الحالة",
+  "nTotal": 27,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=27 total / 9 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 27,
+     "win": 0,
+     "avgNetR": -0.059,
+     "mae": 0.62,
+     "mfe": 0.61
+    },
+    "train": {
+     "n": 18,
+     "win": 0,
+     "avgNetR": -0.083,
+     "mae": 0.68,
+     "mfe": 0.57
+    },
+    "test": {
+     "n": 9,
+     "win": 0,
+     "avgNetR": -0.013,
+     "mae": 0.51,
+     "mfe": 0.69
+    },
+    "baseTest": {
+     "n": 12,
+     "win": 0,
+     "avgNetR": -0.231,
+     "mae": 0.66,
+     "mfe": 0.53
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 27,
+     "win": 11.1,
+     "avgNetR": -0.384,
+     "mae": 1.22,
+     "mfe": 1.41
+    },
+    "train": {
+     "n": 18,
+     "win": 11.1,
+     "avgNetR": -0.349,
+     "mae": 1.24,
+     "mfe": 1.51
+    },
+    "test": {
+     "n": 9,
+     "win": 11.1,
+     "avgNetR": -0.454,
+     "mae": 1.17,
+     "mfe": 1.23
+    },
+    "baseTest": {
+     "n": 12,
+     "win": 8.3,
+     "avgNetR": -0.593,
+     "mae": 1.29,
+     "mfe": 1
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 26,
+     "win": 11.5,
+     "avgNetR": -0.317,
+     "mae": 1.22,
+     "mfe": 1.39
+    },
+    "train": {
+     "n": 18,
+     "win": 11.1,
+     "avgNetR": -0.287,
+     "mae": 1.24,
+     "mfe": 1.53
+    },
+    "test": {
+     "n": 8,
+     "win": 12.5,
+     "avgNetR": -0.384,
+     "mae": 1.18,
+     "mfe": 1.06
+    },
+    "baseTest": {
+     "n": 11,
+     "win": 9.1,
+     "avgNetR": -0.555,
+     "mae": 1.19,
+     "mfe": 0.84
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "6",
+  "category": "1) مستويات اليوم السابق",
+  "name": "كسر PDL مع ثبات",
+  "baseline": "انعكاس الشمعة السابقة أو استمرارها حسب الحالة",
+  "nTotal": 33,
+  "verdict": "PASS",
+  "verdictHorizon": "next-day",
+  "reason": "OOS net +1.45R/trade, beats baseline 0.227R, train+test both positive, MAE 0.83R",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 33,
+     "win": 3,
+     "avgNetR": 0.143,
+     "mae": 0.67,
+     "mfe": 0.93
+    },
+    "train": {
+     "n": 23,
+     "win": 4.3,
+     "avgNetR": 0.112,
+     "mae": 0.78,
+     "mfe": 1.04
+    },
+    "test": {
+     "n": 10,
+     "win": 0,
+     "avgNetR": 0.215,
+     "mae": 0.42,
+     "mfe": 0.67
+    },
+    "baseTest": {
+     "n": 13,
+     "win": 0,
+     "avgNetR": -0.433,
+     "mae": 0.76,
+     "mfe": 0.34
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 32,
+     "win": 28.1,
+     "avgNetR": 0.593,
+     "mae": 1.02,
+     "mfe": 2.05
+    },
+    "train": {
+     "n": 22,
+     "win": 22.7,
+     "avgNetR": 0.203,
+     "mae": 1.1,
+     "mfe": 1.8
+    },
+    "test": {
+     "n": 10,
+     "win": 40,
+     "avgNetR": 1.45,
+     "mae": 0.83,
+     "mfe": 2.61
+    },
+    "baseTest": {
+     "n": 13,
+     "win": 23.1,
+     "avgNetR": 0.227,
+     "mae": 1.03,
+     "mfe": 1.52
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 31,
+     "win": 32.3,
+     "avgNetR": 0.642,
+     "mae": 1.03,
+     "mfe": 2.17
+    },
+    "train": {
+     "n": 21,
+     "win": 28.6,
+     "avgNetR": 0.407,
+     "mae": 1.09,
+     "mfe": 1.99
+    },
+    "test": {
+     "n": 10,
+     "win": 40,
+     "avgNetR": 1.136,
+     "mae": 0.9,
+     "mfe": 2.55
+    },
+    "baseTest": {
+     "n": 13,
+     "win": 30.8,
+     "avgNetR": 0.529,
+     "mae": 0.96,
+     "mfe": 1.81
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "10",
+  "category": "1) مستويات اليوم السابق",
+  "name": "استرداد Daily Open بعد كسر PDL",
+  "baseline": "انعكاس الشمعة السابقة أو استمرارها حسب الحالة",
+  "nTotal": 19,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=19 total / 6 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 19,
+     "win": 0,
+     "avgNetR": -0.055,
+     "mae": 0.7,
+     "mfe": 0.53
+    },
+    "train": {
+     "n": 13,
+     "win": 0,
+     "avgNetR": -0.232,
+     "mae": 0.91,
+     "mfe": 0.4
+    },
+    "test": {
+     "n": 6,
+     "win": 0,
+     "avgNetR": 0.327,
+     "mae": 0.26,
+     "mfe": 0.8
+    },
+    "baseTest": {
+     "n": 6,
+     "win": 0,
+     "avgNetR": -0.033,
+     "mae": 0.18,
+     "mfe": 0.13
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 19,
+     "win": 26.3,
+     "avgNetR": -0.022,
+     "mae": 1.07,
+     "mfe": 1.07
+    },
+    "train": {
+     "n": 13,
+     "win": 23.1,
+     "avgNetR": -0.135,
+     "mae": 1.18,
+     "mfe": 0.84
+    },
+    "test": {
+     "n": 6,
+     "win": 33.3,
+     "avgNetR": 0.223,
+     "mae": 0.85,
+     "mfe": 1.59
+    },
+    "baseTest": {
+     "n": 6,
+     "win": 16.7,
+     "avgNetR": -0.033,
+     "mae": 0.55,
+     "mfe": 0.5
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 18,
+     "win": 22.2,
+     "avgNetR": -0.122,
+     "mae": 1.29,
+     "mfe": 1.09
+    },
+    "train": {
+     "n": 12,
+     "win": 25,
+     "avgNetR": -0.219,
+     "mae": 1.35,
+     "mfe": 0.84
+    },
+    "test": {
+     "n": 6,
+     "win": 16.7,
+     "avgNetR": 0.07,
+     "mae": 1.18,
+     "mfe": 1.6
+    },
+    "baseTest": {
+     "n": 6,
+     "win": 33.3,
+     "avgNetR": 0.151,
+     "mae": 0.46,
+     "mfe": 0.72
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "11",
+  "category": "1) مستويات اليوم السابق",
+  "name": "فقدان Daily Open بعد كسر PDH",
+  "baseline": "انعكاس الشمعة السابقة أو استمرارها حسب الحالة",
+  "nTotal": 18,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=18 total / 6 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 18,
+     "win": 16.7,
+     "avgNetR": 0.133,
+     "mae": 0.47,
+     "mfe": 0.51
+    },
+    "train": {
+     "n": 12,
+     "win": 16.7,
+     "avgNetR": 0.034,
+     "mae": 0.52,
+     "mfe": 0.49
+    },
+    "test": {
+     "n": 6,
+     "win": 16.7,
+     "avgNetR": 0.33,
+     "mae": 0.37,
+     "mfe": 0.54
+    },
+    "baseTest": {
+     "n": 6,
+     "win": 0,
+     "avgNetR": -0.1,
+     "mae": 0.15,
+     "mfe": 0.1
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 18,
+     "win": 55.6,
+     "avgNetR": 0.713,
+     "mae": 0.62,
+     "mfe": 1.39
+    },
+    "train": {
+     "n": 12,
+     "win": 50,
+     "avgNetR": 0.326,
+     "mae": 0.71,
+     "mfe": 1.08
+    },
+    "test": {
+     "n": 6,
+     "win": 66.7,
+     "avgNetR": 1.487,
+     "mae": 0.44,
+     "mfe": 2.02
+    },
+    "baseTest": {
+     "n": 6,
+     "win": 0,
+     "avgNetR": -0.396,
+     "mae": 0.7,
+     "mfe": 0.15
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 18,
+     "win": 55.6,
+     "avgNetR": 0.464,
+     "mae": 0.66,
+     "mfe": 1.4
+    },
+    "train": {
+     "n": 12,
+     "win": 50,
+     "avgNetR": 0.146,
+     "mae": 0.75,
+     "mfe": 1.09
+    },
+    "test": {
+     "n": 6,
+     "win": 66.7,
+     "avgNetR": 1.099,
+     "mae": 0.49,
+     "mfe": 2.02
+    },
+    "baseTest": {
+     "n": 6,
+     "win": 0,
+     "avgNetR": -0.346,
+     "mae": 0.81,
+     "mfe": 0.31
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "21",
+  "category": "2) مستويات الأسبوع والشهر",
+  "name": "Sweep فاشل لقمة الأسبوع السابق",
+  "baseline": "اختبار نفس المستوى دون فلتر أسبوعي",
+  "nTotal": 13,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=13 total / 4 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 13,
+     "win": 23.1,
+     "avgNetR": 0.292,
+     "mae": 0.26,
+     "mfe": 0.54
+    },
+    "train": {
+     "n": 9,
+     "win": 22.2,
+     "avgNetR": 0.256,
+     "mae": 0.25,
+     "mfe": 0.53
+    },
+    "test": {
+     "n": 4,
+     "win": 25,
+     "avgNetR": 0.373,
+     "mae": 0.27,
+     "mfe": 0.55
+    },
+    "baseTest": {
+     "n": 7,
+     "win": 0,
+     "avgNetR": -0.652,
+     "mae": 0.91,
+     "mfe": 0.12
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 13,
+     "win": 61.5,
+     "avgNetR": 0.402,
+     "mae": 0.4,
+     "mfe": 1.16
+    },
+    "train": {
+     "n": 9,
+     "win": 55.6,
+     "avgNetR": 0.318,
+     "mae": 0.41,
+     "mfe": 1.19
+    },
+    "test": {
+     "n": 4,
+     "win": 75,
+     "avgNetR": 0.594,
+     "mae": 0.37,
+     "mfe": 1.09
+    },
+    "baseTest": {
+     "n": 7,
+     "win": 0,
+     "avgNetR": -1.009,
+     "mae": 1.17,
+     "mfe": 0.19
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 12,
+     "win": 75,
+     "avgNetR": 0.336,
+     "mae": 0.43,
+     "mfe": 1.22
+    },
+    "train": {
+     "n": 8,
+     "win": 75,
+     "avgNetR": 0.444,
+     "mae": 0.46,
+     "mfe": 1.44
+    },
+    "test": {
+     "n": 4,
+     "win": 75,
+     "avgNetR": 0.121,
+     "mae": 0.36,
+     "mfe": 0.77
+    },
+    "baseTest": {
+     "n": 7,
+     "win": 0,
+     "avgNetR": -1.008,
+     "mae": 1.18,
+     "mfe": 0.32
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "22",
+  "category": "2) مستويات الأسبوع والشهر",
+  "name": "Sweep فاشل لقاع الأسبوع السابق",
+  "baseline": "اختبار نفس المستوى دون فلتر أسبوعي",
+  "nTotal": 18,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=18 total / 6 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 18,
+     "win": 16.7,
+     "avgNetR": -0.034,
+     "mae": 0.34,
+     "mfe": 0.31
+    },
+    "train": {
+     "n": 12,
+     "win": 16.7,
+     "avgNetR": -0.042,
+     "mae": 0.36,
+     "mfe": 0.33
+    },
+    "test": {
+     "n": 6,
+     "win": 16.7,
+     "avgNetR": -0.02,
+     "mae": 0.29,
+     "mfe": 0.27
+    },
+    "baseTest": {
+     "n": 10,
+     "win": 0,
+     "avgNetR": -0.014,
+     "mae": 0.62,
+     "mfe": 0.65
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 18,
+     "win": 33.3,
+     "avgNetR": -0.002,
+     "mae": 0.62,
+     "mfe": 0.62
+    },
+    "train": {
+     "n": 12,
+     "win": 33.3,
+     "avgNetR": -0.168,
+     "mae": 0.76,
+     "mfe": 0.51
+    },
+    "test": {
+     "n": 6,
+     "win": 33.3,
+     "avgNetR": 0.332,
+     "mae": 0.35,
+     "mfe": 0.85
+    },
+    "baseTest": {
+     "n": 10,
+     "win": 10,
+     "avgNetR": -0.509,
+     "mae": 1.25,
+     "mfe": 1.41
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 17,
+     "win": 47.1,
+     "avgNetR": 0.106,
+     "mae": 0.67,
+     "mfe": 0.73
+    },
+    "train": {
+     "n": 11,
+     "win": 36.4,
+     "avgNetR": -0.231,
+     "mae": 0.8,
+     "mfe": 0.55
+    },
+    "test": {
+     "n": 6,
+     "win": 66.7,
+     "avgNetR": 0.725,
+     "mae": 0.45,
+     "mfe": 1.05
+    },
+    "baseTest": {
+     "n": 9,
+     "win": 11.1,
+     "avgNetR": -0.454,
+     "mae": 1.25,
+     "mfe": 1.25
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "23",
+  "category": "2) مستويات الأسبوع والشهر",
+  "name": "اختراق PWH مع ثبات",
+  "baseline": "اختبار نفس المستوى دون فلتر أسبوعي",
+  "nTotal": 18,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=18 total / 6 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 18,
+     "win": 0,
+     "avgNetR": -0.265,
+     "mae": 0.67,
+     "mfe": 0.33
+    },
+    "train": {
+     "n": 12,
+     "win": 0,
+     "avgNetR": -0.116,
+     "mae": 0.56,
+     "mfe": 0.34
+    },
+    "test": {
+     "n": 6,
+     "win": 0,
+     "avgNetR": -0.562,
+     "mae": 0.89,
+     "mfe": 0.31
+    },
+    "baseTest": {
+     "n": 7,
+     "win": 0,
+     "avgNetR": -0.652,
+     "mae": 0.91,
+     "mfe": 0.12
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 18,
+     "win": 5.6,
+     "avgNetR": -0.559,
+     "mae": 1.07,
+     "mfe": 0.74
+    },
+    "train": {
+     "n": 12,
+     "win": 8.3,
+     "avgNetR": -0.334,
+     "mae": 1,
+     "mfe": 0.93
+    },
+    "test": {
+     "n": 6,
+     "win": 0,
+     "avgNetR": -1.008,
+     "mae": 1.22,
+     "mfe": 0.37
+    },
+    "baseTest": {
+     "n": 7,
+     "win": 0,
+     "avgNetR": -1.009,
+     "mae": 1.17,
+     "mfe": 0.19
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 18,
+     "win": 16.7,
+     "avgNetR": -0.348,
+     "mae": 1.07,
+     "mfe": 1.1
+    },
+    "train": {
+     "n": 12,
+     "win": 25,
+     "avgNetR": -0.017,
+     "mae": 1,
+     "mfe": 1.46
+    },
+    "test": {
+     "n": 6,
+     "win": 0,
+     "avgNetR": -1.008,
+     "mae": 1.22,
+     "mfe": 0.37
+    },
+    "baseTest": {
+     "n": 7,
+     "win": 0,
+     "avgNetR": -1.008,
+     "mae": 1.18,
+     "mfe": 0.32
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "24",
+  "category": "2) مستويات الأسبوع والشهر",
+  "name": "كسر PWL مع ثبات",
+  "baseline": "اختبار نفس المستوى دون فلتر أسبوعي",
+  "nTotal": 25,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=25 total / 8 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 25,
+     "win": 0,
+     "avgNetR": 0.081,
+     "mae": 0.57,
+     "mfe": 0.74
+    },
+    "train": {
+     "n": 17,
+     "win": 0,
+     "avgNetR": -0.001,
+     "mae": 0.62,
+     "mfe": 0.71
+    },
+    "test": {
+     "n": 8,
+     "win": 0,
+     "avgNetR": 0.256,
+     "mae": 0.47,
+     "mfe": 0.82
+    },
+    "baseTest": {
+     "n": 10,
+     "win": 0,
+     "avgNetR": -0.014,
+     "mae": 0.62,
+     "mfe": 0.65
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 25,
+     "win": 20,
+     "avgNetR": -0.104,
+     "mae": 1.1,
+     "mfe": 1.64
+    },
+    "train": {
+     "n": 17,
+     "win": 23.5,
+     "avgNetR": 0.027,
+     "mae": 0.98,
+     "mfe": 1.58
+    },
+    "test": {
+     "n": 8,
+     "win": 12.5,
+     "avgNetR": -0.384,
+     "mae": 1.36,
+     "mfe": 1.76
+    },
+    "baseTest": {
+     "n": 10,
+     "win": 10,
+     "avgNetR": -0.509,
+     "mae": 1.25,
+     "mfe": 1.41
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 24,
+     "win": 20.8,
+     "avgNetR": -0.181,
+     "mae": 1.13,
+     "mfe": 1.59
+    },
+    "train": {
+     "n": 16,
+     "win": 25,
+     "avgNetR": -0.08,
+     "mae": 1.02,
+     "mfe": 1.59
+    },
+    "test": {
+     "n": 8,
+     "win": 12.5,
+     "avgNetR": -0.384,
+     "mae": 1.34,
+     "mfe": 1.57
+    },
+    "baseTest": {
+     "n": 9,
+     "win": 11.1,
+     "avgNetR": -0.454,
+     "mae": 1.25,
+     "mfe": 1.25
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "43",
+  "category": "3) الافتتاحات ونقاط القرار اليومية",
+  "name": "استرداد Daily Open",
+  "baseline": "توقع اتجاه اليوم من إغلاق أمس فقط",
+  "nTotal": 79,
+  "verdict": "FAIL",
+  "verdictHorizon": "next-day",
+  "reason": "OOS net edge ≤0 after costs; below baseline (-0.079R); train↔test sign flip / negative train",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 79,
+     "win": 12.7,
+     "avgNetR": 0.017,
+     "mae": 0.42,
+     "mfe": 0.35
+    },
+    "train": {
+     "n": 55,
+     "win": 10.9,
+     "avgNetR": 0.05,
+     "mae": 0.42,
+     "mfe": 0.36
+    },
+    "test": {
+     "n": 24,
+     "win": 16.7,
+     "avgNetR": -0.057,
+     "mae": 0.4,
+     "mfe": 0.34
+    },
+    "baseTest": {
+     "n": 24,
+     "win": 0,
+     "avgNetR": 0.019,
+     "mae": 0.13,
+     "mfe": 0.18
+    },
+    "wf": [
+     0.14,
+     0.003,
+     -0.087
+    ]
+   },
+   "nextday": {
+    "all": {
+     "n": 78,
+     "win": 41,
+     "avgNetR": -0.096,
+     "mae": 0.77,
+     "mfe": 0.69
+    },
+    "train": {
+     "n": 54,
+     "win": 37,
+     "avgNetR": -0.072,
+     "mae": 0.76,
+     "mfe": 0.71
+    },
+    "test": {
+     "n": 24,
+     "win": 50,
+     "avgNetR": -0.149,
+     "mae": 0.78,
+     "mfe": 0.64
+    },
+    "baseTest": {
+     "n": 24,
+     "win": 20.8,
+     "avgNetR": -0.079,
+     "mae": 0.53,
+     "mfe": 0.52
+    },
+    "wf": [
+     -0.068,
+     -0.005,
+     -0.215
+    ]
+   },
+   "d3": {
+    "all": {
+     "n": 76,
+     "win": 42.1,
+     "avgNetR": -0.126,
+     "mae": 0.85,
+     "mfe": 0.72
+    },
+    "train": {
+     "n": 53,
+     "win": 41.5,
+     "avgNetR": -0.074,
+     "mae": 0.84,
+     "mfe": 0.76
+    },
+    "test": {
+     "n": 23,
+     "win": 43.5,
+     "avgNetR": -0.247,
+     "mae": 0.88,
+     "mfe": 0.62
+    },
+    "baseTest": {
+     "n": 23,
+     "win": 39.1,
+     "avgNetR": 0.1,
+     "mae": 0.53,
+     "mfe": 0.65
+    },
+    "wf": [
+     -0.082,
+     0.006,
+     -0.296
+    ]
+   }
+  }
+ },
+ {
+  "id": "44",
+  "category": "3) الافتتاحات ونقاط القرار اليومية",
+  "name": "فقدان Daily Open",
+  "baseline": "توقع اتجاه اليوم من إغلاق أمس فقط",
+  "nTotal": 77,
+  "verdict": "PASS",
+  "verdictHorizon": "next-day",
+  "reason": "OOS net +0.247R/trade, beats baseline -0.076R, train+test both positive, MAE 0.51R",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 77,
+     "win": 22.1,
+     "avgNetR": -0.019,
+     "mae": 0.37,
+     "mfe": 0.34
+    },
+    "train": {
+     "n": 53,
+     "win": 18.9,
+     "avgNetR": -0.053,
+     "mae": 0.4,
+     "mfe": 0.36
+    },
+    "test": {
+     "n": 24,
+     "win": 29.2,
+     "avgNetR": 0.056,
+     "mae": 0.3,
+     "mfe": 0.31
+    },
+    "baseTest": {
+     "n": 24,
+     "win": 0,
+     "avgNetR": -0.012,
+     "mae": 0.13,
+     "mfe": 0.14
+    },
+    "wf": [
+     -0.061,
+     -0.045,
+     0.043
+    ]
+   },
+   "nextday": {
+    "all": {
+     "n": 76,
+     "win": 55.3,
+     "avgNetR": 0.126,
+     "mae": 0.62,
+     "mfe": 0.83
+    },
+    "train": {
+     "n": 53,
+     "win": 50.9,
+     "avgNetR": 0.073,
+     "mae": 0.67,
+     "mfe": 0.81
+    },
+    "test": {
+     "n": 23,
+     "win": 65.2,
+     "avgNetR": 0.247,
+     "mae": 0.51,
+     "mfe": 0.88
+    },
+    "baseTest": {
+     "n": 23,
+     "win": 17.4,
+     "avgNetR": -0.076,
+     "mae": 0.54,
+     "mfe": 0.53
+    },
+    "wf": [
+     0.139,
+     -0.029,
+     0.263
+    ]
+   },
+   "d3": {
+    "all": {
+     "n": 74,
+     "win": 60.8,
+     "avgNetR": 0.135,
+     "mae": 0.64,
+     "mfe": 0.88
+    },
+    "train": {
+     "n": 51,
+     "win": 54.9,
+     "avgNetR": 0.062,
+     "mae": 0.7,
+     "mfe": 0.86
+    },
+    "test": {
+     "n": 23,
+     "win": 73.9,
+     "avgNetR": 0.298,
+     "mae": 0.51,
+     "mfe": 0.91
+    },
+    "baseTest": {
+     "n": 23,
+     "win": 30.4,
+     "avgNetR": -0.003,
+     "mae": 0.63,
+     "mfe": 0.62
+    },
+    "wf": [
+     0.086,
+     -0.087,
+     0.386
+    ]
+   }
+  }
+ },
+ {
+  "id": "45",
+  "category": "3) الافتتاحات ونقاط القرار اليومية",
+  "name": "Daily Open كدعم",
+  "baseline": "توقع اتجاه اليوم من إغلاق أمس فقط",
+  "nTotal": 36,
+  "verdict": "FAIL",
+  "verdictHorizon": "next-day",
+  "reason": "below baseline (0.417R); train↔test sign flip / negative train",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 36,
+     "win": 11.1,
+     "avgNetR": 0.026,
+     "mae": 0.52,
+     "mfe": 0.5
+    },
+    "train": {
+     "n": 25,
+     "win": 12,
+     "avgNetR": 0.113,
+     "mae": 0.51,
+     "mfe": 0.53
+    },
+    "test": {
+     "n": 11,
+     "win": 9.1,
+     "avgNetR": -0.17,
+     "mae": 0.55,
+     "mfe": 0.42
+    },
+    "baseTest": {
+     "n": 27,
+     "win": 0,
+     "avgNetR": -0.091,
+     "mae": 0.68,
+     "mfe": 0.52
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 36,
+     "win": 41.7,
+     "avgNetR": 0.005,
+     "mae": 1.08,
+     "mfe": 1.09
+    },
+    "train": {
+     "n": 25,
+     "win": 36,
+     "avgNetR": -0.096,
+     "mae": 1.18,
+     "mfe": 1.1
+    },
+    "test": {
+     "n": 11,
+     "win": 54.5,
+     "avgNetR": 0.235,
+     "mae": 0.83,
+     "mfe": 1.07
+    },
+    "baseTest": {
+     "n": 26,
+     "win": 19.2,
+     "avgNetR": 0.417,
+     "mae": 1.07,
+     "mfe": 1.93
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 35,
+     "win": 40,
+     "avgNetR": -0.089,
+     "mae": 1.12,
+     "mfe": 1.04
+    },
+    "train": {
+     "n": 24,
+     "win": 37.5,
+     "avgNetR": -0.112,
+     "mae": 1.22,
+     "mfe": 1.12
+    },
+    "test": {
+     "n": 11,
+     "win": 45.5,
+     "avgNetR": -0.037,
+     "mae": 0.9,
+     "mfe": 0.85
+    },
+    "baseTest": {
+     "n": 26,
+     "win": 26.9,
+     "avgNetR": 0.455,
+     "mae": 1.07,
+     "mfe": 2.1
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "46",
+  "category": "3) الافتتاحات ونقاط القرار اليومية",
+  "name": "Daily Open كمقاومة",
+  "baseline": "توقع اتجاه اليوم من إغلاق أمس فقط",
+  "nTotal": 37,
+  "verdict": "FAIL",
+  "verdictHorizon": "next-day",
+  "reason": "train↔test sign flip / negative train",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 37,
+     "win": 21.6,
+     "avgNetR": 0.057,
+     "mae": 0.5,
+     "mfe": 0.48
+    },
+    "train": {
+     "n": 25,
+     "win": 24,
+     "avgNetR": -0.121,
+     "mae": 0.54,
+     "mfe": 0.38
+    },
+    "test": {
+     "n": 12,
+     "win": 16.7,
+     "avgNetR": 0.428,
+     "mae": 0.42,
+     "mfe": 0.69
+    },
+    "baseTest": {
+     "n": 27,
+     "win": 0,
+     "avgNetR": -0.143,
+     "mae": 0.69,
+     "mfe": 0.5
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 36,
+     "win": 47.2,
+     "avgNetR": 0.184,
+     "mae": 0.78,
+     "mfe": 1.02
+    },
+    "train": {
+     "n": 25,
+     "win": 40,
+     "avgNetR": -0.066,
+     "mae": 0.82,
+     "mfe": 0.81
+    },
+    "test": {
+     "n": 11,
+     "win": 63.6,
+     "avgNetR": 0.754,
+     "mae": 0.69,
+     "mfe": 1.51
+    },
+    "baseTest": {
+     "n": 26,
+     "win": 7.7,
+     "avgNetR": -0.45,
+     "mae": 1.24,
+     "mfe": 1.03
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 34,
+     "win": 55.9,
+     "avgNetR": 0.262,
+     "mae": 0.8,
+     "mfe": 1.09
+    },
+    "train": {
+     "n": 23,
+     "win": 43.5,
+     "avgNetR": -0.131,
+     "mae": 0.9,
+     "mfe": 0.72
+    },
+    "test": {
+     "n": 11,
+     "win": 81.8,
+     "avgNetR": 1.082,
+     "mae": 0.59,
+     "mfe": 1.86
+    },
+    "baseTest": {
+     "n": 26,
+     "win": 7.7,
+     "avgNetR": -0.625,
+     "mae": 1.27,
+     "mfe": 0.96
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "63",
+  "category": "4) نطاقات الجلسات",
+  "name": "كسر Asia High والثبات",
+  "baseline": "كسر نطاق الجلسة دون فلتر فشل/ثبات",
+  "nTotal": 43,
+  "verdict": "PASS",
+  "verdictHorizon": "next-day",
+  "reason": "OOS net +0.176R/trade, beats baseline -0.046R, train+test both positive, MAE 0.87R",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 43,
+     "win": 0,
+     "avgNetR": 0.048,
+     "mae": 0.48,
+     "mfe": 0.58
+    },
+    "train": {
+     "n": 30,
+     "win": 0,
+     "avgNetR": 0.047,
+     "mae": 0.47,
+     "mfe": 0.57
+    },
+    "test": {
+     "n": 13,
+     "win": 0,
+     "avgNetR": 0.05,
+     "mae": 0.5,
+     "mfe": 0.62
+    },
+    "baseTest": {
+     "n": 16,
+     "win": 0,
+     "avgNetR": 0,
+     "mae": 0.53,
+     "mfe": 0.52
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 43,
+     "win": 27.9,
+     "avgNetR": 0.123,
+     "mae": 0.97,
+     "mfe": 1.38
+    },
+    "train": {
+     "n": 30,
+     "win": 26.7,
+     "avgNetR": 0.099,
+     "mae": 1.02,
+     "mfe": 1.39
+    },
+    "test": {
+     "n": 13,
+     "win": 30.8,
+     "avgNetR": 0.176,
+     "mae": 0.87,
+     "mfe": 1.35
+    },
+    "baseTest": {
+     "n": 16,
+     "win": 25,
+     "avgNetR": -0.046,
+     "mae": 0.94,
+     "mfe": 1.23
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 41,
+     "win": 29.3,
+     "avgNetR": -0.013,
+     "mae": 1.11,
+     "mfe": 1.35
+    },
+    "train": {
+     "n": 28,
+     "win": 35.7,
+     "avgNetR": 0.207,
+     "mae": 1.12,
+     "mfe": 1.44
+    },
+    "test": {
+     "n": 13,
+     "win": 15.4,
+     "avgNetR": -0.486,
+     "mae": 1.09,
+     "mfe": 1.17
+    },
+    "baseTest": {
+     "n": 15,
+     "win": 13.3,
+     "avgNetR": -0.556,
+     "mae": 1.12,
+     "mfe": 1.13
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "64",
+  "category": "4) نطاقات الجلسات",
+  "name": "كسر Asia Low والثبات",
+  "baseline": "كسر نطاق الجلسة دون فلتر فشل/ثبات",
+  "nTotal": 40,
+  "verdict": "PASS",
+  "verdictHorizon": "next-day",
+  "reason": "OOS net +0.973R/trade, beats baseline 0.572R, train+test both positive, MAE 0.8R",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 40,
+     "win": 12.5,
+     "avgNetR": 0.282,
+     "mae": 0.5,
+     "mfe": 0.92
+    },
+    "train": {
+     "n": 28,
+     "win": 17.9,
+     "avgNetR": 0.413,
+     "mae": 0.53,
+     "mfe": 1.1
+    },
+    "test": {
+     "n": 12,
+     "win": 0,
+     "avgNetR": -0.023,
+     "mae": 0.43,
+     "mfe": 0.52
+    },
+    "baseTest": {
+     "n": 15,
+     "win": 0,
+     "avgNetR": 0.036,
+     "mae": 0.51,
+     "mfe": 0.54
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 39,
+     "win": 51.3,
+     "avgNetR": 0.822,
+     "mae": 0.77,
+     "mfe": 1.95
+    },
+    "train": {
+     "n": 27,
+     "win": 48.1,
+     "avgNetR": 0.755,
+     "mae": 0.76,
+     "mfe": 1.92
+    },
+    "test": {
+     "n": 12,
+     "win": 58.3,
+     "avgNetR": 0.973,
+     "mae": 0.8,
+     "mfe": 2.01
+    },
+    "baseTest": {
+     "n": 15,
+     "win": 46.7,
+     "avgNetR": 0.572,
+     "mae": 0.83,
+     "mfe": 1.66
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 39,
+     "win": 53.8,
+     "avgNetR": 0.82,
+     "mae": 0.81,
+     "mfe": 1.98
+    },
+    "train": {
+     "n": 27,
+     "win": 51.9,
+     "avgNetR": 0.752,
+     "mae": 0.81,
+     "mfe": 1.97
+    },
+    "test": {
+     "n": 12,
+     "win": 58.3,
+     "avgNetR": 0.973,
+     "mae": 0.8,
+     "mfe": 2.01
+    },
+    "baseTest": {
+     "n": 15,
+     "win": 53.3,
+     "avgNetR": 0.799,
+     "mae": 0.82,
+     "mfe": 1.89
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "65",
+  "category": "4) نطاقات الجلسات",
+  "name": "فشل كسر Asia High",
+  "baseline": "كسر نطاق الجلسة دون فلتر فشل/ثبات",
+  "nTotal": 30,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=30 total / 9 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 30,
+     "win": 26.7,
+     "avgNetR": -0.023,
+     "mae": 0.34,
+     "mfe": 0.32
+    },
+    "train": {
+     "n": 21,
+     "win": 23.8,
+     "avgNetR": -0.042,
+     "mae": 0.35,
+     "mfe": 0.36
+    },
+    "test": {
+     "n": 9,
+     "win": 33.3,
+     "avgNetR": 0.022,
+     "mae": 0.32,
+     "mfe": 0.22
+    },
+    "baseTest": {
+     "n": 16,
+     "win": 0,
+     "avgNetR": 0,
+     "mae": 0.53,
+     "mfe": 0.52
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 30,
+     "win": 63.3,
+     "avgNetR": 0.121,
+     "mae": 0.57,
+     "mfe": 0.64
+    },
+    "train": {
+     "n": 21,
+     "win": 57.1,
+     "avgNetR": 0.042,
+     "mae": 0.59,
+     "mfe": 0.67
+    },
+    "test": {
+     "n": 9,
+     "win": 77.8,
+     "avgNetR": 0.306,
+     "mae": 0.51,
+     "mfe": 0.56
+    },
+    "baseTest": {
+     "n": 16,
+     "win": 25,
+     "avgNetR": -0.046,
+     "mae": 0.94,
+     "mfe": 1.23
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 30,
+     "win": 70,
+     "avgNetR": 0.189,
+     "mae": 0.57,
+     "mfe": 0.72
+    },
+    "train": {
+     "n": 21,
+     "win": 66.7,
+     "avgNetR": 0.114,
+     "mae": 0.59,
+     "mfe": 0.76
+    },
+    "test": {
+     "n": 9,
+     "win": 77.8,
+     "avgNetR": 0.366,
+     "mae": 0.51,
+     "mfe": 0.61
+    },
+    "baseTest": {
+     "n": 15,
+     "win": 13.3,
+     "avgNetR": -0.556,
+     "mae": 1.12,
+     "mfe": 1.13
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "66",
+  "category": "4) نطاقات الجلسات",
+  "name": "فشل كسر Asia Low",
+  "baseline": "كسر نطاق الجلسة دون فلتر فشل/ثبات",
+  "nTotal": 28,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=27 total / 9 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 28,
+     "win": 32.1,
+     "avgNetR": -0.015,
+     "mae": 0.33,
+     "mfe": 0.31
+    },
+    "train": {
+     "n": 19,
+     "win": 42.1,
+     "avgNetR": 0.061,
+     "mae": 0.28,
+     "mfe": 0.33
+    },
+    "test": {
+     "n": 9,
+     "win": 11.1,
+     "avgNetR": -0.175,
+     "mae": 0.44,
+     "mfe": 0.26
+    },
+    "baseTest": {
+     "n": 15,
+     "win": 0,
+     "avgNetR": 0.036,
+     "mae": 0.51,
+     "mfe": 0.54
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 27,
+     "win": 51.9,
+     "avgNetR": -0.084,
+     "mae": 0.67,
+     "mfe": 0.55
+    },
+    "train": {
+     "n": 18,
+     "win": 50,
+     "avgNetR": -0.171,
+     "mae": 0.64,
+     "mfe": 0.43
+    },
+    "test": {
+     "n": 9,
+     "win": 55.6,
+     "avgNetR": 0.09,
+     "mae": 0.73,
+     "mfe": 0.8
+    },
+    "baseTest": {
+     "n": 15,
+     "win": 46.7,
+     "avgNetR": 0.572,
+     "mae": 0.83,
+     "mfe": 1.66
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 26,
+     "win": 57.7,
+     "avgNetR": -0.153,
+     "mae": 0.69,
+     "mfe": 0.52
+    },
+    "train": {
+     "n": 18,
+     "win": 61.1,
+     "avgNetR": -0.082,
+     "mae": 0.65,
+     "mfe": 0.54
+    },
+    "test": {
+     "n": 8,
+     "win": 50,
+     "avgNetR": -0.314,
+     "mae": 0.79,
+     "mfe": 0.47
+    },
+    "baseTest": {
+     "n": 15,
+     "win": 53.3,
+     "avgNetR": 0.799,
+     "mae": 0.82,
+     "mfe": 1.89
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "67",
+  "category": "4) نطاقات الجلسات",
+  "name": "كسر London High والثبات",
+  "baseline": "كسر نطاق الجلسة دون فلتر فشل/ثبات",
+  "nTotal": 45,
+  "verdict": "FAIL",
+  "verdictHorizon": "next-day",
+  "reason": "OOS net edge ≤0 after costs; train↔test sign flip / negative train",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 45,
+     "win": 2.2,
+     "avgNetR": -0.107,
+     "mae": 0.72,
+     "mfe": 0.64
+    },
+    "train": {
+     "n": 31,
+     "win": 3.2,
+     "avgNetR": -0.074,
+     "mae": 0.72,
+     "mfe": 0.67
+    },
+    "test": {
+     "n": 14,
+     "win": 0,
+     "avgNetR": -0.18,
+     "mae": 0.72,
+     "mfe": 0.58
+    },
+    "baseTest": {
+     "n": 16,
+     "win": 0,
+     "avgNetR": -0.199,
+     "mae": 0.77,
+     "mfe": 0.51
+    },
+    "wf": [
+     -0.082,
+     -0.032,
+     -0.206
+    ]
+   },
+   "nextday": {
+    "all": {
+     "n": 45,
+     "win": 22.2,
+     "avgNetR": -0.149,
+     "mae": 1.16,
+     "mfe": 1.1
+    },
+    "train": {
+     "n": 31,
+     "win": 19.4,
+     "avgNetR": -0.188,
+     "mae": 1.23,
+     "mfe": 1.15
+    },
+    "test": {
+     "n": 14,
+     "win": 28.6,
+     "avgNetR": -0.063,
+     "mae": 1.02,
+     "mfe": 0.99
+    },
+    "baseTest": {
+     "n": 16,
+     "win": 25,
+     "avgNetR": -0.16,
+     "mae": 1.12,
+     "mfe": 1.04
+    },
+    "wf": [
+     -0.117,
+     -0.204,
+     -0.126
+    ]
+   },
+   "d3": {
+    "all": {
+     "n": 43,
+     "win": 23.3,
+     "avgNetR": -0.176,
+     "mae": 1.24,
+     "mfe": 1.1
+    },
+    "train": {
+     "n": 30,
+     "win": 23.3,
+     "avgNetR": -0.155,
+     "mae": 1.3,
+     "mfe": 1.23
+    },
+    "test": {
+     "n": 13,
+     "win": 23.1,
+     "avgNetR": -0.225,
+     "mae": 1.1,
+     "mfe": 0.8
+    },
+    "baseTest": {
+     "n": 15,
+     "win": 20,
+     "avgNetR": -0.33,
+     "mae": 1.15,
+     "mfe": 0.82
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "68",
+  "category": "4) نطاقات الجلسات",
+  "name": "كسر London Low والثبات",
+  "baseline": "كسر نطاق الجلسة دون فلتر فشل/ثبات",
+  "nTotal": 41,
+  "verdict": "PASS",
+  "verdictHorizon": "next-day",
+  "reason": "OOS net +0.489R/trade, beats baseline 0.449R, train+test both positive, MAE 1.01R",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 41,
+     "win": 12.2,
+     "avgNetR": 0.208,
+     "mae": 0.62,
+     "mfe": 0.94
+    },
+    "train": {
+     "n": 28,
+     "win": 17.9,
+     "avgNetR": 0.303,
+     "mae": 0.64,
+     "mfe": 1.01
+    },
+    "test": {
+     "n": 13,
+     "win": 0,
+     "avgNetR": 0.002,
+     "mae": 0.58,
+     "mfe": 0.77
+    },
+    "baseTest": {
+     "n": 17,
+     "win": 0,
+     "avgNetR": -0.162,
+     "mae": 0.7,
+     "mfe": 0.57
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 40,
+     "win": 42.5,
+     "avgNetR": 0.447,
+     "mae": 0.98,
+     "mfe": 1.64
+    },
+    "train": {
+     "n": 28,
+     "win": 42.9,
+     "avgNetR": 0.429,
+     "mae": 0.96,
+     "mfe": 1.64
+    },
+    "test": {
+     "n": 12,
+     "win": 41.7,
+     "avgNetR": 0.489,
+     "mae": 1.01,
+     "mfe": 1.66
+    },
+    "baseTest": {
+     "n": 17,
+     "win": 41.2,
+     "avgNetR": 0.449,
+     "mae": 0.97,
+     "mfe": 1.48
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 40,
+     "win": 45,
+     "avgNetR": 0.477,
+     "mae": 0.98,
+     "mfe": 1.68
+    },
+    "train": {
+     "n": 28,
+     "win": 46.4,
+     "avgNetR": 0.512,
+     "mae": 0.96,
+     "mfe": 1.69
+    },
+    "test": {
+     "n": 12,
+     "win": 41.7,
+     "avgNetR": 0.393,
+     "mae": 1.03,
+     "mfe": 1.66
+    },
+    "baseTest": {
+     "n": 17,
+     "win": 41.2,
+     "avgNetR": 0.381,
+     "mae": 0.98,
+     "mfe": 1.48
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "69",
+  "category": "4) نطاقات الجلسات",
+  "name": "فشل كسر London High",
+  "baseline": "كسر نطاق الجلسة دون فلتر فشل/ثبات",
+  "nTotal": 28,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=28 total / 9 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 28,
+     "win": 10.7,
+     "avgNetR": -0.047,
+     "mae": 0.45,
+     "mfe": 0.38
+    },
+    "train": {
+     "n": 19,
+     "win": 10.5,
+     "avgNetR": 0.066,
+     "mae": 0.35,
+     "mfe": 0.44
+    },
+    "test": {
+     "n": 9,
+     "win": 11.1,
+     "avgNetR": -0.284,
+     "mae": 0.67,
+     "mfe": 0.24
+    },
+    "baseTest": {
+     "n": 16,
+     "win": 0,
+     "avgNetR": -0.199,
+     "mae": 0.77,
+     "mfe": 0.51
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 28,
+     "win": 42.9,
+     "avgNetR": 0.029,
+     "mae": 0.66,
+     "mfe": 0.75
+    },
+    "train": {
+     "n": 19,
+     "win": 47.4,
+     "avgNetR": 0.268,
+     "mae": 0.53,
+     "mfe": 0.94
+    },
+    "test": {
+     "n": 9,
+     "win": 33.3,
+     "avgNetR": -0.477,
+     "mae": 0.92,
+     "mfe": 0.34
+    },
+    "baseTest": {
+     "n": 16,
+     "win": 25,
+     "avgNetR": -0.16,
+     "mae": 1.12,
+     "mfe": 1.04
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 26,
+     "win": 65.4,
+     "avgNetR": 0.283,
+     "mae": 0.63,
+     "mfe": 0.94
+    },
+    "train": {
+     "n": 18,
+     "win": 66.7,
+     "avgNetR": 0.355,
+     "mae": 0.58,
+     "mfe": 1.06
+    },
+    "test": {
+     "n": 8,
+     "win": 62.5,
+     "avgNetR": 0.121,
+     "mae": 0.75,
+     "mfe": 0.68
+    },
+    "baseTest": {
+     "n": 15,
+     "win": 20,
+     "avgNetR": -0.33,
+     "mae": 1.15,
+     "mfe": 0.82
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "70",
+  "category": "4) نطاقات الجلسات",
+  "name": "فشل كسر London Low",
+  "baseline": "كسر نطاق الجلسة دون فلتر فشل/ثبات",
+  "nTotal": 35,
+  "verdict": "FAIL",
+  "verdictHorizon": "next-day",
+  "reason": "OOS net edge ≤0 after costs; below baseline (0.449R); train↔test sign flip / negative train",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 35,
+     "win": 11.4,
+     "avgNetR": -0.095,
+     "mae": 0.48,
+     "mfe": 0.31
+    },
+    "train": {
+     "n": 24,
+     "win": 16.7,
+     "avgNetR": -0.038,
+     "mae": 0.48,
+     "mfe": 0.33
+    },
+    "test": {
+     "n": 11,
+     "win": 0,
+     "avgNetR": -0.218,
+     "mae": 0.46,
+     "mfe": 0.29
+    },
+    "baseTest": {
+     "n": 17,
+     "win": 0,
+     "avgNetR": -0.162,
+     "mae": 0.7,
+     "mfe": 0.57
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 35,
+     "win": 37.1,
+     "avgNetR": -0.061,
+     "mae": 0.74,
+     "mfe": 0.57
+    },
+    "train": {
+     "n": 24,
+     "win": 45.8,
+     "avgNetR": 0.184,
+     "mae": 0.62,
+     "mfe": 0.63
+    },
+    "test": {
+     "n": 11,
+     "win": 18.2,
+     "avgNetR": -0.596,
+     "mae": 0.99,
+     "mfe": 0.45
+    },
+    "baseTest": {
+     "n": 17,
+     "win": 41.2,
+     "avgNetR": 0.449,
+     "mae": 0.97,
+     "mfe": 1.48
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 35,
+     "win": 51.4,
+     "avgNetR": 0.043,
+     "mae": 0.76,
+     "mfe": 0.69
+    },
+    "train": {
+     "n": 24,
+     "win": 66.7,
+     "avgNetR": 0.336,
+     "mae": 0.63,
+     "mfe": 0.79
+    },
+    "test": {
+     "n": 11,
+     "win": 18.2,
+     "avgNetR": -0.595,
+     "mae": 1.03,
+     "mfe": 0.49
+    },
+    "baseTest": {
+     "n": 17,
+     "win": 41.2,
+     "avgNetR": 0.381,
+     "mae": 0.98,
+     "mfe": 1.48
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "71",
+  "category": "4) نطاقات الجلسات",
+  "name": "كسر Early NY High والثبات",
+  "baseline": "كسر نطاق الجلسة دون فلتر فشل/ثبات",
+  "nTotal": 39,
+  "verdict": "FAIL",
+  "verdictHorizon": "next-day",
+  "reason": "OOS net edge ≤0 after costs; train↔test sign flip / negative train",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 39,
+     "win": 2.6,
+     "avgNetR": -0.022,
+     "mae": 0.58,
+     "mfe": 0.6
+    },
+    "train": {
+     "n": 27,
+     "win": 3.7,
+     "avgNetR": 0.096,
+     "mae": 0.57,
+     "mfe": 0.68
+    },
+    "test": {
+     "n": 12,
+     "win": 0,
+     "avgNetR": -0.287,
+     "mae": 0.62,
+     "mfe": 0.43
+    },
+    "baseTest": {
+     "n": 16,
+     "win": 6.3,
+     "avgNetR": -0.37,
+     "mae": 0.87,
+     "mfe": 0.51
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 39,
+     "win": 20.5,
+     "avgNetR": -0.075,
+     "mae": 0.99,
+     "mfe": 1.14
+    },
+    "train": {
+     "n": 27,
+     "win": 25.9,
+     "avgNetR": 0.234,
+     "mae": 0.92,
+     "mfe": 1.37
+    },
+    "test": {
+     "n": 12,
+     "win": 8.3,
+     "avgNetR": -0.768,
+     "mae": 1.14,
+     "mfe": 0.63
+    },
+    "baseTest": {
+     "n": 16,
+     "win": 6.3,
+     "avgNetR": -0.797,
+     "mae": 1.22,
+     "mfe": 0.58
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 37,
+     "win": 29.7,
+     "avgNetR": 0.003,
+     "mae": 1.08,
+     "mfe": 1.3
+    },
+    "train": {
+     "n": 25,
+     "win": 44,
+     "avgNetR": 0.489,
+     "mae": 1.03,
+     "mfe": 1.73
+    },
+    "test": {
+     "n": 12,
+     "win": 0,
+     "avgNetR": -1.009,
+     "mae": 1.2,
+     "mfe": 0.39
+    },
+    "baseTest": {
+     "n": 15,
+     "win": 0,
+     "avgNetR": -1.009,
+     "mae": 1.25,
+     "mfe": 0.38
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "72",
+  "category": "4) نطاقات الجلسات",
+  "name": "كسر Early NY Low والثبات",
+  "baseline": "كسر نطاق الجلسة دون فلتر فشل/ثبات",
+  "nTotal": 41,
+  "verdict": "FAIL",
+  "verdictHorizon": "next-day",
+  "reason": "OOS net edge ≤0 after costs; below baseline (-0.236R); train↔test sign flip / negative train",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 41,
+     "win": 9.8,
+     "avgNetR": 0.078,
+     "mae": 0.61,
+     "mfe": 0.82
+    },
+    "train": {
+     "n": 28,
+     "win": 14.3,
+     "avgNetR": 0.243,
+     "mae": 0.57,
+     "mfe": 0.98
+    },
+    "test": {
+     "n": 13,
+     "win": 0,
+     "avgNetR": -0.28,
+     "mae": 0.69,
+     "mfe": 0.48
+    },
+    "baseTest": {
+     "n": 18,
+     "win": 0,
+     "avgNetR": -0.413,
+     "mae": 0.74,
+     "mfe": 0.4
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 40,
+     "win": 32.5,
+     "avgNetR": 0.171,
+     "mae": 1.02,
+     "mfe": 1.52
+    },
+    "train": {
+     "n": 28,
+     "win": 39.3,
+     "avgNetR": 0.434,
+     "mae": 0.94,
+     "mfe": 1.72
+    },
+    "test": {
+     "n": 12,
+     "win": 16.7,
+     "avgNetR": -0.443,
+     "mae": 1.22,
+     "mfe": 1.04
+    },
+    "baseTest": {
+     "n": 18,
+     "win": 16.7,
+     "avgNetR": -0.236,
+     "mae": 1.17,
+     "mfe": 1.09
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 40,
+     "win": 35,
+     "avgNetR": 0.238,
+     "mae": 1.02,
+     "mfe": 1.56
+    },
+    "train": {
+     "n": 28,
+     "win": 42.9,
+     "avgNetR": 0.53,
+     "mae": 0.94,
+     "mfe": 1.78
+    },
+    "test": {
+     "n": 12,
+     "win": 16.7,
+     "avgNetR": -0.443,
+     "mae": 1.22,
+     "mfe": 1.04
+    },
+    "baseTest": {
+     "n": 18,
+     "win": 27.8,
+     "avgNetR": -0.065,
+     "mae": 1.17,
+     "mfe": 1.16
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "73",
+  "category": "4) نطاقات الجلسات",
+  "name": "فشل كسر Early NY High",
+  "baseline": "كسر نطاق الجلسة دون فلتر فشل/ثبات",
+  "nTotal": 26,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=26 total / 8 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 26,
+     "win": 19.2,
+     "avgNetR": -0.075,
+     "mae": 0.35,
+     "mfe": 0.29
+    },
+    "train": {
+     "n": 18,
+     "win": 16.7,
+     "avgNetR": -0.164,
+     "mae": 0.38,
+     "mfe": 0.26
+    },
+    "test": {
+     "n": 8,
+     "win": 25,
+     "avgNetR": 0.124,
+     "mae": 0.27,
+     "mfe": 0.37
+    },
+    "baseTest": {
+     "n": 16,
+     "win": 6.3,
+     "avgNetR": -0.37,
+     "mae": 0.87,
+     "mfe": 0.51
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 26,
+     "win": 46.2,
+     "avgNetR": -0.134,
+     "mae": 0.64,
+     "mfe": 0.48
+    },
+    "train": {
+     "n": 18,
+     "win": 38.9,
+     "avgNetR": -0.245,
+     "mae": 0.65,
+     "mfe": 0.39
+    },
+    "test": {
+     "n": 8,
+     "win": 62.5,
+     "avgNetR": 0.118,
+     "mae": 0.64,
+     "mfe": 0.68
+    },
+    "baseTest": {
+     "n": 16,
+     "win": 6.3,
+     "avgNetR": -0.797,
+     "mae": 1.22,
+     "mfe": 0.58
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 26,
+     "win": 50,
+     "avgNetR": -0.084,
+     "mae": 0.68,
+     "mfe": 0.57
+    },
+    "train": {
+     "n": 18,
+     "win": 44.4,
+     "avgNetR": -0.133,
+     "mae": 0.68,
+     "mfe": 0.53
+    },
+    "test": {
+     "n": 8,
+     "win": 62.5,
+     "avgNetR": 0.027,
+     "mae": 0.7,
+     "mfe": 0.68
+    },
+    "baseTest": {
+     "n": 15,
+     "win": 0,
+     "avgNetR": -1.009,
+     "mae": 1.25,
+     "mfe": 0.38
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "74",
+  "category": "4) نطاقات الجلسات",
+  "name": "فشل كسر Early NY Low",
+  "baseline": "كسر نطاق الجلسة دون فلتر فشل/ثبات",
+  "nTotal": 33,
+  "verdict": "PASS",
+  "verdictHorizon": "next-day",
+  "reason": "OOS net +0.039R/trade, beats baseline -0.236R, train+test both positive, MAE 0.62R",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 33,
+     "win": 21.2,
+     "avgNetR": -0.031,
+     "mae": 0.37,
+     "mfe": 0.29
+    },
+    "train": {
+     "n": 23,
+     "win": 17.4,
+     "avgNetR": -0.132,
+     "mae": 0.42,
+     "mfe": 0.22
+    },
+    "test": {
+     "n": 10,
+     "win": 30,
+     "avgNetR": 0.2,
+     "mae": 0.27,
+     "mfe": 0.47
+    },
+    "baseTest": {
+     "n": 18,
+     "win": 0,
+     "avgNetR": -0.413,
+     "mae": 0.74,
+     "mfe": 0.4
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 33,
+     "win": 42.4,
+     "avgNetR": 0.048,
+     "mae": 0.61,
+     "mfe": 0.68
+    },
+    "train": {
+     "n": 23,
+     "win": 39.1,
+     "avgNetR": 0.051,
+     "mae": 0.61,
+     "mfe": 0.63
+    },
+    "test": {
+     "n": 10,
+     "win": 50,
+     "avgNetR": 0.039,
+     "mae": 0.62,
+     "mfe": 0.81
+    },
+    "baseTest": {
+     "n": 18,
+     "win": 16.7,
+     "avgNetR": -0.236,
+     "mae": 1.17,
+     "mfe": 1.09
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 33,
+     "win": 57.6,
+     "avgNetR": 0.113,
+     "mae": 0.66,
+     "mfe": 0.77
+    },
+    "train": {
+     "n": 23,
+     "win": 60.9,
+     "avgNetR": 0.163,
+     "mae": 0.64,
+     "mfe": 0.75
+    },
+    "test": {
+     "n": 10,
+     "win": 50,
+     "avgNetR": -0.003,
+     "mae": 0.69,
+     "mfe": 0.82
+    },
+    "baseTest": {
+     "n": 18,
+     "win": 27.8,
+     "avgNetR": -0.065,
+     "mae": 1.17,
+     "mfe": 1.16
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "75",
+  "category": "4) نطاقات الجلسات",
+  "name": "كسر First H1 High والثبات",
+  "baseline": "كسر نطاق الجلسة دون فلتر فشل/ثبات",
+  "nTotal": 67,
+  "verdict": "FAIL",
+  "verdictHorizon": "next-day",
+  "reason": "OOS net edge ≤0 after costs; train↔test sign flip / negative train",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 67,
+     "win": 0,
+     "avgNetR": -0.069,
+     "mae": 0.58,
+     "mfe": 0.52
+    },
+    "train": {
+     "n": 46,
+     "win": 0,
+     "avgNetR": 0.033,
+     "mae": 0.53,
+     "mfe": 0.54
+    },
+    "test": {
+     "n": 21,
+     "win": 0,
+     "avgNetR": -0.293,
+     "mae": 0.7,
+     "mfe": 0.46
+    },
+    "baseTest": {
+     "n": 23,
+     "win": 0,
+     "avgNetR": -0.345,
+     "mae": 0.72,
+     "mfe": 0.45
+    },
+    "wf": [
+     0.218,
+     -0.057,
+     -0.355
+    ]
+   },
+   "nextday": {
+    "all": {
+     "n": 66,
+     "win": 24.2,
+     "avgNetR": -0.135,
+     "mae": 1.15,
+     "mfe": 1.22
+    },
+    "train": {
+     "n": 46,
+     "win": 23.9,
+     "avgNetR": -0.124,
+     "mae": 1.23,
+     "mfe": 1.27
+    },
+    "test": {
+     "n": 20,
+     "win": 25,
+     "avgNetR": -0.16,
+     "mae": 0.97,
+     "mfe": 1.1
+    },
+    "baseTest": {
+     "n": 23,
+     "win": 21.7,
+     "avgNetR": -0.206,
+     "mae": 1.01,
+     "mfe": 0.98
+    },
+    "wf": [
+     0.013,
+     -0.181,
+     -0.237
+    ]
+   },
+   "d3": {
+    "all": {
+     "n": 64,
+     "win": 21.9,
+     "avgNetR": -0.264,
+     "mae": 1.22,
+     "mfe": 1.17
+    },
+    "train": {
+     "n": 44,
+     "win": 25,
+     "avgNetR": -0.157,
+     "mae": 1.29,
+     "mfe": 1.33
+    },
+    "test": {
+     "n": 20,
+     "win": 15,
+     "avgNetR": -0.5,
+     "mae": 1.08,
+     "mfe": 0.83
+    },
+    "baseTest": {
+     "n": 22,
+     "win": 13.6,
+     "avgNetR": -0.546,
+     "mae": 1.15,
+     "mfe": 0.81
+    },
+    "wf": [
+     -0.036,
+     -0.198,
+     -0.546
+    ]
+   }
+  }
+ },
+ {
+  "id": "76",
+  "category": "4) نطاقات الجلسات",
+  "name": "كسر First H1 Low والثبات",
+  "baseline": "كسر نطاق الجلسة دون فلتر فشل/ثبات",
+  "nTotal": 59,
+  "verdict": "PASS",
+  "verdictHorizon": "next-day",
+  "reason": "OOS net +0.756R/trade, beats baseline 0.575R, train+test both positive, MAE 0.77R",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 59,
+     "win": 5.1,
+     "avgNetR": 0.018,
+     "mae": 0.55,
+     "mfe": 0.72
+    },
+    "train": {
+     "n": 41,
+     "win": 7.3,
+     "avgNetR": -0.021,
+     "mae": 0.61,
+     "mfe": 0.77
+    },
+    "test": {
+     "n": 18,
+     "win": 0,
+     "avgNetR": 0.108,
+     "mae": 0.41,
+     "mfe": 0.62
+    },
+    "baseTest": {
+     "n": 21,
+     "win": 0,
+     "avgNetR": 0.083,
+     "mae": 0.55,
+     "mfe": 0.58
+    },
+    "wf": [
+     0.188,
+     -0.17,
+     0.035
+    ]
+   },
+   "nextday": {
+    "all": {
+     "n": 58,
+     "win": 37.9,
+     "avgNetR": 0.42,
+     "mae": 0.85,
+     "mfe": 1.66
+    },
+    "train": {
+     "n": 40,
+     "win": 35,
+     "avgNetR": 0.269,
+     "mae": 0.89,
+     "mfe": 1.53
+    },
+    "test": {
+     "n": 18,
+     "win": 44.4,
+     "avgNetR": 0.756,
+     "mae": 0.77,
+     "mfe": 1.95
+    },
+    "baseTest": {
+     "n": 21,
+     "win": 42.9,
+     "avgNetR": 0.575,
+     "mae": 0.86,
+     "mfe": 1.66
+    },
+    "wf": [
+     0.458,
+     0.215,
+     0.579
+    ]
+   },
+   "d3": {
+    "all": {
+     "n": 57,
+     "win": 42.1,
+     "avgNetR": 0.392,
+     "mae": 0.89,
+     "mfe": 1.7
+    },
+    "train": {
+     "n": 39,
+     "win": 41,
+     "avgNetR": 0.342,
+     "mae": 0.91,
+     "mfe": 1.62
+    },
+    "test": {
+     "n": 18,
+     "win": 44.4,
+     "avgNetR": 0.501,
+     "mae": 0.83,
+     "mfe": 1.87
+    },
+    "baseTest": {
+     "n": 20,
+     "win": 45,
+     "avgNetR": 0.52,
+     "mae": 0.91,
+     "mfe": 1.7
+    },
+    "wf": [
+     0.535,
+     0.22,
+     0.422
+    ]
+   }
+  }
+ },
+ {
+  "id": "77",
+  "category": "4) نطاقات الجلسات",
+  "name": "فشل كسر First H1 High",
+  "baseline": "كسر نطاق الجلسة دون فلتر فشل/ثبات",
+  "nTotal": 53,
+  "verdict": "PASS",
+  "verdictHorizon": "next-day",
+  "reason": "OOS net +0.561R/trade, beats baseline -0.206R, train+test both positive, MAE 0.34R",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 53,
+     "win": 20.8,
+     "avgNetR": 0.056,
+     "mae": 0.25,
+     "mfe": 0.29
+    },
+    "train": {
+     "n": 37,
+     "win": 27,
+     "avgNetR": 0.021,
+     "mae": 0.28,
+     "mfe": 0.3
+    },
+    "test": {
+     "n": 16,
+     "win": 6.3,
+     "avgNetR": 0.137,
+     "mae": 0.16,
+     "mfe": 0.28
+    },
+    "baseTest": {
+     "n": 23,
+     "win": 0,
+     "avgNetR": -0.345,
+     "mae": 0.72,
+     "mfe": 0.45
+    },
+    "wf": [
+     0.141,
+     -0.087,
+     0.108
+    ]
+   },
+   "nextday": {
+    "all": {
+     "n": 52,
+     "win": 57.7,
+     "avgNetR": 0.208,
+     "mae": 0.42,
+     "mfe": 0.62
+    },
+    "train": {
+     "n": 36,
+     "win": 52.8,
+     "avgNetR": 0.051,
+     "mae": 0.46,
+     "mfe": 0.54
+    },
+    "test": {
+     "n": 16,
+     "win": 68.8,
+     "avgNetR": 0.561,
+     "mae": 0.34,
+     "mfe": 0.79
+    },
+    "baseTest": {
+     "n": 23,
+     "win": 21.7,
+     "avgNetR": -0.206,
+     "mae": 1.01,
+     "mfe": 0.98
+    },
+    "wf": [
+     0.034,
+     0.082,
+     0.491
+    ]
+   },
+   "d3": {
+    "all": {
+     "n": 52,
+     "win": 67.3,
+     "avgNetR": 0.276,
+     "mae": 0.48,
+     "mfe": 0.72
+    },
+    "train": {
+     "n": 36,
+     "win": 61.1,
+     "avgNetR": 0.094,
+     "mae": 0.54,
+     "mfe": 0.67
+    },
+    "test": {
+     "n": 16,
+     "win": 81.3,
+     "avgNetR": 0.686,
+     "mae": 0.35,
+     "mfe": 0.85
+    },
+    "baseTest": {
+     "n": 22,
+     "win": 13.6,
+     "avgNetR": -0.546,
+     "mae": 1.15,
+     "mfe": 0.81
+    },
+    "wf": [
+     0.036,
+     0.046,
+     0.72
+    ]
+   }
+  }
+ },
+ {
+  "id": "78",
+  "category": "4) نطاقات الجلسات",
+  "name": "فشل كسر First H1 Low",
+  "baseline": "كسر نطاق الجلسة دون فلتر فشل/ثبات",
+  "nTotal": 46,
+  "verdict": "FAIL",
+  "verdictHorizon": "next-day",
+  "reason": "below baseline (0.575R)",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 46,
+     "win": 34.8,
+     "avgNetR": 0.015,
+     "mae": 0.21,
+     "mfe": 0.27
+    },
+    "train": {
+     "n": 32,
+     "win": 37.5,
+     "avgNetR": 0.032,
+     "mae": 0.21,
+     "mfe": 0.27
+    },
+    "test": {
+     "n": 14,
+     "win": 28.6,
+     "avgNetR": -0.026,
+     "mae": 0.23,
+     "mfe": 0.29
+    },
+    "baseTest": {
+     "n": 21,
+     "win": 0,
+     "avgNetR": 0.083,
+     "mae": 0.55,
+     "mfe": 0.58
+    },
+    "wf": [
+     0.073,
+     -0.036,
+     0.007
+    ]
+   },
+   "nextday": {
+    "all": {
+     "n": 46,
+     "win": 60.9,
+     "avgNetR": 0.038,
+     "mae": 0.51,
+     "mfe": 0.49
+    },
+    "train": {
+     "n": 32,
+     "win": 62.5,
+     "avgNetR": 0.042,
+     "mae": 0.53,
+     "mfe": 0.46
+    },
+    "test": {
+     "n": 14,
+     "win": 57.1,
+     "avgNetR": 0.029,
+     "mae": 0.47,
+     "mfe": 0.57
+    },
+    "baseTest": {
+     "n": 21,
+     "win": 42.9,
+     "avgNetR": 0.575,
+     "mae": 0.86,
+     "mfe": 1.66
+    },
+    "wf": [
+     -0.096,
+     0.096,
+     0.11
+    ]
+   },
+   "d3": {
+    "all": {
+     "n": 44,
+     "win": 65.9,
+     "avgNetR": 0.024,
+     "mae": 0.55,
+     "mfe": 0.51
+    },
+    "train": {
+     "n": 30,
+     "win": 66.7,
+     "avgNetR": 0.014,
+     "mae": 0.57,
+     "mfe": 0.49
+    },
+    "test": {
+     "n": 14,
+     "win": 64.3,
+     "avgNetR": 0.046,
+     "mae": 0.51,
+     "mfe": 0.55
+    },
+    "baseTest": {
+     "n": 20,
+     "win": 45,
+     "avgNetR": 0.52,
+     "mae": 0.91,
+     "mfe": 1.7
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "79",
+  "category": "5) هيكل السوق Swing/BOS/CHOCH",
+  "name": "BOS صاعد بعد HL",
+  "baseline": "اتجاه آخر شمعة فقط",
+  "nTotal": 45,
+  "verdict": "PASS",
+  "verdictHorizon": "next-day",
+  "reason": "OOS net +0.069R/trade, beats baseline -0.063R, train+test both positive, MAE 0.9R",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 45,
+     "win": 0,
+     "avgNetR": -0.026,
+     "mae": 0.42,
+     "mfe": 0.38
+    },
+    "train": {
+     "n": 31,
+     "win": 0,
+     "avgNetR": 0.004,
+     "mae": 0.42,
+     "mfe": 0.39
+    },
+    "test": {
+     "n": 14,
+     "win": 0,
+     "avgNetR": -0.093,
+     "mae": 0.43,
+     "mfe": 0.35
+    },
+    "baseTest": {
+     "n": 14,
+     "win": 0,
+     "avgNetR": -0.034,
+     "mae": 0.16,
+     "mfe": 0.13
+    },
+    "wf": [
+     -0.093,
+     0.111,
+     -0.096
+    ]
+   },
+   "nextday": {
+    "all": {
+     "n": 45,
+     "win": 13.3,
+     "avgNetR": 0.029,
+     "mae": 0.98,
+     "mfe": 1.18
+    },
+    "train": {
+     "n": 31,
+     "win": 9.7,
+     "avgNetR": 0.01,
+     "mae": 1.01,
+     "mfe": 1.18
+    },
+    "test": {
+     "n": 14,
+     "win": 21.4,
+     "avgNetR": 0.069,
+     "mae": 0.9,
+     "mfe": 1.18
+    },
+    "baseTest": {
+     "n": 14,
+     "win": 14.3,
+     "avgNetR": -0.063,
+     "mae": 0.52,
+     "mfe": 0.41
+    },
+    "wf": [
+     -0.002,
+     0.091,
+     -0.003
+    ]
+   },
+   "d3": {
+    "all": {
+     "n": 43,
+     "win": 20.9,
+     "avgNetR": 0.054,
+     "mae": 1.08,
+     "mfe": 1.41
+    },
+    "train": {
+     "n": 30,
+     "win": 23.3,
+     "avgNetR": 0.182,
+     "mae": 1.14,
+     "mfe": 1.56
+    },
+    "test": {
+     "n": 13,
+     "win": 15.4,
+     "avgNetR": -0.244,
+     "mae": 0.93,
+     "mfe": 1.07
+    },
+    "baseTest": {
+     "n": 13,
+     "win": 15.4,
+     "avgNetR": -0.319,
+     "mae": 0.67,
+     "mfe": 0.45
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "80",
+  "category": "5) هيكل السوق Swing/BOS/CHOCH",
+  "name": "BOS هابط بعد LH",
+  "baseline": "اتجاه آخر شمعة فقط",
+  "nTotal": 47,
+  "verdict": "PASS",
+  "verdictHorizon": "next-day",
+  "reason": "OOS net +0.271R/trade, beats baseline 0.074R, train+test both positive, MAE 1.01R",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 47,
+     "win": 0,
+     "avgNetR": -0.034,
+     "mae": 0.4,
+     "mfe": 0.42
+    },
+    "train": {
+     "n": 32,
+     "win": 0,
+     "avgNetR": -0.084,
+     "mae": 0.39,
+     "mfe": 0.32
+    },
+    "test": {
+     "n": 15,
+     "win": 0,
+     "avgNetR": 0.072,
+     "mae": 0.41,
+     "mfe": 0.61
+    },
+    "baseTest": {
+     "n": 15,
+     "win": 0,
+     "avgNetR": -0.005,
+     "mae": 0.15,
+     "mfe": 0.15
+    },
+    "wf": [
+     -0.16,
+     -0.022,
+     0.065
+    ]
+   },
+   "nextday": {
+    "all": {
+     "n": 46,
+     "win": 28.3,
+     "avgNetR": 0.45,
+     "mae": 0.82,
+     "mfe": 1.53
+    },
+    "train": {
+     "n": 32,
+     "win": 31.3,
+     "avgNetR": 0.529,
+     "mae": 0.74,
+     "mfe": 1.47
+    },
+    "test": {
+     "n": 14,
+     "win": 21.4,
+     "avgNetR": 0.271,
+     "mae": 1.01,
+     "mfe": 1.68
+    },
+    "baseTest": {
+     "n": 14,
+     "win": 28.6,
+     "avgNetR": 0.074,
+     "mae": 0.46,
+     "mfe": 0.53
+    },
+    "wf": [
+     0.172,
+     0.757,
+     0.424
+    ]
+   },
+   "d3": {
+    "all": {
+     "n": 45,
+     "win": 40,
+     "avgNetR": 0.473,
+     "mae": 0.88,
+     "mfe": 1.71
+    },
+    "train": {
+     "n": 31,
+     "win": 45.2,
+     "avgNetR": 0.563,
+     "mae": 0.81,
+     "mfe": 1.59
+    },
+    "test": {
+     "n": 14,
+     "win": 28.6,
+     "avgNetR": 0.274,
+     "mae": 1.05,
+     "mfe": 1.98
+    },
+    "baseTest": {
+     "n": 14,
+     "win": 35.7,
+     "avgNetR": 0.128,
+     "mae": 0.61,
+     "mfe": 0.66
+    },
+    "wf": [
+     0.303,
+     0.928,
+     0.188
+    ]
+   }
+  }
+ },
+ {
+  "id": "81",
+  "category": "5) هيكل السوق Swing/BOS/CHOCH",
+  "name": "CHOCH صاعد من قاع",
+  "baseline": "اتجاه آخر شمعة فقط",
+  "nTotal": 34,
+  "verdict": "FAIL",
+  "verdictHorizon": "next-day",
+  "reason": "OOS net edge ≤0 after costs; below baseline (-0.234R); train↔test sign flip / negative train",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 34,
+     "win": 0,
+     "avgNetR": -0.038,
+     "mae": 0.33,
+     "mfe": 0.3
+    },
+    "train": {
+     "n": 23,
+     "win": 0,
+     "avgNetR": 0.016,
+     "mae": 0.35,
+     "mfe": 0.34
+    },
+    "test": {
+     "n": 11,
+     "win": 0,
+     "avgNetR": -0.152,
+     "mae": 0.3,
+     "mfe": 0.21
+    },
+    "baseTest": {
+     "n": 11,
+     "win": 0,
+     "avgNetR": -0.06,
+     "mae": 0.17,
+     "mfe": 0.08
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 34,
+     "win": 5.9,
+     "avgNetR": -0.113,
+     "mae": 0.9,
+     "mfe": 0.85
+    },
+    "train": {
+     "n": 23,
+     "win": 8.7,
+     "avgNetR": 0.194,
+     "mae": 0.81,
+     "mfe": 1.12
+    },
+    "test": {
+     "n": 11,
+     "win": 0,
+     "avgNetR": -0.753,
+     "mae": 1.07,
+     "mfe": 0.28
+    },
+    "baseTest": {
+     "n": 11,
+     "win": 0,
+     "avgNetR": -0.234,
+     "mae": 0.49,
+     "mfe": 0.28
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 34,
+     "win": 14.7,
+     "avgNetR": -0.221,
+     "mae": 1.09,
+     "mfe": 0.96
+    },
+    "train": {
+     "n": 23,
+     "win": 21.7,
+     "avgNetR": 0.088,
+     "mae": 1.01,
+     "mfe": 1.26
+    },
+    "test": {
+     "n": 11,
+     "win": 0,
+     "avgNetR": -0.868,
+     "mae": 1.27,
+     "mfe": 0.33
+    },
+    "baseTest": {
+     "n": 11,
+     "win": 27.3,
+     "avgNetR": -0.155,
+     "mae": 0.68,
+     "mfe": 0.48
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "82",
+  "category": "5) هيكل السوق Swing/BOS/CHOCH",
+  "name": "CHOCH هابط من قمة",
+  "baseline": "اتجاه آخر شمعة فقط",
+  "nTotal": 24,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=24 total / 8 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 24,
+     "win": 0,
+     "avgNetR": 0.077,
+     "mae": 0.35,
+     "mfe": 0.53
+    },
+    "train": {
+     "n": 16,
+     "win": 0,
+     "avgNetR": 0.029,
+     "mae": 0.36,
+     "mfe": 0.58
+    },
+    "test": {
+     "n": 8,
+     "win": 0,
+     "avgNetR": 0.172,
+     "mae": 0.32,
+     "mfe": 0.44
+    },
+    "baseTest": {
+     "n": 8,
+     "win": 0,
+     "avgNetR": -0.102,
+     "mae": 0.18,
+     "mfe": 0.08
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 24,
+     "win": 20.8,
+     "avgNetR": 0.503,
+     "mae": 0.76,
+     "mfe": 1.53
+    },
+    "train": {
+     "n": 16,
+     "win": 18.8,
+     "avgNetR": 0.446,
+     "mae": 0.72,
+     "mfe": 1.55
+    },
+    "test": {
+     "n": 8,
+     "win": 25,
+     "avgNetR": 0.616,
+     "mae": 0.84,
+     "mfe": 1.49
+    },
+    "baseTest": {
+     "n": 8,
+     "win": 0,
+     "avgNetR": -0.448,
+     "mae": 0.65,
+     "mfe": 0.22
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 24,
+     "win": 33.3,
+     "avgNetR": 0.577,
+     "mae": 0.89,
+     "mfe": 1.73
+    },
+    "train": {
+     "n": 16,
+     "win": 31.3,
+     "avgNetR": 0.644,
+     "mae": 0.86,
+     "mfe": 1.73
+    },
+    "test": {
+     "n": 8,
+     "win": 37.5,
+     "avgNetR": 0.443,
+     "mae": 0.95,
+     "mfe": 1.73
+    },
+    "baseTest": {
+     "n": 8,
+     "win": 0,
+     "avgNetR": -0.231,
+     "mae": 0.8,
+     "mfe": 0.45
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "101",
+  "category": "6) الشموع والنسب السعرية من OHLC",
+  "name": "ذيل علوي عند PDH",
+  "baseline": "لون الشمعة فقط",
+  "nTotal": 31,
+  "verdict": "PASS",
+  "verdictHorizon": "next-day",
+  "reason": "OOS net +0.967R/trade, beats baseline -0.28R, train+test both positive, MAE 0.7R",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 31,
+     "win": 0,
+     "avgNetR": -0.005,
+     "mae": 0.51,
+     "mfe": 0.57
+    },
+    "train": {
+     "n": 21,
+     "win": 0,
+     "avgNetR": -0.04,
+     "mae": 0.58,
+     "mfe": 0.62
+    },
+    "test": {
+     "n": 10,
+     "win": 0,
+     "avgNetR": 0.067,
+     "mae": 0.37,
+     "mfe": 0.45
+    },
+    "baseTest": {
+     "n": 10,
+     "win": 0,
+     "avgNetR": -0.019,
+     "mae": 0.11,
+     "mfe": 0.1
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 31,
+     "win": 19.4,
+     "avgNetR": 0.561,
+     "mae": 0.89,
+     "mfe": 2.12
+    },
+    "train": {
+     "n": 21,
+     "win": 19,
+     "avgNetR": 0.367,
+     "mae": 0.99,
+     "mfe": 2.06
+    },
+    "test": {
+     "n": 10,
+     "win": 20,
+     "avgNetR": 0.967,
+     "mae": 0.7,
+     "mfe": 2.23
+    },
+    "baseTest": {
+     "n": 10,
+     "win": 0,
+     "avgNetR": -0.28,
+     "mae": 0.57,
+     "mfe": 0.4
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 30,
+     "win": 30,
+     "avgNetR": 0.567,
+     "mae": 0.96,
+     "mfe": 2.31
+    },
+    "train": {
+     "n": 21,
+     "win": 23.8,
+     "avgNetR": 0.29,
+     "mae": 1.04,
+     "mfe": 2.15
+    },
+    "test": {
+     "n": 9,
+     "win": 44.4,
+     "avgNetR": 1.213,
+     "mae": 0.77,
+     "mfe": 2.7
+    },
+    "baseTest": {
+     "n": 9,
+     "win": 11.1,
+     "avgNetR": -0.129,
+     "mae": 0.66,
+     "mfe": 0.48
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "102",
+  "category": "6) الشموع والنسب السعرية من OHLC",
+  "name": "ذيل سفلي عند PDL",
+  "baseline": "لون الشمعة فقط",
+  "nTotal": 39,
+  "verdict": "FAIL",
+  "verdictHorizon": "next-day",
+  "reason": "OOS net edge ≤0 after costs; below baseline (0.122R); train↔test sign flip / negative train",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 39,
+     "win": 0,
+     "avgNetR": -0.208,
+     "mae": 0.77,
+     "mfe": 0.39
+    },
+    "train": {
+     "n": 27,
+     "win": 0,
+     "avgNetR": -0.302,
+     "mae": 0.83,
+     "mfe": 0.33
+    },
+    "test": {
+     "n": 12,
+     "win": 0,
+     "avgNetR": 0.002,
+     "mae": 0.63,
+     "mfe": 0.52
+    },
+    "baseTest": {
+     "n": 12,
+     "win": 0,
+     "avgNetR": -0.052,
+     "mae": 0.17,
+     "mfe": 0.13
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 38,
+     "win": 7.9,
+     "avgNetR": -0.228,
+     "mae": 1.22,
+     "mfe": 1.13
+    },
+    "train": {
+     "n": 26,
+     "win": 7.7,
+     "avgNetR": -0.245,
+     "mae": 1.24,
+     "mfe": 1.05
+    },
+    "test": {
+     "n": 12,
+     "win": 8.3,
+     "avgNetR": -0.19,
+     "mae": 1.18,
+     "mfe": 1.3
+    },
+    "baseTest": {
+     "n": 12,
+     "win": 16.7,
+     "avgNetR": 0.122,
+     "mae": 0.48,
+     "mfe": 0.53
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 37,
+     "win": 10.8,
+     "avgNetR": -0.419,
+     "mae": 1.35,
+     "mfe": 1.14
+    },
+    "train": {
+     "n": 25,
+     "win": 16,
+     "avgNetR": -0.297,
+     "mae": 1.28,
+     "mfe": 1.23
+    },
+    "test": {
+     "n": 12,
+     "win": 0,
+     "avgNetR": -0.673,
+     "mae": 1.48,
+     "mfe": 0.95
+    },
+    "baseTest": {
+     "n": 12,
+     "win": 25,
+     "avgNetR": 0.045,
+     "mae": 0.63,
+     "mfe": 0.59
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "103",
+  "category": "6) الشموع والنسب السعرية من OHLC",
+  "name": "جسم قوي مع الاتجاه",
+  "baseline": "لون الشمعة فقط",
+  "nTotal": 84,
+  "verdict": "FAIL",
+  "verdictHorizon": "next-day",
+  "reason": "train↔test sign flip / negative train",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 84,
+     "win": 2.4,
+     "avgNetR": 0.002,
+     "mae": 0.17,
+     "mfe": 0.17
+    },
+    "train": {
+     "n": 58,
+     "win": 3.4,
+     "avgNetR": 0.028,
+     "mae": 0.16,
+     "mfe": 0.2
+    },
+    "test": {
+     "n": 26,
+     "win": 0,
+     "avgNetR": -0.058,
+     "mae": 0.18,
+     "mfe": 0.11
+    },
+    "baseTest": {
+     "n": 26,
+     "win": 0,
+     "avgNetR": 0.024,
+     "mae": 0.12,
+     "mfe": 0.17
+    },
+    "wf": [
+     -0.014,
+     0.068,
+     -0.048
+    ]
+   },
+   "nextday": {
+    "all": {
+     "n": 83,
+     "win": 20.5,
+     "avgNetR": 0.041,
+     "mae": 0.49,
+     "mfe": 0.57
+    },
+    "train": {
+     "n": 58,
+     "win": 17.2,
+     "avgNetR": -0.07,
+     "mae": 0.53,
+     "mfe": 0.54
+    },
+    "test": {
+     "n": 25,
+     "win": 28,
+     "avgNetR": 0.298,
+     "mae": 0.4,
+     "mfe": 0.63
+    },
+    "baseTest": {
+     "n": 25,
+     "win": 16,
+     "avgNetR": -0.075,
+     "mae": 0.58,
+     "mfe": 0.46
+    },
+    "wf": [
+     -0.076,
+     -0.057,
+     0.241
+    ]
+   },
+   "d3": {
+    "all": {
+     "n": 81,
+     "win": 34.6,
+     "avgNetR": -0.024,
+     "mae": 0.63,
+     "mfe": 0.67
+    },
+    "train": {
+     "n": 56,
+     "win": 32.1,
+     "avgNetR": -0.094,
+     "mae": 0.69,
+     "mfe": 0.64
+    },
+    "test": {
+     "n": 25,
+     "win": 40,
+     "avgNetR": 0.133,
+     "mae": 0.51,
+     "mfe": 0.75
+    },
+    "baseTest": {
+     "n": 25,
+     "win": 40,
+     "avgNetR": 0.2,
+     "mae": 0.56,
+     "mfe": 0.7
+    },
+    "wf": [
+     -0.069,
+     -0.117,
+     0.114
+    ]
+   }
+  }
+ },
+ {
+  "id": "127",
+  "category": "7) ATR والذبذبة",
+  "name": "ضغط يومي ثم توسع",
+  "baseline": "مدى خام بدون تطبيع ATR",
+  "nTotal": 17,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=17 total / 6 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 17,
+     "win": 5.9,
+     "avgNetR": 0.055,
+     "mae": 0.24,
+     "mfe": 0.32
+    },
+    "train": {
+     "n": 11,
+     "win": 9.1,
+     "avgNetR": -0.032,
+     "mae": 0.31,
+     "mfe": 0.32
+    },
+    "test": {
+     "n": 6,
+     "win": 0,
+     "avgNetR": 0.215,
+     "mae": 0.12,
+     "mfe": 0.32
+    },
+    "baseTest": {
+     "n": 6,
+     "win": 0,
+     "avgNetR": 0.009,
+     "mae": 0.13,
+     "mfe": 0.13
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 17,
+     "win": 47.1,
+     "avgNetR": 0.112,
+     "mae": 0.66,
+     "mfe": 0.91
+    },
+    "train": {
+     "n": 11,
+     "win": 36.4,
+     "avgNetR": -0.033,
+     "mae": 0.78,
+     "mfe": 0.85
+    },
+    "test": {
+     "n": 6,
+     "win": 66.7,
+     "avgNetR": 0.377,
+     "mae": 0.44,
+     "mfe": 1.02
+    },
+    "baseTest": {
+     "n": 6,
+     "win": 33.3,
+     "avgNetR": 0.407,
+     "mae": 0.29,
+     "mfe": 0.76
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 17,
+     "win": 58.8,
+     "avgNetR": 0.223,
+     "mae": 0.68,
+     "mfe": 0.96
+    },
+    "train": {
+     "n": 11,
+     "win": 54.5,
+     "avgNetR": 0.139,
+     "mae": 0.81,
+     "mfe": 0.93
+    },
+    "test": {
+     "n": 6,
+     "win": 66.7,
+     "avgNetR": 0.377,
+     "mae": 0.44,
+     "mfe": 1.02
+    },
+    "baseTest": {
+     "n": 6,
+     "win": 50,
+     "avgNetR": 0.311,
+     "mae": 0.31,
+     "mfe": 0.81
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "128",
+  "category": "7) ATR والذبذبة",
+  "name": "يوم واسع ثم تصحيح",
+  "baseline": "مدى خام بدون تطبيع ATR",
+  "nTotal": 3,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=3 total / 1 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 3,
+     "win": 0,
+     "avgNetR": -0.473,
+     "mae": 0.96,
+     "mfe": 1.18
+    },
+    "train": {
+     "n": 2,
+     "win": 0,
+     "avgNetR": -1.008,
+     "mae": 1.36,
+     "mfe": 1.07
+    },
+    "test": {
+     "n": 1,
+     "win": 0,
+     "avgNetR": 0.598,
+     "mae": 0.18,
+     "mfe": 1.4
+    },
+    "baseTest": {
+     "n": 1,
+     "win": 0,
+     "avgNetR": -0.153,
+     "mae": 0.35,
+     "mfe": 0.04
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 3,
+     "win": 0,
+     "avgNetR": -1.007,
+     "mae": 1.25,
+     "mfe": 1.18
+    },
+    "train": {
+     "n": 2,
+     "win": 0,
+     "avgNetR": -1.008,
+     "mae": 1.36,
+     "mfe": 1.07
+    },
+    "test": {
+     "n": 1,
+     "win": 0,
+     "avgNetR": -1.006,
+     "mae": 1.05,
+     "mfe": 1.4
+    },
+    "baseTest": {
+     "n": 1,
+     "win": 0,
+     "avgNetR": -0.059,
+     "mae": 0.35,
+     "mfe": 0.26
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 3,
+     "win": 0,
+     "avgNetR": -1.007,
+     "mae": 1.25,
+     "mfe": 1.18
+    },
+    "train": {
+     "n": 2,
+     "win": 0,
+     "avgNetR": -1.008,
+     "mae": 1.36,
+     "mfe": 1.07
+    },
+    "test": {
+     "n": 1,
+     "win": 0,
+     "avgNetR": -1.006,
+     "mae": 1.05,
+     "mfe": 1.4
+    },
+    "baseTest": {
+     "n": 1,
+     "win": 0,
+     "avgNetR": -0.596,
+     "mae": 0.82,
+     "mfe": 0.43
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "151",
+  "category": "8) Inside/Outside/Range Compression",
+  "name": "Inside Day بعد Trend صاعد",
+  "baseline": "كسر High/Low دون تصنيف داخل/خارج",
+  "nTotal": 0,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=0 total / 0 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": null,
+    "train": null,
+    "test": null,
+    "baseTest": {
+     "n": 12,
+     "win": 0,
+     "avgNetR": -0.231,
+     "mae": 0.66,
+     "mfe": 0.53
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": null,
+    "train": null,
+    "test": null,
+    "baseTest": {
+     "n": 12,
+     "win": 8.3,
+     "avgNetR": -0.593,
+     "mae": 1.29,
+     "mfe": 1
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": null,
+    "train": null,
+    "test": null,
+    "baseTest": {
+     "n": 11,
+     "win": 9.1,
+     "avgNetR": -0.555,
+     "mae": 1.19,
+     "mfe": 0.84
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "152",
+  "category": "8) Inside/Outside/Range Compression",
+  "name": "Inside Day بعد Trend هابط",
+  "baseline": "كسر High/Low دون تصنيف داخل/خارج",
+  "nTotal": 0,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=0 total / 0 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": null,
+    "train": null,
+    "test": null,
+    "baseTest": {
+     "n": 13,
+     "win": 0,
+     "avgNetR": -0.433,
+     "mae": 0.76,
+     "mfe": 0.34
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": null,
+    "train": null,
+    "test": null,
+    "baseTest": {
+     "n": 13,
+     "win": 23.1,
+     "avgNetR": 0.227,
+     "mae": 1.03,
+     "mfe": 1.52
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": null,
+    "train": null,
+    "test": null,
+    "baseTest": {
+     "n": 13,
+     "win": 30.8,
+     "avgNetR": 0.529,
+     "mae": 0.96,
+     "mfe": 1.81
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "157",
+  "category": "8) Inside/Outside/Range Compression",
+  "name": "كسر Range 3 أيام لأعلى",
+  "baseline": "كسر High/Low دون تصنيف داخل/خارج",
+  "nTotal": 17,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=17 total / 6 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 17,
+     "win": 5.9,
+     "avgNetR": -0.009,
+     "mae": 0.67,
+     "mfe": 0.64
+    },
+    "train": {
+     "n": 11,
+     "win": 9.1,
+     "avgNetR": 0.087,
+     "mae": 0.66,
+     "mfe": 0.78
+    },
+    "test": {
+     "n": 6,
+     "win": 0,
+     "avgNetR": -0.185,
+     "mae": 0.69,
+     "mfe": 0.39
+    },
+    "baseTest": {
+     "n": 7,
+     "win": 0,
+     "avgNetR": -0.419,
+     "mae": 0.84,
+     "mfe": 0.33
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 17,
+     "win": 23.5,
+     "avgNetR": -0.261,
+     "mae": 1.01,
+     "mfe": 1.2
+    },
+    "train": {
+     "n": 11,
+     "win": 27.3,
+     "avgNetR": -0.162,
+     "mae": 0.97,
+     "mfe": 1.47
+    },
+    "test": {
+     "n": 6,
+     "win": 16.7,
+     "avgNetR": -0.443,
+     "mae": 1.08,
+     "mfe": 0.71
+    },
+    "baseTest": {
+     "n": 7,
+     "win": 14.3,
+     "avgNetR": -0.524,
+     "mae": 1.11,
+     "mfe": 0.6
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 17,
+     "win": 23.5,
+     "avgNetR": -0.196,
+     "mae": 1.04,
+     "mfe": 1.23
+    },
+    "train": {
+     "n": 11,
+     "win": 27.3,
+     "avgNetR": -0.062,
+     "mae": 1.02,
+     "mfe": 1.51
+    },
+    "test": {
+     "n": 6,
+     "win": 16.7,
+     "avgNetR": -0.443,
+     "mae": 1.08,
+     "mfe": 0.71
+    },
+    "baseTest": {
+     "n": 6,
+     "win": 16.7,
+     "avgNetR": -0.443,
+     "mae": 1.13,
+     "mfe": 0.7
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "158",
+  "category": "8) Inside/Outside/Range Compression",
+  "name": "كسر Range 3 أيام لأسفل",
+  "baseline": "كسر High/Low دون تصنيف داخل/خارج",
+  "nTotal": 21,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=21 total / 7 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 21,
+     "win": 14.3,
+     "avgNetR": 0.288,
+     "mae": 0.68,
+     "mfe": 1.21
+    },
+    "train": {
+     "n": 14,
+     "win": 21.4,
+     "avgNetR": 0.256,
+     "mae": 0.85,
+     "mfe": 1.37
+    },
+    "test": {
+     "n": 7,
+     "win": 0,
+     "avgNetR": 0.352,
+     "mae": 0.33,
+     "mfe": 0.88
+    },
+    "baseTest": {
+     "n": 9,
+     "win": 0,
+     "avgNetR": -0.419,
+     "mae": 0.72,
+     "mfe": 0.35
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 21,
+     "win": 38.1,
+     "avgNetR": 0.37,
+     "mae": 0.89,
+     "mfe": 1.7
+    },
+    "train": {
+     "n": 14,
+     "win": 35.7,
+     "avgNetR": 0.332,
+     "mae": 0.93,
+     "mfe": 1.75
+    },
+    "test": {
+     "n": 7,
+     "win": 42.9,
+     "avgNetR": 0.447,
+     "mae": 0.83,
+     "mfe": 1.6
+    },
+    "baseTest": {
+     "n": 9,
+     "win": 22.2,
+     "avgNetR": -0.255,
+     "mae": 0.95,
+     "mfe": 0.83
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 20,
+     "win": 45,
+     "avgNetR": 0.513,
+     "mae": 0.87,
+     "mfe": 1.79
+    },
+    "train": {
+     "n": 14,
+     "win": 42.9,
+     "avgNetR": 0.436,
+     "mae": 0.93,
+     "mfe": 1.83
+    },
+    "test": {
+     "n": 6,
+     "win": 50,
+     "avgNetR": 0.69,
+     "mae": 0.74,
+     "mfe": 1.7
+    },
+    "baseTest": {
+     "n": 9,
+     "win": 22.2,
+     "avgNetR": -0.254,
+     "mae": 0.92,
+     "mfe": 0.87
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "159",
+  "category": "8) Inside/Outside/Range Compression",
+  "name": "فشل كسر Range 3 أيام لأعلى",
+  "baseline": "كسر High/Low دون تصنيف داخل/خارج",
+  "nTotal": 16,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=16 total / 5 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 16,
+     "win": 12.5,
+     "avgNetR": 0.016,
+     "mae": 0.39,
+     "mfe": 0.34
+    },
+    "train": {
+     "n": 11,
+     "win": 9.1,
+     "avgNetR": -0.128,
+     "mae": 0.52,
+     "mfe": 0.3
+    },
+    "test": {
+     "n": 5,
+     "win": 20,
+     "avgNetR": 0.332,
+     "mae": 0.09,
+     "mfe": 0.41
+    },
+    "baseTest": {
+     "n": 7,
+     "win": 0,
+     "avgNetR": -0.419,
+     "mae": 0.84,
+     "mfe": 0.33
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 16,
+     "win": 62.5,
+     "avgNetR": 0.236,
+     "mae": 0.57,
+     "mfe": 0.99
+    },
+    "train": {
+     "n": 11,
+     "win": 45.5,
+     "avgNetR": -0.11,
+     "mae": 0.74,
+     "mfe": 0.93
+    },
+    "test": {
+     "n": 5,
+     "win": 100,
+     "avgNetR": 0.996,
+     "mae": 0.2,
+     "mfe": 1.12
+    },
+    "baseTest": {
+     "n": 7,
+     "win": 14.3,
+     "avgNetR": -0.524,
+     "mae": 1.11,
+     "mfe": 0.6
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 15,
+     "win": 60,
+     "avgNetR": 0.066,
+     "mae": 0.66,
+     "mfe": 0.88
+    },
+    "train": {
+     "n": 10,
+     "win": 40,
+     "avgNetR": -0.312,
+     "mae": 0.88,
+     "mfe": 0.74
+    },
+    "test": {
+     "n": 5,
+     "win": 100,
+     "avgNetR": 0.823,
+     "mae": 0.22,
+     "mfe": 1.14
+    },
+    "baseTest": {
+     "n": 6,
+     "win": 16.7,
+     "avgNetR": -0.443,
+     "mae": 1.13,
+     "mfe": 0.7
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "160",
+  "category": "8) Inside/Outside/Range Compression",
+  "name": "فشل كسر Range 3 أيام لأسفل",
+  "baseline": "كسر High/Low دون تصنيف داخل/خارج",
+  "nTotal": 21,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=21 total / 7 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 21,
+     "win": 19,
+     "avgNetR": -0.084,
+     "mae": 0.53,
+     "mfe": 0.38
+    },
+    "train": {
+     "n": 14,
+     "win": 7.1,
+     "avgNetR": -0.193,
+     "mae": 0.6,
+     "mfe": 0.28
+    },
+    "test": {
+     "n": 7,
+     "win": 42.9,
+     "avgNetR": 0.133,
+     "mae": 0.38,
+     "mfe": 0.6
+    },
+    "baseTest": {
+     "n": 9,
+     "win": 0,
+     "avgNetR": -0.419,
+     "mae": 0.72,
+     "mfe": 0.35
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 21,
+     "win": 42.9,
+     "avgNetR": -0.202,
+     "mae": 0.89,
+     "mfe": 0.62
+    },
+    "train": {
+     "n": 14,
+     "win": 35.7,
+     "avgNetR": -0.259,
+     "mae": 1.01,
+     "mfe": 0.58
+    },
+    "test": {
+     "n": 7,
+     "win": 57.1,
+     "avgNetR": -0.088,
+     "mae": 0.63,
+     "mfe": 0.7
+    },
+    "baseTest": {
+     "n": 9,
+     "win": 22.2,
+     "avgNetR": -0.255,
+     "mae": 0.95,
+     "mfe": 0.83
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 20,
+     "win": 45,
+     "avgNetR": -0.197,
+     "mae": 0.94,
+     "mfe": 0.66
+    },
+    "train": {
+     "n": 14,
+     "win": 42.9,
+     "avgNetR": -0.202,
+     "mae": 1.03,
+     "mfe": 0.65
+    },
+    "test": {
+     "n": 6,
+     "win": 50,
+     "avgNetR": -0.186,
+     "mae": 0.71,
+     "mfe": 0.68
+    },
+    "baseTest": {
+     "n": 9,
+     "win": 22.2,
+     "avgNetR": -0.254,
+     "mae": 0.92,
+     "mfe": 0.87
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "173",
+  "category": "9) دورات أيام الأسبوع والتواريخ",
+  "name": "Tuesday Sweep of Monday Low",
+  "baseline": "نفس الإشارة دون فلتر يوم",
+  "nTotal": 4,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=4 total / 2 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 4,
+     "win": 25,
+     "avgNetR": 0.048,
+     "mae": 0.48,
+     "mfe": 0.58
+    },
+    "train": {
+     "n": 2,
+     "win": 0,
+     "avgNetR": -0.419,
+     "mae": 0.88,
+     "mfe": 0.18
+    },
+    "test": {
+     "n": 2,
+     "win": 50,
+     "avgNetR": 0.515,
+     "mae": 0.07,
+     "mfe": 0.98
+    },
+    "baseTest": {
+     "n": 4,
+     "win": 25,
+     "avgNetR": 0.145,
+     "mae": 0.16,
+     "mfe": 0.57
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 4,
+     "win": 50,
+     "avgNetR": -0.206,
+     "mae": 0.76,
+     "mfe": 0.59
+    },
+    "train": {
+     "n": 2,
+     "win": 50,
+     "avgNetR": -0.308,
+     "mae": 0.88,
+     "mfe": 0.21
+    },
+    "test": {
+     "n": 2,
+     "win": 50,
+     "avgNetR": -0.103,
+     "mae": 0.64,
+     "mfe": 0.98
+    },
+    "baseTest": {
+     "n": 4,
+     "win": 50,
+     "avgNetR": -0.109,
+     "mae": 0.76,
+     "mfe": 0.75
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 4,
+     "win": 50,
+     "avgNetR": -0.206,
+     "mae": 0.76,
+     "mfe": 0.59
+    },
+    "train": {
+     "n": 2,
+     "win": 50,
+     "avgNetR": -0.308,
+     "mae": 0.88,
+     "mfe": 0.21
+    },
+    "test": {
+     "n": 2,
+     "win": 50,
+     "avgNetR": -0.103,
+     "mae": 0.64,
+     "mfe": 0.98
+    },
+    "baseTest": {
+     "n": 3,
+     "win": 66.7,
+     "avgNetR": 0.189,
+     "mae": 0.65,
+     "mfe": 1
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "174",
+  "category": "9) دورات أيام الأسبوع والتواريخ",
+  "name": "Tuesday Sweep of Monday High",
+  "baseline": "نفس الإشارة دون فلتر يوم",
+  "nTotal": 8,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=8 total / 3 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 8,
+     "win": 12.5,
+     "avgNetR": 0.204,
+     "mae": 0.18,
+     "mfe": 0.39
+    },
+    "train": {
+     "n": 5,
+     "win": 20,
+     "avgNetR": 0.098,
+     "mae": 0.27,
+     "mfe": 0.32
+    },
+    "test": {
+     "n": 3,
+     "win": 0,
+     "avgNetR": 0.381,
+     "mae": 0.03,
+     "mfe": 0.52
+    },
+    "baseTest": {
+     "n": 6,
+     "win": 0,
+     "avgNetR": 0.413,
+     "mae": 0.09,
+     "mfe": 0.53
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 8,
+     "win": 75,
+     "avgNetR": 0.222,
+     "mae": 0.39,
+     "mfe": 0.73
+    },
+    "train": {
+     "n": 5,
+     "win": 60,
+     "avgNetR": -0.2,
+     "mae": 0.61,
+     "mfe": 0.55
+    },
+    "test": {
+     "n": 3,
+     "win": 100,
+     "avgNetR": 0.926,
+     "mae": 0.03,
+     "mfe": 1.02
+    },
+    "baseTest": {
+     "n": 6,
+     "win": 83.3,
+     "avgNetR": 0.822,
+     "mae": 0.22,
+     "mfe": 1.19
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 8,
+     "win": 75,
+     "avgNetR": 0.222,
+     "mae": 0.39,
+     "mfe": 0.73
+    },
+    "train": {
+     "n": 5,
+     "win": 60,
+     "avgNetR": -0.2,
+     "mae": 0.61,
+     "mfe": 0.55
+    },
+    "test": {
+     "n": 3,
+     "win": 100,
+     "avgNetR": 0.926,
+     "mae": 0.03,
+     "mfe": 1.02
+    },
+    "baseTest": {
+     "n": 6,
+     "win": 83.3,
+     "avgNetR": 0.677,
+     "mae": 0.26,
+     "mfe": 1.02
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "210",
+  "category": "11) توافق الفواصل الزمنية OHLC",
+  "name": "Daily صاعد + H1 Pullback",
+  "baseline": "إشارة فاصل واحد فقط",
+  "nTotal": 35,
+  "verdict": "FAIL",
+  "verdictHorizon": "next-day",
+  "reason": "OOS net edge ≤0 after costs; below baseline (-0.082R); train↔test sign flip / negative train",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 35,
+     "win": 0,
+     "avgNetR": 0.002,
+     "mae": 0.43,
+     "mfe": 0.42
+    },
+    "train": {
+     "n": 24,
+     "win": 0,
+     "avgNetR": 0.007,
+     "mae": 0.45,
+     "mfe": 0.41
+    },
+    "test": {
+     "n": 11,
+     "win": 0,
+     "avgNetR": -0.01,
+     "mae": 0.39,
+     "mfe": 0.45
+    },
+    "baseTest": {
+     "n": 11,
+     "win": 0,
+     "avgNetR": 0.028,
+     "mae": 0.12,
+     "mfe": 0.18
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 35,
+     "win": 14.3,
+     "avgNetR": -0.086,
+     "mae": 1.02,
+     "mfe": 1.19
+    },
+    "train": {
+     "n": 24,
+     "win": 12.5,
+     "avgNetR": -0.036,
+     "mae": 1.05,
+     "mfe": 1.24
+    },
+    "test": {
+     "n": 11,
+     "win": 18.2,
+     "avgNetR": -0.194,
+     "mae": 0.95,
+     "mfe": 1.07
+    },
+    "baseTest": {
+     "n": 11,
+     "win": 9.1,
+     "avgNetR": -0.082,
+     "mae": 0.51,
+     "mfe": 0.41
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 33,
+     "win": 18.2,
+     "avgNetR": -0.185,
+     "mae": 1.15,
+     "mfe": 1.29
+    },
+    "train": {
+     "n": 23,
+     "win": 21.7,
+     "avgNetR": -0.081,
+     "mae": 1.23,
+     "mfe": 1.36
+    },
+    "test": {
+     "n": 10,
+     "win": 10,
+     "avgNetR": -0.424,
+     "mae": 0.96,
+     "mfe": 1.12
+    },
+    "baseTest": {
+     "n": 10,
+     "win": 10,
+     "avgNetR": -0.33,
+     "mae": 0.68,
+     "mfe": 0.5
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "211",
+  "category": "11) توافق الفواصل الزمنية OHLC",
+  "name": "Daily هابط + H1 Pullback",
+  "baseline": "إشارة فاصل واحد فقط",
+  "nTotal": 16,
+  "verdict": "INSUFFICIENT",
+  "verdictHorizon": "next-day",
+  "reason": "n=15 total / 5 OOS < 30/10",
+  "horizons": {
+   "H1": {
+    "all": {
+     "n": 16,
+     "win": 0,
+     "avgNetR": -0.021,
+     "mae": 0.34,
+     "mfe": 0.33
+    },
+    "train": {
+     "n": 11,
+     "win": 0,
+     "avgNetR": -0.133,
+     "mae": 0.35,
+     "mfe": 0.25
+    },
+    "test": {
+     "n": 5,
+     "win": 0,
+     "avgNetR": 0.224,
+     "mae": 0.33,
+     "mfe": 0.51
+    },
+    "baseTest": {
+     "n": 5,
+     "win": 0,
+     "avgNetR": 0.082,
+     "mae": 0.1,
+     "mfe": 0.18
+    },
+    "wf": null
+   },
+   "nextday": {
+    "all": {
+     "n": 15,
+     "win": 26.7,
+     "avgNetR": 0.466,
+     "mae": 0.83,
+     "mfe": 1.46
+    },
+    "train": {
+     "n": 10,
+     "win": 20,
+     "avgNetR": 0.355,
+     "mae": 0.74,
+     "mfe": 1.27
+    },
+    "test": {
+     "n": 5,
+     "win": 40,
+     "avgNetR": 0.688,
+     "mae": 1,
+     "mfe": 1.85
+    },
+    "baseTest": {
+     "n": 5,
+     "win": 20,
+     "avgNetR": -0.279,
+     "mae": 0.67,
+     "mfe": 0.37
+    },
+    "wf": null
+   },
+   "d3": {
+    "all": {
+     "n": 15,
+     "win": 46.7,
+     "avgNetR": 0.689,
+     "mae": 0.85,
+     "mfe": 1.64
+    },
+    "train": {
+     "n": 10,
+     "win": 50,
+     "avgNetR": 0.689,
+     "mae": 0.77,
+     "mfe": 1.53
+    },
+    "test": {
+     "n": 5,
+     "win": 40,
+     "avgNetR": 0.688,
+     "mae": 1,
+     "mfe": 1.85
+    },
+    "baseTest": {
+     "n": 5,
+     "win": 20,
+     "avgNetR": -0.021,
+     "mae": 0.68,
+     "mfe": 0.53
+    },
+    "wf": null
+   }
+  }
+ },
+ {
+  "id": "224",
+  "category": "12) تحسين جودة التنبؤات داخل ALKHAL 227",
+  "name": "توافق Engine مع Daily Structure",
+  "baseline": "Baseline مذكور في الصف",
+  "verdict": "NOT_TESTABLE",
+  "nTotal": 0,
+  "reason": "Requires the ALKHAL227 engine’s own forecast as an input signal — out of scope for a standalone OHLC event study (engine must not be wired in this pass).",
+  "horizons": {}
+ },
+ {
+  "id": "225",
+  "category": "12) تحسين جودة التنبؤات داخل ALKHAL 227",
+  "name": "تعارض Engine مع مستوى قوي",
+  "baseline": "Baseline مذكور في الصف",
+  "verdict": "NOT_TESTABLE",
+  "nTotal": 0,
+  "reason": "Requires the ALKHAL227 engine’s own forecast as an input signal — out of scope for a standalone OHLC event study (engine must not be wired in this pass).",
+  "horizons": {}
+ },
+ {
+  "id": "226",
+  "category": "12) تحسين جودة التنبؤات داخل ALKHAL 227",
+  "name": "Best Signal + مكان قوي",
+  "baseline": "Baseline مذكور في الصف",
+  "verdict": "NOT_TESTABLE",
+  "nTotal": 0,
+  "reason": "Requires the ALKHAL227 engine’s own forecast as an input signal — out of scope for a standalone OHLC event study (engine must not be wired in this pass).",
+  "horizons": {}
+ }
+]
